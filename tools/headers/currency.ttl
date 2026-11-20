@@ -1,0 +1,18 @@
+# 통화 (Currencies) — SKOS ConceptScheme
+# 생성: tools/build.sh (직접 고치지 말 것 — tools/headers, tools/lists, overrides 를 고친다)
+# 네임스페이스를 바꾸려면 아래 ccy: 한 줄만 바꾼다.
+@prefix ccy: <https://vocab.theknowledges.net/skos/currency/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ccy: a skos:ConceptScheme ;
+  skos:prefLabel "통화"@ko , "Currencies"@en ;
+  dct:title "통화"@ko , "Currencies"@en ;
+  dct:description "ISO 4217 현행 통화 코드 (SIX List One 기준). 이름·설명은 Wikidata(CC0)."@ko , "Active ISO 4217 currency codes (per SIX List One). Labels from Wikidata (CC0)."@en ;
+  dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+  dct:created "__DATE__"^^xsd:date ;
+  owl:versionInfo "__VERSION__" ;
+  dct:source <https://www.six-group.com/en/products-services/financial-information/data-standards.html> ;
+  dct:source <https://www.wikidata.org/wiki/Property:P498> .

@@ -1,0 +1,18 @@
+# 언어 (Languages) — SKOS ConceptScheme
+# 생성: tools/build.sh (직접 고치지 말 것 — tools/headers, tools/lists, overrides 를 고친다)
+# 네임스페이스를 바꾸려면 아래 lang: 한 줄만 바꾼다.
+@prefix lang: <https://vocab.theknowledges.net/skos/language/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lang: a skos:ConceptScheme ;
+  skos:prefLabel "언어"@ko , "Languages"@en ;
+  dct:title "언어"@ko , "Languages"@en ;
+  dct:description "ISO 639-1 코드 183 개 (LoC ISO 639-2 등록기관 목록 기준). 이름·설명은 Wikidata(CC0)."@ko , "183 ISO 639-1 codes (per the LoC ISO 639-2 Registration Authority list). Labels from Wikidata (CC0)."@en ;
+  dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+  dct:created "__DATE__"^^xsd:date ;
+  owl:versionInfo "__VERSION__" ;
+  dct:source <https://www.loc.gov/standards/iso639-2/> ;
+  dct:source <https://www.wikidata.org/wiki/Property:P218> .

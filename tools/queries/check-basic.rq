@@ -1,0 +1,9 @@
+# 개념별 기본 검사: ko/en prefLabel 없음 · 언어별 prefLabel 2 개 이상 · inScheme 없음
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?c ?problem WHERE {
+  ?c a skos:Concept .
+  { FILTER NOT EXISTS { ?c skos:prefLabel ?k FILTER(LANG(?k)="ko") } BIND("prefLabel@ko 없음" AS ?problem) }
+  UNION { FILTER NOT EXISTS { ?c skos:prefLabel ?e FILTER(LANG(?e)="en") } BIND("prefLabel@en 없음" AS ?problem) }
+  UNION { ?c skos:prefLabel ?a , ?b FILTER(LANG(?a)=LANG(?b) && ?a != ?b) BIND(CONCAT("prefLabel 중복 @", LANG(?a)) AS ?problem) }
+  UNION { FILTER NOT EXISTS { ?c skos:inScheme ?s } BIND("inScheme 없음" AS ?problem) }
+} ORDER BY ?c

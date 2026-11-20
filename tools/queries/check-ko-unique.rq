@@ -1,0 +1,5 @@
+# 세트 전체에서 prefLabel@ko 가 둘 이상의 개념에 쓰이면 위반 (독도섬: 같은 이름 = 같은 태그)
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?label (COUNT(DISTINCT ?c) AS ?n) (GROUP_CONCAT(STR(?c); separator=" ") AS ?concepts) WHERE {
+  ?c a skos:Concept ; skos:prefLabel ?label . FILTER(LANG(?label)="ko")
+} GROUP BY ?label HAVING (COUNT(DISTINCT ?c) > 1)

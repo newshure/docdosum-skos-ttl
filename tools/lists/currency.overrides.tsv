@@ -1,0 +1,25 @@
+# 코드	QID	한국어	영어  (통화: 한국어 이름 보완 · 모호한 이름 한정 · 잘못 고른 항목 보정)
+KRW		대한민국 원	South Korean won
+XAU	Q897	금(귀금속)	Gold
+XAG	Q1090	은(귀금속)	Silver
+XPD	Q1089	팔라듐(귀금속)	Palladium
+XPT	Q880	백금(귀금속)	Platinum
+BOV		볼리비아 Mvdol	Mvdol
+CHE		WIR 유로	WIR Euro
+CHW		WIR 프랑	WIR Franc
+CLF		칠레 개발단위(UF)	Unidad de Fomento
+COU		콜롬비아 실질가치단위	Unidad de Valor Real
+MXV		멕시코 투자단위(UDI)	Mexican Unidad de Inversion (UDI)
+USN		미국 달러(익일)	US Dollar (Next day)
+UYI		우루과이 페소 인덱스 단위	Uruguay Peso en Unidades Indexadas (UI)
+UYW		우루과이 명목임금지수 단위	Unidad Previsional
+VED		디지털 볼리바르	Digital bolívar
+VES		볼리바르 소베라노	Bolívar Soberano
+XAD		아랍 회계 디나르	Arab Accounting Dinar
+XBA		유럽 복합단위(EURCO)	European Composite Unit (EURCO)
+XBB		유럽 통화단위(E.M.U.-6)	European Monetary Unit (E.M.U.-6)
+XBC		유럽 계산단위 9(E.U.A.-9)	European Unit of Account 9 (E.U.A.-9)
+XBD		유럽 계산단위 17(E.U.A.-17)	European Unit of Account 17 (E.U.A.-17)
+XTS		시험용 통화 코드	Code reserved for testing
+XUA		아시아개발은행 계산단위	ADB Unit of Account
+XXX		통화 없음	No currency

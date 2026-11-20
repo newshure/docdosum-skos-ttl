@@ -1,0 +1,1484 @@
+# 언어 (Languages) — SKOS ConceptScheme
+# 생성: tools/build.sh (직접 고치지 말 것 — tools/headers, tools/lists, overrides 를 고친다)
+# 네임스페이스를 바꾸려면 아래 lang: 한 줄만 바꾼다.
+@prefix lang: <https://vocab.theknowledges.net/skos/language/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lang: a skos:ConceptScheme ;
+  skos:prefLabel "언어"@ko , "Languages"@en ;
+  dct:title "언어"@ko , "Languages"@en ;
+  dct:description "ISO 639-1 코드 183 개 (LoC ISO 639-2 등록기관 목록 기준). 이름·설명은 Wikidata(CC0)."@ko , "183 ISO 639-1 codes (per the LoC ISO 639-2 Registration Authority list). Labels from Wikidata (CC0)."@en ;
+  dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+  dct:created "2026-11-20"^^xsd:date ;
+  owl:versionInfo "0.1.0" ;
+  dct:source <https://www.loc.gov/standards/iso639-2/> ;
+  dct:source <https://www.wikidata.org/wiki/Property:P218> .
+
+lang: skos:hasTopConcept lang:aa , lang:ab , lang:ae , lang:af , lang:ak , lang:am , lang:an , lang:ar , lang:as , lang:av , lang:ay , lang:az , lang:ba , lang:be , lang:bg , lang:bi , lang:bm , lang:bn , lang:bo , lang:br , lang:bs , lang:ca , lang:ce , lang:ch , lang:co , lang:cr , lang:cs , lang:cu , lang:cv , lang:cy , lang:da , lang:de , lang:dv , lang:dz , lang:ee , lang:el , lang:en , lang:eo , lang:es , lang:et , lang:eu , lang:fa , lang:ff , lang:fi , lang:fj , lang:fo , lang:fr , lang:fy , lang:ga , lang:gd , lang:gl , lang:gn , lang:gu , lang:gv , lang:ha , lang:he , lang:hi , lang:ho , lang:hr , lang:ht , lang:hu , lang:hy , lang:hz , lang:ia , lang:id , lang:ie , lang:ig , lang:ii , lang:ik , lang:io , lang:is , lang:it , lang:iu , lang:ja , lang:jv , lang:ka , lang:kg , lang:ki , lang:kj , lang:kk , lang:kl , lang:km , lang:kn , lang:ko , lang:kr , lang:ks , lang:ku , lang:kv , lang:kw , lang:ky , lang:la , lang:lb , lang:lg , lang:li , lang:ln , lang:lo , lang:lt , lang:lu , lang:lv , lang:mg , lang:mh , lang:mi , lang:mk , lang:ml , lang:mn , lang:mr , lang:ms , lang:mt , lang:my , lang:na , lang:nb , lang:nd , lang:ne , lang:ng , lang:nl , lang:nn , lang:no , lang:nr , lang:nv , lang:ny , lang:oc , lang:oj , lang:om , lang:or , lang:os , lang:pa , lang:pi , lang:pl , lang:ps , lang:pt , lang:qu , lang:rm , lang:rn , lang:ro , lang:ru , lang:rw , lang:sa , lang:sc , lang:sd , lang:se , lang:sg , lang:si , lang:sk , lang:sl , lang:sm , lang:sn , lang:so , lang:sq , lang:sr , lang:ss , lang:st , lang:su , lang:sv , lang:sw , lang:ta , lang:te , lang:tg , lang:th , lang:ti , lang:tk , lang:tl , lang:tn , lang:to , lang:tr , lang:ts , lang:tt , lang:tw , lang:ty , lang:ug , lang:uk , lang:ur , lang:uz , lang:ve , lang:vi , lang:vo , lang:wa , lang:wo , lang:xh , lang:yi , lang:yo , lang:za , lang:zh , lang:zu .
+
+lang:aa a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아파르어"@ko , "Afar"@en ;
+  skos:definition "Afro-Asiatic language spoken in Ethiopia, Djibouti and Eritrea"@en ;
+  skos:notation "aa" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q27811> .
+
+lang:ab a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "압하지야어"@ko , "Abkhaz"@en ;
+  skos:definition "세상에서 자음이 가장 많은 유일무이한 언어(반면세 모음이 가장 적다 주장된 말무리 속 언어)"@ko , "Northwest Caucasian language native to northwestern Georgia"@en ;
+  skos:notation "ab" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q5111> .
+
+lang:ae a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아베스타어"@ko , "Avestan"@en ;
+  skos:definition "Eastern Iranian language used in Zoroastrian scripture"@en ;
+  skos:notation "ae" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q29572> .
+
+lang:af a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아프리칸스어"@ko , "Afrikaans"@en ;
+  skos:definition "서게르만어군의 언어"@ko , "West Germanic language spoken in South Africa"@en ;
+  skos:notation "af" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q14196> .
+
+lang:ak a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아칸어"@ko , "Akan"@en ;
+  skos:definition "language of Akan lands in Ghana"@en ;
+  skos:notation "ak" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28026> .
+
+lang:am a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "암하라어"@ko , "Amharic"@en ;
+  skos:definition "에티오피아에서 사용되는 언어"@ko , "Semitic language of Ethiopia"@en ;
+  skos:notation "am" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28244> .
+
+lang:an a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아라곤어"@ko , "Aragonese"@en ;
+  skos:definition "Romance language"@en ;
+  skos:notation "an" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8765> .
+
+lang:ar a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아랍어"@ko , "Arabic"@en ;
+  skos:definition "아프리카아시아어족의 셈어파에 속하는 언어, 주로 아랍권에 사용한"@ko , "Semitic language and lingua franca of the Arab world"@en ;
+  skos:notation "ar" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13955> .
+
+lang:as a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아삼어"@ko , "Assamese"@en ;
+  skos:definition "Indo-Aryan language spoken in Assam, India"@en ;
+  skos:notation "as" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q29401> .
+
+lang:av a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아바르어"@ko , "Avar"@en ;
+  skos:definition "언어"@ko , "language belonging to the Avar–Andic group of the Northeast Caucasian language family"@en ;
+  skos:notation "av" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q29561> .
+
+lang:ay a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아이마라어"@ko , "Aymara"@en ;
+  skos:definition "native language in South America"@en ;
+  skos:notation "ay" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4627> .
+
+lang:az a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아제르바이잔어"@ko , "Azerbaijani"@en ;
+  skos:definition "튀르크어족에 속하는 언어로, 아제르바이잔, 키프로스, 터키, 네덜란드 등에서 쓰인다."@ko , "Oghuz Turkic language"@en ;
+  skos:notation "az" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9292> .
+
+lang:ba a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "바시키르어"@ko , "Bashkir"@en ;
+  skos:definition "튀르크어족의 언어"@ko , "Turkic language spoken in Russia"@en ;
+  skos:notation "ba" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13389> .
+
+lang:be a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "벨라루스어"@ko , "Belarusian"@en ;
+  skos:definition "동슬라브어군의 언어"@ko , "East Slavic language"@en ;
+  skos:notation "be" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9091> .
+
+lang:bg a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "불가리아어"@ko , "Bulgarian"@en ;
+  skos:definition "불가리아에서 사용하는 언어"@ko , "Eastern South Slavic language"@en ;
+  skos:notation "bg" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7918> .
+
+lang:bi a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "비슬라마어"@ko , "Bislama"@en ;
+  skos:definition "English-based creole language of Vanuatu"@en ;
+  skos:notation "bi" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q35452> .
+
+lang:bm a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "밤바라어"@ko , "Bambara"@en ;
+  skos:definition "서아프리카에서 쓰이는 언어"@ko , "western African language spoken in Mali, with SVO structure and two lexical tones"@en ;
+  skos:notation "bm" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33243> .
+
+lang:bn a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "벵골어"@ko , "Bangla"@en ;
+  skos:definition "Indo-Aryan language mostly spoken in Bangladesh and India"@en ;
+  skos:notation "bn" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9610> .
+
+lang:bo a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "티베트어"@ko , "Tibetan"@en ;
+  skos:definition "Tibeto-Burman language"@en ;
+  skos:notation "bo" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34271> .
+
+lang:br a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "브르타뉴어"@ko , "Breton"@en ;
+  skos:definition "Celtic language spoken in France"@en ;
+  skos:notation "br" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q12107> .
+
+lang:bs a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "보스니아어"@ko , "Bosnian"@en ;
+  skos:definition "보스니아 헤르체고비나에서 사용하는 언어"@ko , "South Slavic language"@en ;
+  skos:notation "bs" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9303> .
+
+lang:ca a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "카탈루냐어"@ko , "Catalan"@en ;
+  skos:definition "서부 로망스어군의 언어"@ko , "Western Romance language"@en ;
+  skos:notation "ca" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7026> .
+
+lang:ce a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "체첸어"@ko , "Chechen"@en ;
+  skos:definition "체첸 공화국에서 쓰이는 북동캅카스어족 나흐어파에 속하는 언어"@ko , "Northeast Caucasian language spoken mostly in Chechnya and by Chechen people"@en ;
+  skos:notation "ce" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33350> .
+
+lang:ch a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "차모로어"@ko , "Chamorro"@en ;
+  skos:definition "마리아나 제도에서 사용되는 말레이폴리네시아어(오스트로네시아어)군"@ko , "Malayo-Polynesian (Austronesian) language, spoken on the Mariana Islands"@en ;
+  skos:notation "ch" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33262> .
+
+lang:co a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "코르시카어"@ko , "Corsican"@en ;
+  skos:definition "peripheral Tuscan dialect group of Corsica and Sardinia"@en ;
+  skos:notation "co" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33111> .
+
+lang:cr a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "크리어"@ko , "Cree"@en ;
+  skos:definition "aboriginal language continuum spoken in Canada"@en ;
+  skos:notation "cr" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33390> .
+
+lang:cs a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "체코어"@ko , "Czech"@en ;
+  skos:definition "서슬라브어"@ko , "West Slavic language"@en ;
+  skos:notation "cs" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9056> .
+
+lang:cu a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "교회 슬라브어"@ko , "Church Slavonic"@en ;
+  skos:definition "old Slavic language used in the liturgy of some branches of the Orthodox Church"@en ;
+  skos:notation "cu" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33251> .
+
+lang:cv a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "추바시어"@ko , "Chuvash"@en ;
+  skos:definition "언어"@ko , "Turkic language spoken in central Russia, primarily in the Chuvash Republic and adjacent areas"@en ;
+  skos:notation "cv" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33348> .
+
+lang:cy a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "웨일스어"@ko , "Welsh"@en ;
+  skos:definition "Brittonic language spoken natively in Wales"@en ;
+  skos:notation "cy" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9309> .
+
+lang:da a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "덴마크어"@ko , "Danish"@en ;
+  skos:definition "덴마크에서 사용되는 북게르만어군 언어"@ko , "North Germanic language spoken in Northern Europe"@en ;
+  skos:notation "da" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9035> .
+
+lang:de a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "독일어"@ko , "German"@en ;
+  skos:definition "인도-유럽어족의 게르만어파에 속하며 독일 안팎에서 쓰이는 언어"@ko , "West Germanic language"@en ;
+  skos:notation "de" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q188> .
+
+lang:dv a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "디베히어"@ko , "Maldivian"@en ;
+  skos:definition "몰디브에서 사용되는 인도아리아어군 언어"@ko , "Indo-Aryan national language of the Maldives"@en ;
+  skos:notation "dv" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q32656> .
+
+lang:dz a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "종카어"@ko , "Dzongkha"@en ;
+  skos:definition "Sino-Tibetan language spoken in Bhutan"@en ;
+  skos:notation "dz" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33081> .
+
+lang:ee a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "에웨어"@ko , "Ewe"@en ;
+  skos:definition "가나, 토고 등에서 사용되는 언어"@ko , "Niger–Congo language spoken in southeastern Ghana and southern Togo"@en ;
+  skos:notation "ee" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q30005> .
+
+lang:el a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "현대 그리스어"@ko , "Modern Greek"@en ;
+  skos:definition "언어"@ko , "dialects and varieties of the Greek language spoken in the modern era"@en ;
+  skos:notation "el" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36510> .
+
+lang:en a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "영어"@ko , "English"@en ;
+  skos:definition "잉글랜드 지방에서 기원한 서게르만어군 언어"@ko , "West Germanic language"@en ;
+  skos:notation "en" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1860> .
+
+lang:eo a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "에스페란토"@ko , "Esperanto"@en ;
+  skos:definition "인공어의 하나"@ko , "international auxiliary language designed by L. L. Zamenhof"@en ;
+  skos:notation "eo" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q143> .
+
+lang:es a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "스페인어"@ko , "Spanish"@en ;
+  skos:definition "이베리아로망스어군에 속하는 로망스어"@ko , "Romance language originating in the Iberian Peninsula"@en ;
+  skos:notation "es" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1321> .
+
+lang:et a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "에스토니아어"@ko , "Estonian"@en ;
+  skos:definition "에스토니아의 공용어"@ko , "Finnic language"@en ;
+  skos:notation "et" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9072> .
+
+lang:eu a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "바스크어"@ko , "Basque"@en ;
+  skos:definition "language of the Basque people"@en ;
+  skos:notation "eu" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8752> .
+
+lang:fa a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "페르시아어"@ko , "Persian"@en ;
+  skos:definition "언어"@ko , "Western Iranian language"@en ;
+  skos:notation "fa" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9168> .
+
+lang:ff a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "풀라어"@ko , "Fula"@en ;
+  skos:definition "language of West Africa of the Senegambian branch of the Niger–Congo language family"@en ;
+  skos:notation "ff" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33454> .
+
+lang:fi a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "핀란드어"@ko , "Finnish"@en ;
+  skos:definition "핀란드의 공용어"@ko , "Finno-Ugric language mostly spoken in Finland"@en ;
+  skos:notation "fi" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1412> .
+
+lang:fj a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "피지어"@ko , "Fijian"@en ;
+  skos:definition "Austronesian language of the Malayo-Polynesian family spoken in Fiji"@en ;
+  skos:notation "fj" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33295> .
+
+lang:fo a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "페로어"@ko , "Faroese"@en ;
+  skos:definition "북게르만어군에 속하는 언어로 덴마크와 에스토니아에서 사용됨"@ko , "insular Nordic language spoken as a native language by the people of Faroe Islands"@en ;
+  skos:notation "fo" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25258> .
+
+lang:fr a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "프랑스어"@ko , "French"@en ;
+  skos:definition "인도유럽어족 로망스어군에 속하는 언어"@ko , "Romance language"@en ;
+  skos:notation "fr" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q150> .
+
+lang:fy a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "서프리슬란트어"@ko , "West Frisian"@en ;
+  skos:definition "West Germanic language spoken in Friesland"@en ;
+  skos:notation "fy" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q27175> .
+
+lang:ga a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아일랜드어"@ko , "Irish"@en ;
+  skos:definition "language native to Ireland"@en ;
+  skos:notation "ga" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9142> .
+
+lang:gd a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "스코틀랜드 게일어"@ko , "Scottish Gaelic"@en ;
+  skos:definition "Goidelic Celtic language of Scotland"@en ;
+  skos:notation "gd" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9314> .
+
+lang:gl a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "갈리시아어"@ko , "Galician"@en ;
+  skos:definition "Western Ibero-Romance language"@en ;
+  skos:notation "gl" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9307> .
+
+lang:gn a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "과라니어"@ko , "Guarani"@en ;
+  skos:definition "Tupian language of Paraguay, Argentina, Brazil and Bolivia, distinct groups within the Guaraní subgroup"@en ;
+  skos:notation "gn" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q35876> .
+
+lang:gu a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "구자라트어"@ko , "Gujarati"@en ;
+  skos:definition "언어"@ko , "Indo-Aryan language that is spoken in the Indian state of Gujarat"@en ;
+  skos:notation "gu" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q5137> .
+
+lang:gv a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "맨어"@ko , "Manx"@en ;
+  skos:definition "Celtic language spoken on the Isle of Man"@en ;
+  skos:notation "gv" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q12175> .
+
+lang:ha a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "하우사어"@ko , "Hausa"@en ;
+  skos:definition "Chadic language native to the Hausa people"@en ;
+  skos:notation "ha" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q56475> .
+
+lang:he a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "히브리어"@ko , "Hebrew"@en ;
+  skos:definition "아프리카아시아어족의 셈어파에 속하는 언어"@ko , "Northwest Semitic language"@en ;
+  skos:notation "he" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9288> .
+
+lang:hi a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "힌디어"@ko , "Hindi"@en ;
+  skos:definition "인도유럽어족의 인도이란어파에 속하는 언어"@ko , "Indo-Aryan language spoken in India"@en ;
+  skos:notation "hi" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1568> .
+
+lang:ho a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "히리 모투어"@ko , "Hiri Motu"@en ;
+  skos:definition "Austronesian language of Papua New Guinea"@en ;
+  skos:notation "ho" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33617> .
+
+lang:hr a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "크로아티아어"@ko , "Croatian"@en ;
+  skos:definition "크로아티아에서 사용하고 있는 언어"@ko , "South Slavic language spoken in Croatia"@en ;
+  skos:notation "hr" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q6654> .
+
+lang:ht a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아이티 크리올어"@ko , "Haitian Creole"@en ;
+  skos:definition "language spoken in Haiti"@en ;
+  skos:notation "ht" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33491> .
+
+lang:hu a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "헝가리어"@ko , "Hungarian"@en ;
+  skos:definition "Ugric language mainly spoken in Hungary and surrounding countries"@en ;
+  skos:notation "hu" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9067> .
+
+lang:hy a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아르메니아어"@ko , "Armenian"@en ;
+  skos:definition "인도유럽어족에 속하는 언어"@ko , "Indo-European language"@en ;
+  skos:notation "hy" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8785> .
+
+lang:hz a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "헤레로어"@ko , "Herero"@en ;
+  skos:definition "Bantu language of Nambia and Botswana"@en ;
+  skos:notation "hz" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33315> .
+
+lang:ia a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "인테르링구아"@ko , "Interlingua"@en ;
+  skos:definition "IALA가 만든 국제 보조어"@ko , "international auxiliary language created by IALA"@en ;
+  skos:notation "ia" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q35934> .
+
+lang:id a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "인도네시아어"@ko , "Indonesian"@en ;
+  skos:definition "인도네시아의 공용어"@ko , "official language of Indonesia"@en ;
+  skos:notation "id" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9240> .
+
+lang:ie a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "인테르링구에"@ko , "Interlingue"@en ;
+  skos:definition "구성된 언어"@ko , "international auxiliary language created 1922"@en ;
+  skos:notation "ie" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q35850> .
+
+lang:ig a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "이그보어"@ko , "Igbo"@en ;
+  skos:definition "Niger–Congo language of the Igbo people, mainly spoken in Nigeria"@en ;
+  skos:notation "ig" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33578> .
+
+lang:ii a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "눠쑤어"@ko , "Nuosu"@en ;
+  skos:definition "the prestige language of the Yi people"@en ;
+  skos:notation "ii" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34235> .
+
+lang:ik a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "이누피아트어"@ko , "Iñupiaq"@en ;
+  skos:definition "group of dialects of the Inuit language"@en ;
+  skos:notation "ik" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q27183> .
+
+lang:io a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "이도"@ko , "Ido"@en ;
+  skos:definition "constructed international auxiliary language"@ko , "constructed international auxiliary language"@en ;
+  skos:notation "io" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q35224> .
+
+lang:is a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "아이슬란드어"@ko , "Icelandic"@en ;
+  skos:definition "북게르만어군에 속하는 언어로 아이슬란드와 핀란드에서 사용됨"@ko , "North Germanic language mainly spoken in Iceland"@en ;
+  skos:notation "is" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q294> .
+
+lang:it a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "이탈리아어"@ko , "Italian"@en ;
+  skos:definition "이탈리아 중부 지역에서 기원한 로망스어"@ko , "Romance language"@en ;
+  skos:notation "it" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q652> .
+
+lang:iu a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "이누크티투트어"@ko , "Inuktitut"@en ;
+  skos:definition "name of several Inuit languages spoken in Canada"@en ;
+  skos:notation "iu" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q29921> .
+
+lang:ja a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "일본어"@ko , "Japanese"@en ;
+  skos:definition "일본의 공용어"@ko , "language spoken in East Asia"@en ;
+  skos:notation "ja" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q5287> .
+
+lang:jv a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "자와어"@ko , "Javanese"@en ;
+  skos:definition "Austronesian language"@en ;
+  skos:notation "jv" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33549> .
+
+lang:ka a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "조지아어"@ko , "Georgian"@en ;
+  skos:definition "조지아의 언어"@ko , "Kartvelian language"@en ;
+  skos:notation "ka" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8108> .
+
+lang:kg a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "콩고어"@ko , "Kongo"@en ;
+  skos:definition "앙골라와 두 콩고에 거주하는 콩고인이 사용하는 언어"@ko , "Bantu language spoken in Angola, Congo Brazzaville and Congo Kinshasa"@en ;
+  skos:notation "kg" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33702> .
+
+lang:ki a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "키쿠유어"@ko , "Gikuyu"@en ;
+  skos:definition "Bantu language in Kenya"@en ;
+  skos:notation "ki" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33587> .
+
+lang:kj a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "콰냐마어"@ko , "Kwanyama"@en ;
+  skos:definition "language of Angola and Namibia"@en ;
+  skos:notation "kj" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1405077> .
+
+lang:kk a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "카자흐어"@ko , "Kazakh"@en ;
+  skos:definition "Turkic language in Central Asia, state language of Kazakhstan"@en ;
+  skos:notation "kk" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9252> .
+
+lang:kl a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "그린란드어"@ko , "Greenlandic"@en ;
+  skos:definition "Eskimo-Aleut language spoken in Greenland"@en ;
+  skos:notation "kl" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25355> .
+
+lang:km a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "크메르어"@ko , "Khmer"@en ;
+  skos:definition "캄보디아 크메르족의 모국어이자 캄보디아의 공용어이다."@ko , "Austroasiatic language of Cambodia"@en ;
+  skos:notation "km" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9205> .
+
+lang:kn a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "칸나다어"@ko , "Kannada"@en ;
+  skos:definition "Dravidian language native to South India"@en ;
+  skos:notation "kn" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33673> .
+
+lang:ko a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "한국어"@ko , "Korean"@en ;
+  skos:definition "한반도와 중국 동북부 일부에서 사용되는 한국어족의 언어"@ko , "language native to the Korean Peninsula"@en ;
+  skos:notation "ko" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9176> .
+
+lang:kr a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "카누리어"@ko , "Kanuri"@en ;
+  skos:definition "Saharan language"@en ;
+  skos:notation "kr" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36094> .
+
+lang:ks a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "카슈미르어"@ko , "Kashmiri"@en ;
+  skos:definition "언어"@ko , "language from the Dardic subgroup of the Indo-Aryan languages"@en ;
+  skos:notation "ks" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33552> .
+
+lang:ku a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "쿠르드어"@ko , "Kurdish language"@en ;
+  skos:definition "Northwestern Iranian language"@en ;
+  skos:notation "ku" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36368> .
+
+lang:kv a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "코미어"@ko , "Komi"@en ;
+  skos:definition "Uralic language that is spoken on the Republic of Komi, Russia"@en ;
+  skos:notation "kv" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36126> .
+
+lang:kw a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "콘월어"@ko , "Cornish"@en ;
+  skos:definition "Brythonic Celtic language indigenous to Cornwall"@en ;
+  skos:notation "kw" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25289> .
+
+lang:ky a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "키르기스어"@ko , "Kyrgyz"@en ;
+  skos:definition "Kipchak Turkic language of Central Asia"@en ;
+  skos:notation "ky" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9255> .
+
+lang:la a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "라틴어"@ko , "Latin"@en ;
+  skos:definition "라티움 사람들이 쓰던 언어"@ko , "Indo-European language of the Italic branch"@en ;
+  skos:notation "la" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q397> .
+
+lang:lb a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "룩셈부르크어"@ko , "Luxembourgish"@en ;
+  skos:definition "서게르만어군의 언어 또는 언어변이형"@ko , "Germanic language or language variety spoken in Luxembourg"@en ;
+  skos:notation "lb" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9051> .
+
+lang:lg a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "루간다어"@ko , "Luganda"@en ;
+  skos:definition "Bantu language of Uganda"@en ;
+  skos:notation "lg" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33368> .
+
+lang:li a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "림뷔르흐어"@ko , "Limburgish"@en ;
+  skos:definition "Low Franconian language"@en ;
+  skos:notation "li" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q102172> .
+
+lang:ln a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "링갈라어"@ko , "Lingala"@en ;
+  skos:definition "반투어군의 언어"@ko , "Bantu language spoken in western Central Africa"@en ;
+  skos:notation "ln" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36217> .
+
+lang:lo a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "라오어"@ko , "Lao"@en ;
+  skos:definition "라오스의 국가 공용어"@ko , "Kra–Dai language of Southeast Asia"@en ;
+  skos:notation "lo" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9211> .
+
+lang:lt a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "리투아니아어"@ko , "Lithuanian"@en ;
+  skos:definition "리투아니아에서 사용되는 언어"@ko , "Baltic language spoken in Lithuania"@en ;
+  skos:notation "lt" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9083> .
+
+lang:lu a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "루바-카탕가어"@ko , "Luba-Katanga"@en ;
+  skos:definition "Bantu language"@en ;
+  skos:notation "lu" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36157> .
+
+lang:lv a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "라트비아어"@ko , "Latvian"@en ;
+  skos:definition "라트비아에서 사용되는 언어"@ko , "Baltic language, official in Latvia and the European Union"@en ;
+  skos:notation "lv" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9078> .
+
+lang:mg a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "말라가시어"@ko , "Malagasy"@en ;
+  skos:definition "마다가스카르의 공용어, 국어"@ko , "language spoken in Madagascar"@en ;
+  skos:notation "mg" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7930> .
+
+lang:mh a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "마셜어"@ko , "Marshallese"@en ;
+  skos:definition "Micronesian language"@en ;
+  skos:notation "mh" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36280> .
+
+lang:mi a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "마오리어"@ko , "Māori"@en ;
+  skos:definition "마오리족의 언어"@ko , "Polynesian language spoken in New Zealand"@en ;
+  skos:notation "mi" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36451> .
+
+lang:mk a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "마케도니아어"@ko , "Macedonian"@en ;
+  skos:definition "북마케도니아에서 사용하는 언어"@ko , "South Slavic language mostly spoken in North Macedonia"@en ;
+  skos:notation "mk" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9296> .
+
+lang:ml a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "말라얄람어"@ko , "Malayalam"@en ;
+  skos:definition "Dravidian language of Southern India"@en ;
+  skos:notation "ml" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36236> .
+
+lang:mn a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "몽골어"@ko , "Mongolian"@en ;
+  skos:definition "몽골의 공용어"@ko , "official language of Mongolia"@en ;
+  skos:notation "mn" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9246> .
+
+lang:mr a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "마라티어"@ko , "Marathi"@en ;
+  skos:definition "인도아리아어군의 언어"@ko , "Indo-Aryan language"@en ;
+  skos:notation "mr" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1571> .
+
+lang:ms a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "말레이어"@ko , "Malay"@en ;
+  skos:definition "오스트로네시아어족의 언어"@ko , "Austronesian macrolanguage, basis for Malaysian Malay and Indonesian"@en ;
+  skos:notation "ms" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9237> .
+
+lang:mt a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "몰타어"@ko , "Maltese"@en ;
+  skos:definition "Semitic language spoken mostly in Malta"@en ;
+  skos:notation "mt" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9166> .
+
+lang:my a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "버마어"@ko , "Burmese"@en ;
+  skos:definition "미얀마의 공용어"@ko , "Sino-Tibetan language of Myanmar"@en ;
+  skos:notation "my" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9228> .
+
+lang:na a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "나우루어"@ko , "Nauruan"@en ;
+  skos:definition "Austronesian language spoken in Nauru"@en ;
+  skos:notation "na" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13307> .
+
+lang:nb a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "노르웨이어 보크몰"@ko , "Bokmål"@en ;
+  skos:definition "노르웨이의 공식 표준 문어"@ko , "one of two official written standards for the Norwegian language"@en ;
+  skos:notation "nb" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25167> .
+
+lang:nd a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "북은데벨레어"@ko , "Northern Ndebele"@en ;
+  skos:definition "짐바브웨와 보츠와나에서 사용되는 반투어"@ko , "language belonging to the Nguni group of Bantu languages, one of the official languages of Zimbabwe"@en ;
+  skos:notation "nd" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q35613> .
+
+lang:ne a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "네팔어"@ko , "Nepali"@en ;
+  skos:definition "네팔의 공용어"@ko , "official language of Nepal"@en ;
+  skos:notation "ne" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33823> .
+
+lang:ng a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "은동가어"@ko , "Ndonga"@en ;
+  skos:definition "Bantu language spoken in Namibia and parts of Angola"@en ;
+  skos:notation "ng" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33900> .
+
+lang:nl a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "네덜란드어"@ko , "Dutch"@en ;
+  skos:definition "인도-유럽어족의 게르만어파에 속하며 네덜란드 안팎에서 쓰이는 언어"@ko , "West Germanic language"@en ;
+  skos:notation "nl" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7411> .
+
+lang:nn a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "노르웨이어 뉘노르스크"@ko , "Nynorsk"@en ;
+  skos:definition "one of two official written standards for the Norwegian language"@en ;
+  skos:notation "nn" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25164> .
+
+lang:no a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "노르웨이어"@ko , "Norwegian"@en ;
+  skos:definition "North Germanic language spoken in Norway"@en ;
+  skos:notation "no" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9043> .
+
+lang:nr a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "남은데벨레어"@ko , "Southern Ndebele"@en ;
+  skos:definition "language belonging to the Nguni group of Bantu languages, one of the official languages of South Africa"@en ;
+  skos:notation "nr" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36785> .
+
+lang:nv a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "나바호어"@ko , "Navajo"@en ;
+  skos:definition "아메리카 원주민인 나바호족의 언어"@ko , "Athabaskan language of Na-Dené stock spoken in the southwestern United States"@en ;
+  skos:notation "nv" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13310> .
+
+lang:ny a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "치체와어"@ko , "Chewa"@en ;
+  skos:definition "반투어군의 언어"@ko , "language of the Bantu language family"@en ;
+  skos:notation "ny" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33273> .
+
+lang:oc a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "오크어"@ko , "Occitan"@en ;
+  skos:definition "Romance language of Western Europe"@en ;
+  skos:notation "oc" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q14185> .
+
+lang:oj a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "오지브와어"@ko , "Ojibwe"@en ;
+  skos:definition "Central Algonquian language"@en ;
+  skos:notation "oj" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33875> .
+
+lang:om a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "오로모어"@ko , "Oromo"@en ;
+  skos:definition "에티오피아, 케냐 등에서 사용되는 쿠시어파 언어"@ko , "Cushitic language"@en ;
+  skos:notation "om" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33864> .
+
+lang:or a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "오리야어"@ko , "Odia"@en ;
+  skos:definition "Indo-Aryan language"@en ;
+  skos:notation "or" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33810> .
+
+lang:os a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "오세트어"@ko , "Ossetian"@en ;
+  skos:notation "os" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33968> .
+
+lang:pa a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "펀자브어"@ko , "Punjabi"@en ;
+  skos:definition "Indo-Aryan language spoken in the Punjab region of Pakistan and India"@en ;
+  skos:notation "pa" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q58635> .
+
+lang:pi a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "팔리어"@ko , "Pali"@en ;
+  skos:definition "종교적으로 만 쓰이는 사어"@ko , "Indo-Aryan language native to the Indian subcontinent"@en ;
+  skos:notation "pi" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36727> .
+
+lang:pl a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "폴란드어"@ko , "Polish"@en ;
+  skos:definition "서슬라브어군에 속하는 언어로 폴란드의 공용어"@ko , "West Slavic language"@en ;
+  skos:notation "pl" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q809> .
+
+lang:ps a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "파슈토어"@ko , "Pashto"@en ;
+  skos:definition "언어"@ko , "Indo-Aryan language of Afghanistan and Pakistan"@en ;
+  skos:notation "ps" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q58680> .
+
+lang:pt a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "포르투갈어"@ko , "Portuguese"@en ;
+  skos:definition "인도유럽어족 로망스어군에 속하는 언어"@ko , "Western Romance language"@en ;
+  skos:notation "pt" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q5146> .
+
+lang:qu a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "케추아어"@ko , "Quechua"@en ;
+  skos:definition "language family spoken primarily in the Andes region of South America"@en ;
+  skos:notation "qu" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q5218> .
+
+lang:rm a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "로만슈어"@ko , "Romansh"@en ;
+  skos:definition "독일어, 이탈리아어, 프랑스어와 함께 스위스에서 쓰이는 네 국어중 하나"@ko , "Romance language spoken in the Swiss canton of Grisons (Graubünden)"@en ;
+  skos:notation "rm" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13199> .
+
+lang:rn a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "키룬디어"@ko , "Kirundi"@en ;
+  skos:definition "Bantu language"@en ;
+  skos:notation "rn" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33583> .
+
+lang:ro a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "루마니아어"@ko , "Romanian"@en ;
+  skos:definition "부쿠레슈티를 중심으로 하는 로망스어군의 언어 중 하나"@ko , "Romance language"@en ;
+  skos:notation "ro" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7913> .
+
+lang:ru a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "러시아어"@ko , "Russian"@en ;
+  skos:definition "인도유럽어족 슬라브어파 동슬라브어군에 속하는 언어"@ko , "East Slavic language"@en ;
+  skos:notation "ru" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7737> .
+
+lang:rw a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "키냐르완다어"@ko , "Kinyarwanda"@en ;
+  skos:definition "Bantu language spoken in Central Africa and East Africa, official in Rwanda"@en ;
+  skos:notation "rw" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33573> .
+
+lang:sa a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "산스크리트어"@ko , "Sanskrit"@en ;
+  skos:definition "인도의 고전어"@ko , "ancient Indo-Aryan language of South Asia"@en ;
+  skos:notation "sa" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11059> .
+
+lang:sc a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "사르데냐어"@ko , "Sardinian"@en ;
+  skos:definition "사르데냐섬에서 쓰이는 로망스어군 언어"@ko , "Romance language indigenous to the island of Sardinia"@en ;
+  skos:notation "sc" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33976> .
+
+lang:sd a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "신디어"@ko , "Sindhi"@en ;
+  skos:definition "남아시아에서 쓰이는 인도유럽어족의 언어"@ko , "Indo-Aryan language spoken in Pakistan and India"@en ;
+  skos:notation "sd" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33997> .
+
+lang:se a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "북부 사미어"@ko , "Northern Sami"@en ;
+  skos:definition "most widely spoken of all Sámi languages"@en ;
+  skos:notation "se" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33947> .
+
+lang:sg a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "상고어"@ko , "Sango"@en ;
+  skos:definition "Ngbandi-based creole of the Central African Republic"@en ;
+  skos:notation "sg" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33954> .
+
+lang:si a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "싱할라어"@ko , "Sinhala"@en ;
+  skos:definition "스리랑카에서 사용되는 인도아리아어군 언어"@ko , "Indo-Aryan language native to Sri Lanka"@en ;
+  skos:notation "si" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13267> .
+
+lang:sk a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "슬로바키아어"@ko , "Slovak"@en ;
+  skos:definition "서슬라브어"@ko , "West Slavic language native to Slovakia"@en ;
+  skos:notation "sk" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9058> .
+
+lang:sl a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "슬로베니아어"@ko , "Slovene"@en ;
+  skos:definition "슬로베니아에서 사용하는 언어"@ko , "South Slavic language spoken primarily in Slovenia"@en ;
+  skos:notation "sl" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9063> .
+
+lang:sm a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "사모아어"@ko , "Samoan"@en ;
+  skos:definition "language of the Samoan Islands"@en ;
+  skos:notation "sm" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34011> .
+
+lang:sn a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "쇼나어"@ko , "Shona"@en ;
+  skos:definition "Bantu language of Zimbabwe and Mozambique"@en ;
+  skos:notation "sn" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34004> .
+
+lang:so a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "소말리어"@ko , "Somali"@en ;
+  skos:definition "Afroasiatic language belonging to the Cushitic branch"@en ;
+  skos:notation "so" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13275> .
+
+lang:sq a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "알바니아어"@ko , "Albanian"@en ;
+  skos:definition "인도유럽어족에 속하는 언어"@ko , "Indo-European language, spoken primarily in Albania, Kosovo, North Macedonia, and Montenegro"@en ;
+  skos:notation "sq" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8748> .
+
+lang:sr a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "세르비아어"@ko , "Serbian"@en ;
+  skos:definition "세르비아에서 사용하고 있는 언어"@ko , "standardized variety of Serbo-Croatian language used by Serbs"@en ;
+  skos:notation "sr" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9299> .
+
+lang:ss a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "스와티어"@ko , "Swazi"@en ;
+  skos:definition "반투어군의 언어"@ko , "language of the Swazi people"@en ;
+  skos:notation "ss" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34014> .
+
+lang:st a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "소토어"@ko , "Sesotho"@en ;
+  skos:definition "반투어군의 언어"@ko , "Southern Bantu language"@en ;
+  skos:notation "st" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34340> .
+
+lang:su a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "순다어"@ko , "Sundanese"@en ;
+  skos:definition "language spoken in Indonesia"@en ;
+  skos:notation "su" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34002> .
+
+lang:sv a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "스웨덴어"@ko , "Swedish"@en ;
+  skos:definition "북게르만어군에 속하는 언어로 스웨덴과 핀란드에서 사용됨"@ko , "North Germanic language spoken in Sweden and Finland"@en ;
+  skos:notation "sv" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9027> .
+
+lang:sw a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "스와힐리어"@ko , "Swahili"@en ;
+  skos:definition "동아프리카에서 주로 사용되는 반투어"@ko , "Bantu language spoken mainly in East Africa"@en ;
+  skos:notation "sw" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7838> .
+
+lang:ta a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "타밀어"@ko , "Tamil"@en ;
+  skos:definition "Dravidian language native to South India and Sri Lanka"@en ;
+  skos:notation "ta" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q5885> .
+
+lang:te a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "텔루구어"@ko , "Telugu"@en ;
+  skos:definition "Dravidian language native to South India"@en ;
+  skos:notation "te" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8097> .
+
+lang:tg a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "타지크어"@ko , "Tajik"@en ;
+  skos:definition "페르시아어의 한 방언으로, 타지키스탄의 공용어이다."@ko , "language spoken in Tajikistan"@en ;
+  skos:notation "tg" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9260> .
+
+lang:th a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "태국어"@ko , "Thai"@en ;
+  skos:definition "태국의 국가 공용어"@ko , "Tai language"@en ;
+  skos:notation "th" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9217> .
+
+lang:ti a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "티그리냐어"@ko , "Tigrinya"@en ;
+  skos:definition "Semitic language spoken in Ethiopia and Eritrea"@en ;
+  skos:notation "ti" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34124> .
+
+lang:tk a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "투르크멘어"@ko , "Turkmen"@en ;
+  skos:definition "투르크어족에 속하는 언어"@ko , "Oghuz Turkic language of Central Asia"@en ;
+  skos:notation "tk" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9267> .
+
+lang:tl a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "타갈로그어"@ko , "Tagalog"@en ;
+  skos:definition "오스트로네시아어족의 언어"@ko , "Austronesian language; native language of the Tagalog ethnic group"@en ;
+  skos:notation "tl" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34057> .
+
+lang:tn a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "츠와나어"@ko , "Tswana"@en ;
+  skos:definition "반투어군의 언어"@ko , "Bantu language of Botswana and South Africa"@en ;
+  skos:notation "tn" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34137> .
+
+lang:to a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "통가어"@ko , "Tongan"@en ;
+  skos:definition "Polynesian language"@en ;
+  skos:notation "to" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34094> .
+
+lang:tr a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "튀르키예어"@ko , "Turkish"@en ;
+  skos:definition "튀르크어족에 속하는 언어"@ko , "Oghuz Turkic language of the Turkish people"@en ;
+  skos:notation "tr" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q256> .
+
+lang:ts a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "총가어"@ko , "Tsonga"@en ;
+  skos:definition "반투어군의 언어"@ko , "Bantu language of the Tsonga people of southern Africa"@en ;
+  skos:notation "ts" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34327> .
+
+lang:tt a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "타타르어"@ko , "Tatar"@en ;
+  skos:definition "언어"@ko , "Turkic language spoken by Tatars"@en ;
+  skos:notation "tt" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25285> .
+
+lang:tw a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "트위어"@ko , "Twi"@en ;
+  skos:definition "dialect of the Akan language in Ghana"@en ;
+  skos:notation "tw" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36850> .
+
+lang:ty a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "타히티어"@ko , "Tahitian"@en ;
+  skos:definition "language of French Polynesia without official language status"@en ;
+  skos:notation "ty" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34128> .
+
+lang:ug a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "위구르어"@ko , "Uyghur"@en ;
+  skos:definition "중앙 아시아의 언어"@ko , "Turkic language spoken by the Uyghur people"@en ;
+  skos:notation "ug" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13263> .
+
+lang:uk a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "우크라이나어"@ko , "Ukrainian"@en ;
+  skos:definition "동슬라브어군의 언어"@ko , "East Slavic language"@en ;
+  skos:notation "uk" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8798> .
+
+lang:ur a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "우르두어"@ko , "Urdu"@en ;
+  skos:definition "인도아리아어군의 일종"@ko , "Indo-Aryan language spoken in South Asia"@en ;
+  skos:notation "ur" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1617> .
+
+lang:uz a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "우즈베크어"@ko , "Uzbek"@en ;
+  skos:definition "투르크어족에 속하는 언어"@ko , "Turkic language"@en ;
+  skos:notation "uz" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9264> .
+
+lang:ve a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "벤다어"@ko , "Venda"@en ;
+  skos:definition "반투어군의 언어"@ko , "language of the Venda people"@en ;
+  skos:notation "ve" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q32704> .
+
+lang:vi a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "베트남어"@ko , "Vietnamese"@en ;
+  skos:definition "베트남의 언어"@ko , "Austroasiatic language originating in Vietnam"@en ;
+  skos:notation "vi" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9199> .
+
+lang:vo a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "볼라퓌크"@ko , "Volapük"@en ;
+  skos:definition "constructed international auxiliary language"@en ;
+  skos:notation "vo" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q36986> .
+
+lang:wa a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "왈롱어"@ko , "Walloon"@en ;
+  skos:definition "Romance language indigenous to Belgium and France"@en ;
+  skos:notation "wa" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34219> .
+
+lang:wo a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "월로프어"@ko , "Wolof"@en ;
+  skos:definition "language of Senegal, the Gambia, and Mauritania"@en ;
+  skos:notation "wo" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34257> .
+
+lang:xh a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "코사어"@ko , "Xhosa"@en ;
+  skos:definition "Nguni language of southern South Africa"@en ;
+  skos:notation "xh" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13218> .
+
+lang:yi a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "이디시어"@ko , "Yiddish"@en ;
+  skos:definition "유대인들이 쓰는 서게르만어군 언어이다."@ko , "High German-derived language used by Ashkenazi Jews"@en ;
+  skos:notation "yi" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8641> .
+
+lang:yo a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "요루바어"@ko , "Yoruba"@en ;
+  skos:definition "서아프리카에서 쓰이는 언어"@ko , "Niger-Congo language spoken in West Africa"@en ;
+  skos:notation "yo" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34311> .
+
+lang:za a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "좡어"@ko , "Zhuang"@en ;
+  skos:definition "any of various Tai languages used by the Zhuang people"@en ;
+  skos:notation "za" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13216> .
+
+lang:zh a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "중국어"@ko , "Chinese"@en ;
+  skos:definition "중국의 언어"@ko , "language group of the Sinitic languages"@en ;
+  skos:notation "zh" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7850> .
+
+lang:zu a skos:Concept ;
+  skos:inScheme lang: ;
+  skos:topConceptOf lang: ;
+  skos:prefLabel "줄루어"@ko , "Zulu"@en ;
+  skos:definition "남아프리카 공화국과 주변국에서 사용되는 언어"@ko , "Nguni language of eastern South Africa and neighbouring countries"@en ;
+  skos:notation "zu" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q10179> .
+

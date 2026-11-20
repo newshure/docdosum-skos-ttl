@@ -1,0 +1,1440 @@
+# 통화 (Currencies) — SKOS ConceptScheme
+# 생성: tools/build.sh (직접 고치지 말 것 — tools/headers, tools/lists, overrides 를 고친다)
+# 네임스페이스를 바꾸려면 아래 ccy: 한 줄만 바꾼다.
+@prefix ccy: <https://vocab.theknowledges.net/skos/currency/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ccy: a skos:ConceptScheme ;
+  skos:prefLabel "통화"@ko , "Currencies"@en ;
+  dct:title "통화"@ko , "Currencies"@en ;
+  dct:description "ISO 4217 현행 통화 코드 (SIX List One 기준). 이름·설명은 Wikidata(CC0)."@ko , "Active ISO 4217 currency codes (per SIX List One). Labels from Wikidata (CC0)."@en ;
+  dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+  dct:created "2026-11-20"^^xsd:date ;
+  owl:versionInfo "0.1.0" ;
+  dct:source <https://www.six-group.com/en/products-services/financial-information/data-standards.html> ;
+  dct:source <https://www.wikidata.org/wiki/Property:P498> .
+
+ccy: skos:hasTopConcept ccy:AED , ccy:AFN , ccy:ALL , ccy:AMD , ccy:AOA , ccy:ARS , ccy:AUD , ccy:AWG , ccy:AZN , ccy:BAM , ccy:BBD , ccy:BDT , ccy:BHD , ccy:BIF , ccy:BMD , ccy:BND , ccy:BOB , ccy:BOV , ccy:BRL , ccy:BSD , ccy:BTN , ccy:BWP , ccy:BYN , ccy:BZD , ccy:CAD , ccy:CDF , ccy:CHE , ccy:CHF , ccy:CHW , ccy:CLF , ccy:CLP , ccy:CNY , ccy:COP , ccy:COU , ccy:CRC , ccy:CUP , ccy:CVE , ccy:CZK , ccy:DJF , ccy:DKK , ccy:DOP , ccy:DZD , ccy:EGP , ccy:ERN , ccy:ETB , ccy:EUR , ccy:FJD , ccy:FKP , ccy:GBP , ccy:GEL , ccy:GHS , ccy:GIP , ccy:GMD , ccy:GNF , ccy:GTQ , ccy:GYD , ccy:HKD , ccy:HNL , ccy:HTG , ccy:HUF , ccy:IDR , ccy:ILS , ccy:INR , ccy:IQD , ccy:IRR , ccy:ISK , ccy:JMD , ccy:JOD , ccy:JPY , ccy:KES , ccy:KGS , ccy:KHR , ccy:KMF , ccy:KPW , ccy:KRW , ccy:KWD , ccy:KYD , ccy:KZT , ccy:LAK , ccy:LBP , ccy:LKR , ccy:LRD , ccy:LSL , ccy:LYD , ccy:MAD , ccy:MDL , ccy:MGA , ccy:MKD , ccy:MMK , ccy:MNT , ccy:MOP , ccy:MRU , ccy:MUR , ccy:MVR , ccy:MWK , ccy:MXN , ccy:MXV , ccy:MYR , ccy:MZN , ccy:NAD , ccy:NGN , ccy:NIO , ccy:NOK , ccy:NPR , ccy:NZD , ccy:OMR , ccy:PAB , ccy:PEN , ccy:PGK , ccy:PHP , ccy:PKR , ccy:PLN , ccy:PYG , ccy:QAR , ccy:RON , ccy:RSD , ccy:RUB , ccy:RWF , ccy:SAR , ccy:SBD , ccy:SCR , ccy:SDG , ccy:SEK , ccy:SGD , ccy:SHP , ccy:SLE , ccy:SOS , ccy:SRD , ccy:SSP , ccy:STN , ccy:SVC , ccy:SYP , ccy:SZL , ccy:THB , ccy:TJS , ccy:TMT , ccy:TND , ccy:TOP , ccy:TRY , ccy:TTD , ccy:TWD , ccy:TZS , ccy:UAH , ccy:UGX , ccy:USD , ccy:USN , ccy:UYI , ccy:UYU , ccy:UYW , ccy:UZS , ccy:VED , ccy:VES , ccy:VND , ccy:VUV , ccy:WST , ccy:XAD , ccy:XAF , ccy:XAG , ccy:XAU , ccy:XBA , ccy:XBB , ccy:XBC , ccy:XBD , ccy:XCD , ccy:XCG , ccy:XDR , ccy:XOF , ccy:XPD , ccy:XPF , ccy:XPT , ccy:XSU , ccy:XTS , ccy:XUA , ccy:XXX , ccy:YER , ccy:ZAR , ccy:ZMW , ccy:ZWG .
+
+ccy:AED a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "아랍에미리트 디르함"@ko , "United Arab Emirates dirham"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "AED" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q200294> .
+
+ccy:AFN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "아프가니스탄 아프가니"@ko , "afghani"@en ;
+  skos:definition "아프가니스탄의 통화"@ko , "currency of Afghanistan"@en ;
+  skos:notation "AFN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q199471> .
+
+ccy:ALL a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "알바니아 렉"@ko , "Albanian lek"@en ;
+  skos:definition "Albanian currency"@en ;
+  skos:notation "ALL" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q125999> .
+
+ccy:AMD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "아르메니아 드람"@ko , "Armenian dram"@en ;
+  skos:definition "아르메니아의 통화"@ko , "official currency of Armenia"@en ;
+  skos:notation "AMD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q130498> .
+
+ccy:AOA a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "앙골라 콴자"@ko , "kwanza"@en ;
+  skos:definition "currency of Angola"@en ;
+  skos:notation "AOA" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q200337> .
+
+ccy:ARS a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "아르헨티나 페소"@ko , "Argentine convertible peso"@en ;
+  skos:definition "아르헨티나의 통화"@ko , "currency of Argentina since 1992"@en ;
+  skos:notation "ARS" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q199578> .
+
+ccy:AUD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "오스트레일리아 달러"@ko , "Australian dollar"@en ;
+  skos:definition "오스트레일리아(호주)의 공식 화폐"@ko , "official currency of Australia; also officially used in Kiribati, Nauru, and Tuvalu"@en ;
+  skos:notation "AUD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q259502> .
+
+ccy:AWG a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "아루바 플로린"@ko , "Aruban florin"@en ;
+  skos:definition "currency of Aruba"@en ;
+  skos:notation "AWG" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q232270> .
+
+ccy:AZN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "아제르바이잔 마나트"@ko , "Azerbaijani manat"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "AZN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q483725> .
+
+ccy:BAM a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "보스니아 헤르체고비나 태환 마르카"@ko , "convertible mark"@en ;
+  skos:definition "보스니아 헤르체고비나의 통화"@ko , "currency of Bosnia and Herzegovina"@en ;
+  skos:notation "BAM" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q179620> .
+
+ccy:BBD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "바베이도스 달러"@ko , "Barbadian dollar"@en ;
+  skos:definition "currency of Barbados"@en ;
+  skos:notation "BBD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q194351> .
+
+ccy:BDT a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "방글라데시 타카"@ko , "Bangladeshi taka"@en ;
+  skos:definition "currency of Bangladesh"@en ;
+  skos:notation "BDT" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q194453> .
+
+ccy:BHD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "바레인 디나르"@ko , "Bahraini dinar"@en ;
+  skos:definition "currency of Bahrain"@en ;
+  skos:notation "BHD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q201871> .
+
+ccy:BIF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "부룬디 프랑"@ko , "Burundian franc"@en ;
+  skos:definition "currency of Burundi"@en ;
+  skos:notation "BIF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q238007> .
+
+ccy:BMD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "버뮤다 달러"@ko , "Bermudian dollar"@en ;
+  skos:definition "버뮤다 제도의 통화"@ko , "currency of Bermuda"@en ;
+  skos:notation "BMD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q210478> .
+
+ccy:BND a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "브루나이 달러"@ko , "Brunei dollar"@en ;
+  skos:definition "브루나이의 통화"@ko , "monetary currency of the Sultanate of Brunei"@en ;
+  skos:notation "BND" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q206319> .
+
+ccy:BOB a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "볼리비아 볼리비아노"@ko , "boliviano"@en ;
+  skos:definition "currency of Bolivia"@en ;
+  skos:notation "BOB" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q200737> .
+
+ccy:BOV a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "볼리비아 Mvdol"@ko , "Mvdol"@en ;
+  skos:definition "Bolivial currency, as a maintained value between Bolivian bolivar and US dollar"@en ;
+  skos:notation "BOV" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q5731551> .
+
+ccy:BRL a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "브라질 헤알"@ko , "Brazilian real"@en ;
+  skos:definition "브라질의 통화"@ko , "Brazilian currency since 1994"@en ;
+  skos:notation "BRL" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q173117> .
+
+ccy:BSD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "바하마 달러"@ko , "Bahamian dollar"@en ;
+  skos:definition "monetary currency of the Bahamas"@en ;
+  skos:notation "BSD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q194339> .
+
+ccy:BTN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "부탄 눌트럼"@ko , "ngultrum"@en ;
+  skos:definition "currency of Bhutan"@en ;
+  skos:notation "BTN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q201799> .
+
+ccy:BWP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "보츠와나 풀라"@ko , "Botswana pula"@en ;
+  skos:definition "보츠와나의 통화"@ko , "official currency of Botswana"@en ;
+  skos:notation "BWP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q186794> .
+
+ccy:BYN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "벨라루스 루블"@ko , "Belarusian ruble"@en ;
+  skos:definition "Belarusian currency since 2016"@en ;
+  skos:notation "BYN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q21531507> .
+
+ccy:BZD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "벨리즈 달러"@ko , "Belize dollar"@en ;
+  skos:definition "official currency of Belize"@en ;
+  skos:notation "BZD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q275112> .
+
+ccy:CAD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "캐나다 달러"@ko , "Canadian dollar"@en ;
+  skos:definition "캐나다의 통화"@ko , "currency of Canada"@en ;
+  skos:notation "CAD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1104069> .
+
+ccy:CDF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "콩고 프랑"@ko , "Congolese franc"@en ;
+  skos:definition "currency of the Democratic Republic of the Congo"@en ;
+  skos:notation "CDF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4734> .
+
+ccy:CHE a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "WIR 유로"@ko , "WIR Euro"@en ;
+  skos:definition "complementary currency system in Switzerland"@en ;
+  skos:notation "CHE" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q115184017> .
+
+ccy:CHF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "스위스 프랑"@ko , "Swiss franc"@en ;
+  skos:definition "스위스와 리히텐슈타인의 통화"@ko , "currency of Switzerland and Liechtenstein"@en ;
+  skos:notation "CHF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25344> .
+
+ccy:CHW a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "WIR 프랑"@ko , "WIR Franc"@en ;
+  skos:definition "independent complementary currency system in Switzerland"@en ;
+  skos:notation "CHW" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q107543281> .
+
+ccy:CLF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "칠레 개발단위(UF)"@ko , "Unidad de Fomento"@en ;
+  skos:definition "Chilean billing currency"@en ;
+  skos:notation "CLF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1573250> .
+
+ccy:CLP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "칠레 페소"@ko , "Chilean peso"@en ;
+  skos:definition "currency of Chile"@en ;
+  skos:notation "CLP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q200050> .
+
+ccy:CNY a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "런민비"@ko , "renminbi"@en ;
+  skos:definition "중화인민공화국의 공식 통화"@ko , "official currency of the People's Republic of China"@en ;
+  skos:notation "CNY" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q39099> .
+
+ccy:COP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "콜롬비아 페소"@ko , "Colombian peso"@en ;
+  skos:definition "currency of Colombia"@en ;
+  skos:notation "COP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q244819> .
+
+ccy:COU a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "콜롬비아 실질가치단위"@ko , "Unidad de Valor Real"@en ;
+  skos:definition "Colombian accounting currency unit"@en ;
+  skos:notation "COU" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q73016560> .
+
+ccy:CRC a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "코스타리카 콜론"@ko , "Costa Rican colón"@en ;
+  skos:definition "코스타리카의 통화"@ko , "currency of Costa Rica"@en ;
+  skos:notation "CRC" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q242915> .
+
+ccy:CUP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "쿠바 페소"@ko , "Cuban peso"@en ;
+  skos:definition "currency of Cuba"@en ;
+  skos:notation "CUP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q201505> .
+
+ccy:CVE a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "카보베르데 이스쿠두"@ko , "Cape Verdean escudo"@en ;
+  skos:definition "카보베르데의 통화"@ko , "currency of the Republic of Cape Verde"@en ;
+  skos:notation "CVE" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4591> .
+
+ccy:CZK a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "체코 코루나"@ko , "Czech koruna"@en ;
+  skos:definition "체코의 통화 단위"@ko , "currency of the Czech Republic"@en ;
+  skos:notation "CZK" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q131016> .
+
+ccy:DJF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "지부티 프랑"@ko , "Djiboutian franc"@en ;
+  skos:definition "지부티의 통화"@ko , "currency of Djibouti"@en ;
+  skos:notation "DJF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4594> .
+
+ccy:DKK a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "덴마크 크로네"@ko , "Danish krone"@en ;
+  skos:definition "official currency of Denmark, Greenland and the Faroe Islands"@en ;
+  skos:notation "DKK" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25417> .
+
+ccy:DOP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "도미니카 페소"@ko , "Dominican peso"@en ;
+  skos:definition "currency of the Dominican Republic"@en ;
+  skos:notation "DOP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q242922> .
+
+ccy:DZD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "알제리 디나르"@ko , "Algerian dinar"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "DZD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q199674> .
+
+ccy:EGP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "이집트 파운드"@ko , "Egyptian pound"@en ;
+  skos:definition "official currency of Egypt"@en ;
+  skos:notation "EGP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q199462> .
+
+ccy:ERN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "에리트레아 낙파"@ko , "nakfa"@en ;
+  skos:definition "에리트레아의 통화"@ko , "currency of Eritrea"@en ;
+  skos:notation "ERN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q171503> .
+
+ccy:ETB a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "에티오피아 비르"@ko , "bir"@en ;
+  skos:definition "currency of Ethiopia"@en ;
+  skos:notation "ETB" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q206243> .
+
+ccy:EUR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "유로"@ko , "euro"@en ;
+  skos:definition "유럽 연합의 공식 통화"@ko , "currency of most countries in the European Union"@en ;
+  skos:notation "EUR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4916> .
+
+ccy:FJD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "피지 달러"@ko , "Fijian dollar"@en ;
+  skos:definition "currency of Fiji"@en ;
+  skos:notation "FJD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4592> .
+
+ccy:FKP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "포클랜드 제도 파운드"@ko , "Falkland Islands pound"@en ;
+  skos:definition "monetary currency of the Falkland Islands"@en ;
+  skos:notation "FKP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q330044> .
+
+ccy:GBP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "파운드 스털링"@ko , "pound sterling"@en ;
+  skos:definition "영국의 통화"@ko , "official currency of the United Kingdom and other territories"@en ;
+  skos:notation "GBP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25224> .
+
+ccy:GEL a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "조지아 라리"@ko , "Georgian lari"@en ;
+  skos:definition "currency of Georgia"@en ;
+  skos:notation "GEL" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4608> .
+
+ccy:GHS a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "가나 세디"@ko , "Ghana cedi"@en ;
+  skos:definition "currency of Ghana"@en ;
+  skos:notation "GHS" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q183530> .
+
+ccy:GIP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "지브롤터 파운드"@ko , "Gibraltar pound"@en ;
+  skos:definition "지브롤터의 통화"@ko , "currency"@en ;
+  skos:notation "GIP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q41429> .
+
+ccy:GMD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "감비아 달라시"@ko , "dalasi"@en ;
+  skos:definition "감비아의 통화"@ko , "currency of the Gambia"@en ;
+  skos:notation "GMD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q202885> .
+
+ccy:GNF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "기니 프랑"@ko , "Guinean franc"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "GNF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q213311> .
+
+ccy:GTQ a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "과테말라 케찰"@ko , "quetzal"@en ;
+  skos:definition "currency of Guatemala"@en ;
+  skos:notation "GTQ" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q207396> .
+
+ccy:GYD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "가이아나 달러"@ko , "Guyanese dollar"@en ;
+  skos:definition "가이아나의 통화"@ko , "currency used in Guyana"@en ;
+  skos:notation "GYD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q213005> .
+
+ccy:HKD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "홍콩 달러"@ko , "Hong Kong dollar"@en ;
+  skos:definition "currency of Hong Kong"@en ;
+  skos:notation "HKD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q31015> .
+
+ccy:HNL a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "온두라스 렘피라"@ko , "Honduran lempira"@en ;
+  skos:definition "currency of Honduras"@en ;
+  skos:notation "HNL" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4719> .
+
+ccy:HTG a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "아이티 구르드"@ko , "gourde"@en ;
+  skos:definition "currency of Haiti"@en ;
+  skos:notation "HTG" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q203955> .
+
+ccy:HUF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "헝가리 포린트"@ko , "forint"@en ;
+  skos:definition "currency of Hungary"@en ;
+  skos:notation "HUF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q47190> .
+
+ccy:IDR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "인도네시아 루피아"@ko , "rupiah"@en ;
+  skos:definition "official currency of Indonesia"@en ;
+  skos:notation "IDR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q41588> .
+
+ccy:ILS a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "이스라엘 신 셰켈"@ko , "new shekel"@en ;
+  skos:definition "currency of Israel and occupied territories"@en ;
+  skos:notation "ILS" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q131309> .
+
+ccy:INR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "인도 루피"@ko , "Indian rupee"@en ;
+  skos:definition "인도의 통화"@ko , "official currency of the Republic of India"@en ;
+  skos:notation "INR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q80524> .
+
+ccy:IQD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "이라크 디나르"@ko , "Iraqi dinar"@en ;
+  skos:definition "official currency of Iraq"@en ;
+  skos:notation "IQD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q193094> .
+
+ccy:IRR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "이란 리알"@ko , "Iranian rial"@en ;
+  skos:definition "currency of Iran"@en ;
+  skos:notation "IRR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q188608> .
+
+ccy:ISK a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "아이슬란드 크로나"@ko , "Icelandic króna"@en ;
+  skos:definition "아이슬란드의 통화"@ko , "currency of Iceland"@en ;
+  skos:notation "ISK" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q131473> .
+
+ccy:JMD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "자메이카 달러"@ko , "Jamaican dollar"@en ;
+  skos:definition "currency of Jamaica"@en ;
+  skos:notation "JMD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q209792> .
+
+ccy:JOD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "요르단 디나르"@ko , "Jordanian dinar"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "JOD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q203722> .
+
+ccy:JPY a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "일본 엔"@ko , "yen"@en ;
+  skos:definition "일본의 통화"@ko , "official currency of Japan"@en ;
+  skos:notation "JPY" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8146> .
+
+ccy:KES a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "케냐 실링"@ko , "Kenyan shilling"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "KES" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q202882> .
+
+ccy:KGS a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "키르기스스탄 솜"@ko , "Kyrgyz som"@en ;
+  skos:definition "currency of Kyrgyzstan"@en ;
+  skos:notation "KGS" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q35881> .
+
+ccy:KHR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "캄보디아 리엘"@ko , "riel"@en ;
+  skos:definition "currency of Cambodia"@en ;
+  skos:notation "KHR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q204737> .
+
+ccy:KMF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "코모로 프랑"@ko , "Comorian franc"@en ;
+  skos:definition "Comorian currency"@en ;
+  skos:notation "KMF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q267264> .
+
+ccy:KPW a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "조선민주주의인민공화국 원"@ko , "North Korean won"@en ;
+  skos:definition "조선민주주의인민공화국의 공식 화폐"@ko , "official currency of the Democratic People's Republic of Korea"@en ;
+  skos:notation "KPW" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q106720> .
+
+ccy:KRW a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "대한민국 원"@ko , "South Korean won"@en ;
+  skos:definition "대한민국의 통화"@ko , "official currency of the Republic of Korea"@en ;
+  skos:notation "KRW" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q202040> .
+
+ccy:KWD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "쿠웨이트 디나르"@ko , "Kuwaiti dinar"@en ;
+  skos:definition "Currency of Kuwait"@en ;
+  skos:notation "KWD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q193098> .
+
+ccy:KYD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "케이맨 제도 달러"@ko , "Cayman Islands dollar"@en ;
+  skos:definition "currency of the Cayman Islands"@en ;
+  skos:notation "KYD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q319885> .
+
+ccy:KZT a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "카자흐스탄 텡게"@ko , "Kazakhstani tenge"@en ;
+  skos:definition "currency of Kazakhstan"@en ;
+  skos:notation "KZT" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q173751> .
+
+ccy:LAK a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "라오스 킵"@ko , "Lao kip"@en ;
+  skos:definition "라오스의 통화"@ko , "currency of Laos since 1952"@en ;
+  skos:notation "LAK" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q200055> .
+
+ccy:LBP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "레바논 파운드"@ko , "Lebanese pound"@en ;
+  skos:definition "official currency of Lebanon"@en ;
+  skos:notation "LBP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q201880> .
+
+ccy:LKR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "스리랑카 루피"@ko , "Sri Lankan rupee"@en ;
+  skos:definition "스리랑카의 통화"@ko , "currency of Sri Lanka"@en ;
+  skos:notation "LKR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4596> .
+
+ccy:LRD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "라이베리아 달러"@ko , "Liberian dollar"@en ;
+  skos:definition "currency of Liberia"@en ;
+  skos:notation "LRD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q242988> .
+
+ccy:LSL a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "레소토 로티"@ko , "loti"@en ;
+  skos:definition "currency of Lesotho"@en ;
+  skos:notation "LSL" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q208039> .
+
+ccy:LYD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "리비아 디나르"@ko , "Libyan dinar"@en ;
+  skos:definition "Currency of Libya"@en ;
+  skos:notation "LYD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q190699> .
+
+ccy:MAD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "모로코 디르함"@ko , "Moroccan dirham"@en ;
+  skos:definition "currency of Morocco"@en ;
+  skos:notation "MAD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q200192> .
+
+ccy:MDL a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "몰도바 레우"@ko , "Moldovan leu"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "MDL" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q181129> .
+
+ccy:MGA a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "마다가스카르 아리아리"@ko , "ariary"@en ;
+  skos:definition "마다가스카르의 통화"@ko , "currency of Madagascar"@en ;
+  skos:notation "MGA" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4584> .
+
+ccy:MKD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "북마케도니아 데나르"@ko , "Macedonian denar"@en ;
+  skos:definition "북마케도니아의 통화"@ko , "currency of North Macedonia"@en ;
+  skos:notation "MKD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q177875> .
+
+ccy:MMK a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "미얀마 짯"@ko , "kyat"@en ;
+  skos:definition "미얀마의 통화"@ko , "currency of Myanmar"@en ;
+  skos:notation "MMK" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q201875> .
+
+ccy:MNT a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "몽골 투그릭"@ko , "Mongolian tögrög"@en ;
+  skos:definition "몽골의 통화"@ko , "currency of Mongolia"@en ;
+  skos:notation "MNT" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q183435> .
+
+ccy:MOP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "마카오 파타카"@ko , "Macanese pataca"@en ;
+  skos:definition "마카오의 통화"@ko , "currency of Macau"@en ;
+  skos:notation "MOP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q241214> .
+
+ccy:MRU a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "모리타니 우기야"@ko , "Mauritanian ouguiya"@en ;
+  skos:definition "currency of Mauritania"@en ;
+  skos:notation "MRU" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q207024> .
+
+ccy:MUR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "모리셔스 루피"@ko , "Mauritian rupee"@en ;
+  skos:definition "currency of Mauritius"@en ;
+  skos:notation "MUR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q212967> .
+
+ccy:MVR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "몰디브 루피야"@ko , "Maldivian rufiyaa"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "MVR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q206600> .
+
+ccy:MWK a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "말라위 콰차"@ko , "Malawian kwacha"@en ;
+  skos:definition "currency of Malawi"@en ;
+  skos:notation "MWK" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q211694> .
+
+ccy:MXN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "멕시코 페소"@ko , "peso"@en ;
+  skos:definition "멕시코에서 통용되는 화폐"@ko , "currency of Mexico"@en ;
+  skos:notation "MXN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4730> .
+
+ccy:MXV a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "멕시코 투자단위(UDI)"@ko , "Mexican Unidad de Inversion (UDI)"@en ;
+  skos:definition "Mexican currency funds unit"@en ;
+  skos:notation "MXV" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q6156187> .
+
+ccy:MYR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "말레이시아 링깃"@ko , "Malaysian ringgit"@en ;
+  skos:definition "official currency of Malaysia"@en ;
+  skos:notation "MYR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q163712> .
+
+ccy:MZN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "모잠비크 메티칼"@ko , "Mozambican metical"@en ;
+  skos:definition "모잠비크의 통화"@ko , "currency"@en ;
+  skos:notation "MZN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q200753> .
+
+ccy:NAD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "나미비아 달러"@ko , "Namibian dollar"@en ;
+  skos:definition "currency of Namibia"@en ;
+  skos:notation "NAD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q202462> .
+
+ccy:NGN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "나이지리아 나이라"@ko , "naira"@en ;
+  skos:definition "currency of the Federal Republic of Nigeria"@en ;
+  skos:notation "NGN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q203567> .
+
+ccy:NIO a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "니카라과 코르도바"@ko , "Nicaraguan córdoba"@en ;
+  skos:definition "currency of Nicaragua"@en ;
+  skos:notation "NIO" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q207312> .
+
+ccy:NOK a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "노르웨이 크로네"@ko , "Norwegian krone"@en ;
+  skos:definition "currency of Norway"@en ;
+  skos:notation "NOK" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q132643> .
+
+ccy:NPR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "네팔 루피"@ko , "Nepalese rupee"@en ;
+  skos:definition "네팔의 통화"@ko , "Currency of Nepal"@en ;
+  skos:notation "NPR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q202895> .
+
+ccy:NZD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "뉴질랜드 달러"@ko , "New Zealand dollar"@en ;
+  skos:definition "currency of New Zealand"@en ;
+  skos:notation "NZD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1472704> .
+
+ccy:OMR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "오만 리알"@ko , "Omani rial"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "OMR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q272290> .
+
+ccy:PAB a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "파나마 발보아"@ko , "Panamanian balboa"@en ;
+  skos:definition "파나마의 통화"@ko , "currency"@en ;
+  skos:notation "PAB" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q210472> .
+
+ccy:PEN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "페루 솔"@ko , "Nuevo sol"@en ;
+  skos:definition "페루의 통화"@ko , "currency of Peru"@en ;
+  skos:notation "PEN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q204656> .
+
+ccy:PGK a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "파푸아뉴기니 키나"@ko , "kina"@en ;
+  skos:definition "currency of Papua New Guinea"@en ;
+  skos:notation "PGK" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q200759> .
+
+ccy:PHP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "필리핀 페소"@ko , "Philippine peso"@en ;
+  skos:definition "필리핀의 통화"@ko , "official currency of the Philippines"@en ;
+  skos:notation "PHP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q17193> .
+
+ccy:PKR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "파키스탄 루피"@ko , "Pakistani rupee"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "PKR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q188289> .
+
+ccy:PLN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "폴란드 즈워티"@ko , "złoty"@en ;
+  skos:definition "폴란드의 통화"@ko , "currency of Poland"@en ;
+  skos:notation "PLN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q123213> .
+
+ccy:PYG a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "파라과이 과라니"@ko , "Paraguayan guaraní"@en ;
+  skos:definition "파라과이의 통화"@ko , "currency"@en ;
+  skos:notation "PYG" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q207514> .
+
+ccy:QAR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "카타르 리얄"@ko , "Qatari riyal"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "QAR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q206386> .
+
+ccy:RON a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "루마니아 레우"@ko , "Romanian leu"@en ;
+  skos:definition "कखगघ चछजझ टठडढ तथदध पफबभ"@ko , "currency of Romania"@en ;
+  skos:notation "RON" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q131645> .
+
+ccy:RSD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "세르비아 디나르"@ko , "Serbian dinar"@en ;
+  skos:definition "Serbian currency"@en ;
+  skos:notation "RSD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q172524> .
+
+ccy:RUB a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "러시아 루블"@ko , "Russian ruble"@en ;
+  skos:definition "러시아의 통화"@ko , "currency of the Russian Federation"@en ;
+  skos:notation "RUB" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q41044> .
+
+ccy:RWF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "르완다 프랑"@ko , "Rwandan franc"@en ;
+  skos:definition "currency of Rwanda"@en ;
+  skos:notation "RWF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4741> .
+
+ccy:SAR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "사우디아라비아 리얄"@ko , "Saudi riyal"@en ;
+  skos:definition "사우디아라비아"@ko , "currency of Saudi Arabia"@en ;
+  skos:notation "SAR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q199857> .
+
+ccy:SBD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "솔로몬 제도 달러"@ko , "Solomon Islands dollar"@en ;
+  skos:definition "솔로몬 제도의 통화"@ko , "currency of the Solomon Islands"@en ;
+  skos:notation "SBD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4597> .
+
+ccy:SCR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "세이셸 루피"@ko , "Seychellois rupee"@en ;
+  skos:definition "currency of the Seychelles"@en ;
+  skos:notation "SCR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4595> .
+
+ccy:SDG a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "수단 파운드"@ko , "Sudanese pound"@en ;
+  skos:definition "currency in Sudan"@en ;
+  skos:notation "SDG" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q271206> .
+
+ccy:SEK a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "스웨덴 크로나"@ko , "Swedish krona"@en ;
+  skos:definition "스웨덴의 통화"@ko , "currency of Sweden"@en ;
+  skos:notation "SEK" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q122922> .
+
+ccy:SGD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "싱가포르 달러"@ko , "Singapore dollar"@en ;
+  skos:definition "싱가포르의 통화"@ko , "official currency of Singapore"@en ;
+  skos:notation "SGD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q190951> .
+
+ccy:SHP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "세인트헬레나 파운드"@ko , "Saint Helena pound"@en ;
+  skos:definition "currency of the Atlantic islands of Saint Helena and Ascension"@en ;
+  skos:notation "SHP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q374453> .
+
+ccy:SLE a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "시에라리온 레온"@ko , "leone"@en ;
+  skos:definition "currency of Sierra Leone"@en ;
+  skos:notation "SLE" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4587> .
+
+ccy:SOS a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "소말리아 실링"@ko , "Somali shilling"@en ;
+  skos:definition "1962년부터 소말리아의 통화이다."@ko , "currency of Somalia"@en ;
+  skos:notation "SOS" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4603> .
+
+ccy:SRD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "수리남 달러"@ko , "Surinamese dollar"@en ;
+  skos:definition "currency of Suriname"@en ;
+  skos:notation "SRD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q202036> .
+
+ccy:SSP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "남수단 파운드"@ko , "South Sudanese pound"@en ;
+  skos:definition "official currency of the Republic of South Sudan"@en ;
+  skos:notation "SSP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q244366> .
+
+ccy:STN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "상투메 프린시페 도브라"@ko , "São Tomé and Príncipe dobra"@en ;
+  skos:definition "currency unit of the republic of São Tomé and Príncipe"@en ;
+  skos:notation "STN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q193712> .
+
+ccy:SVC a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "엘살바도르 콜론"@ko , "Salvadoran colón"@en ;
+  skos:definition "old Salvadoran currency"@en ;
+  skos:notation "SVC" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q829043> .
+
+ccy:SYP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "시리아 파운드"@ko , "Syrian pound"@en ;
+  skos:definition "currency"@en ;
+  skos:notation "SYP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q240468> .
+
+ccy:SZL a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "에스와티니 릴랑게니"@ko , "lilangeni"@en ;
+  skos:definition "currency of Eswatini"@en ;
+  skos:notation "SZL" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4823> .
+
+ccy:THB a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "태국 밧"@ko , "baht"@en ;
+  skos:definition "official currency of Thailand"@en ;
+  skos:notation "THB" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q177882> .
+
+ccy:TJS a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "타지키스탄 소모니"@ko , "Tajikistani somoni"@en ;
+  skos:definition "타지키스탄의 통화"@ko , "national currency of Tajikistan"@en ;
+  skos:notation "TJS" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q199886> .
+
+ccy:TMT a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "투르크메니스탄 마나트"@ko , "Turkmenistan new manat"@en ;
+  skos:definition "currency of Turkmenistan"@en ;
+  skos:notation "TMT" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q486637> .
+
+ccy:TND a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "튀니지 디나르"@ko , "Tunisian dinar"@en ;
+  skos:definition "튀니지의 통화"@ko , "currency of Tunisia"@en ;
+  skos:notation "TND" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4602> .
+
+ccy:TOP a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "통가 팡가"@ko , "Tongan paʻanga"@en ;
+  skos:definition "currency of Tonga"@en ;
+  skos:notation "TOP" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4613> .
+
+ccy:TRY a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "터키 리라"@ko , "Turkish lira"@en ;
+  skos:definition "튀르키예와 자칭 북키프로스 튀르크 공화국의 통화"@ko , "currency of Turkey"@en ;
+  skos:notation "TRY" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q172872> .
+
+ccy:TTD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "트리니다드 토바고 달러"@ko , "Trinidad and Tobago dollar"@en ;
+  skos:definition "currency of Trinidad and Tobago"@en ;
+  skos:notation "TTD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q242890> .
+
+ccy:TWD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "신 대만 달러"@ko , "New Taiwan dollar"@en ;
+  skos:definition "중화민국의 통화"@ko , "official currency of the Republic of China (Taiwan)"@en ;
+  skos:notation "TWD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q208526> .
+
+ccy:TZS a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "탄자니아 실링"@ko , "Tanzanian shilling"@en ;
+  skos:definition "currency of Tanzania"@en ;
+  skos:notation "TZS" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4589> .
+
+ccy:UAH a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "우크라이나 흐리우냐"@ko , "hryvnia"@en ;
+  skos:definition "currency of Ukraine"@en ;
+  skos:notation "UAH" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q81893> .
+
+ccy:UGX a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "우간다 실링"@ko , "Ugandan shilling"@en ;
+  skos:definition "currency of Uganda"@en ;
+  skos:notation "UGX" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4598> .
+
+ccy:USD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "미국 달러"@ko , "United States dollar"@en ;
+  skos:definition "미국의 통화"@ko , "official currency of the United States"@en ;
+  skos:notation "USD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4917> .
+
+ccy:USN a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "미국 달러(익일)"@ko , "US Dollar (Next day)"@en ;
+  skos:definition "Distinct currency with ISO 4217 code \"USN\", defined for trade purposes"@en ;
+  skos:notation "USN" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q114778501> .
+
+ccy:UYI a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "우루과이 페소 인덱스 단위"@ko , "Uruguay Peso en Unidades Indexadas (UI)"@en ;
+  skos:definition "Uruguayan peso consumer price index"@en ;
+  skos:notation "UYI" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q115124969> .
+
+ccy:UYU a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "우루과이 페소"@ko , "Uruguayan peso"@en ;
+  skos:definition "우루과이의 통화"@ko , "currency of Uruguay"@en ;
+  skos:notation "UYU" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q209272> .
+
+ccy:UYW a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "우루과이 명목임금지수 단위"@ko , "Unidad Previsional"@en ;
+  skos:definition "Uruguayan currency fund"@en ;
+  skos:notation "UYW" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q107631325> .
+
+ccy:UZS a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "우즈베키스탄 숨"@ko , "Uzbek som"@en ;
+  skos:definition "currency of Uzbekistan"@en ;
+  skos:notation "UZS" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q487888> .
+
+ccy:VED a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "디지털 볼리바르"@ko , "Digital bolívar"@en ;
+  skos:definition "current Venezuelan currency since 2021"@en ;
+  skos:notation "VED" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q123493742> .
+
+ccy:VES a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "볼리바르 소베라노"@ko , "Bolívar Soberano"@en ;
+  skos:definition "currency of Venezuela"@en ;
+  skos:notation "VES" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q56349362> .
+
+ccy:VND a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "베트남 동"@ko , "Vietnamese đồng"@en ;
+  skos:definition "베트남의 통화"@ko , "official currency of Vietnam"@en ;
+  skos:notation "VND" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q192090> .
+
+ccy:VUV a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "바누아투 바투"@ko , "Vanuatu vatus"@en ;
+  skos:definition "바누아투의 통화"@ko , "currency"@en ;
+  skos:notation "VUV" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q207523> .
+
+ccy:WST a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "사모아 탈라"@ko , "Samoan tālā"@en ;
+  skos:definition "currency of Samoa"@en ;
+  skos:notation "WST" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4588> .
+
+ccy:XAD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "아랍 회계 디나르"@ko , "Arab Accounting Dinar"@en ;
+  skos:notation "XAD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q134441291> .
+
+ccy:XAF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "중앙아프리카 CFA 프랑"@ko , "Central African CFA franc"@en ;
+  skos:definition "Currency of several Central African countries"@en ;
+  skos:notation "XAF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q847739> .
+
+ccy:XAG a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "은(귀금속)"@ko , "Silver"@en ;
+  skos:notation "XAG" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1090> .
+
+ccy:XAU a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "금(귀금속)"@ko , "Gold"@en ;
+  skos:notation "XAU" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q897> .
+
+ccy:XBA a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "유럽 복합단위(EURCO)"@ko , "European Composite Unit (EURCO)"@en ;
+  skos:definition "type of European Unit of Account Bond Markets Unit"@en ;
+  skos:notation "XBA" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q115123957> .
+
+ccy:XBB a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "유럽 통화단위(E.M.U.-6)"@ko , "European Monetary Unit (E.M.U.-6)"@en ;
+  skos:definition "type of European Unit of Account Bond Markets Unit"@en ;
+  skos:notation "XBB" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q115124012> .
+
+ccy:XBC a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "유럽 계산단위 9(E.U.A.-9)"@ko , "European Unit of Account 9 (E.U.A.-9)"@en ;
+  skos:definition "type of European Unit of Account Bond Markets Unit"@en ;
+  skos:notation "XBC" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q115124154> .
+
+ccy:XBD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "유럽 계산단위 17(E.U.A.-17)"@ko , "European Unit of Account 17 (E.U.A.-17)"@en ;
+  skos:definition "type of European Unit of Account Bond Markets Unit"@en ;
+  skos:notation "XBD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q115124340> .
+
+ccy:XCD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "동카리브 달러"@ko , "Eastern Caribbean dollar"@en ;
+  skos:definition "currency of all members of the OECS"@en ;
+  skos:notation "XCD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q26365> .
+
+ccy:XCG a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "카리브 휠던"@ko , "Caribbean guilder"@en ;
+  skos:definition "퀴라소와 신트마르턴의 통화"@ko , "currency of Curaçao and Sint Maarten"@en ;
+  skos:notation "XCG" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q737779> .
+
+ccy:XDR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "특별인출권"@ko , "special drawing rights"@en ;
+  skos:definition "supplementary foreign exchange reserve assets defined and maintained by the IMF"@en ;
+  skos:notation "XDR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q363958> .
+
+ccy:XOF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "서아프리카 CFA 프랑"@ko , "West African CFA franc"@en ;
+  skos:definition "currency of several West African countries"@en ;
+  skos:notation "XOF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q861690> .
+
+ccy:XPD a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "팔라듐(귀금속)"@ko , "Palladium"@en ;
+  skos:notation "XPD" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1089> .
+
+ccy:XPF a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "CFP 프랑"@ko , "CFP Franc"@en ;
+  skos:definition "currency used in the French overseas collectivities of French Polynesia, New Caledonia, and Wallis and Futuna"@en ;
+  skos:notation "XPF" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q214393> .
+
+ccy:XPT a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "백금(귀금속)"@ko , "Platinum"@en ;
+  skos:notation "XPT" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q880> .
+
+ccy:XSU a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "수크레"@ko , "SUCRE"@en ;
+  skos:definition "proposed regional currency in Latin America"@en ;
+  skos:notation "XSU" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1148329> .
+
+ccy:XTS a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "시험용 통화 코드"@ko , "Code reserved for testing"@en ;
+  skos:definition "ISO 4217 code specifically reserved for testing purposes"@en ;
+  skos:notation "XTS" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q115189115> .
+
+ccy:XUA a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "아시아개발은행 계산단위"@ko , "ADB Unit of Account"@en ;
+  skos:definition "Unit of Account operate by the African Development Bank members"@en ;
+  skos:notation "XUA" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q112107910> .
+
+ccy:XXX a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "통화 없음"@ko , "No currency"@en ;
+  skos:definition "ISO 4217 currency code assigned for transactions where no currency is involved"@en ;
+  skos:notation "XXX" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q115153509> .
+
+ccy:YER a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "예멘 리알"@ko , "Yemeni rial"@en ;
+  skos:definition "Official currency of Yemen"@en ;
+  skos:notation "YER" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q240512> .
+
+ccy:ZAR a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "남아프리카 공화국 랜드"@ko , "rand"@en ;
+  skos:definition "남아프리카 공화국과 나미비아, 레소토, 에스와티니의 통화"@ko , "official currency of South Africa"@en ;
+  skos:notation "ZAR" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q181907> .
+
+ccy:ZMW a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "잠비아 콰차"@ko , "Zambian Kwacha"@en ;
+  skos:definition "official currency of Zambia"@en ;
+  skos:notation "ZMW" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q73408> .
+
+ccy:ZWG a skos:Concept ;
+  skos:inScheme ccy: ;
+  skos:topConceptOf ccy: ;
+  skos:prefLabel "짐바브웨 골드"@ko , "Zimbabwe ZiG"@en ;
+  skos:definition "Zimbabwean currency introduced in 2024"@en ;
+  skos:notation "ZWG" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q125352135> .
+

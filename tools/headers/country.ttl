@@ -1,0 +1,18 @@
+# 국가·지역 (Countries and territories) — SKOS ConceptScheme
+# 생성: tools/build.sh (직접 고치지 말 것 — tools/headers, tools/lists, overrides 를 고친다)
+# 네임스페이스를 바꾸려면 아래 cty: 한 줄만 바꾼다.
+@prefix cty: <https://vocab.theknowledges.net/skos/country/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cty: a skos:ConceptScheme ;
+  skos:prefLabel "국가·지역"@ko , "Countries and territories"@en ;
+  dct:title "국가·지역"@ko , "Countries and territories"@en ;
+  dct:description "ISO 3166-1 alpha-2 코드 249 개. 이름·설명은 Wikidata(CC0)."@ko , "249 ISO 3166-1 alpha-2 codes. Labels and descriptions from Wikidata (CC0)."@en ;
+  dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+  dct:created "__DATE__"^^xsd:date ;
+  owl:versionInfo "__VERSION__" ;
+  dct:source <https://www.iso.org/iso-3166-country-codes.html> ;
+  dct:source <https://www.wikidata.org/wiki/Property:P297> .
