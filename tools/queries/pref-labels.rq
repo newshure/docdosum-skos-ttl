@@ -1,0 +1,2 @@
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT DISTINCT ?s WHERE { ?c skos:prefLabel ?l . BIND(LCASE(STR(?l)) AS ?s) } ORDER BY ?s

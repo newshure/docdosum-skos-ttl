@@ -1,0 +1,485 @@
+# 단위 (Units of measurement) — SKOS ConceptScheme
+# 생성: tools/build.sh (직접 고치지 말 것 — tools/lists/units.tsv 를 고친다)
+# 네임스페이스를 바꾸려면 아래 unit: 한 줄만 바꾼다.
+@prefix unit: <https://vocab.theknowledges.net/skos/units/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+unit: a skos:ConceptScheme ;
+  skos:prefLabel "단위"@ko , "Units of measurement"@en ;
+  dct:title "단위"@ko , "Units of measurement"@en ;
+  dct:description "SI 브로슈어 9판 v4.01(BIPM, 2026-06)의 SI 기본 단위 7, 고유 명칭 SI 유도 단위 22, SI 이외 단위(Table 8) 23. 기호는 skos:notation."@ko , "SI base units (7), SI derived units with special names (22) and non-SI units (Table 8, 23) per the SI Brochure 9th edition v4.01 (BIPM, 2026-06). Symbols in skos:notation."@en ;
+  dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+  dct:created "2026-11-20"^^xsd:date ;
+  owl:versionInfo "0.1.0" ;
+  dct:source <https://www.bipm.org/en/si-brochure-9> ;
+  dct:source <https://doi.org/10.59161/AUEZ1291> ;
+  dct:source <https://www.wikidata.org/> .
+
+unit: skos:hasTopConcept unit:base , unit:derived , unit:nonsi .
+
+unit:base a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:topConceptOf unit: ;
+  skos:narrower unit:second , unit:metre , unit:kilogram , unit:ampere , unit:kelvin , unit:mole , unit:candela ;
+  skos:prefLabel "SI 기본 단위"@ko , "SI base units"@en ;
+  skos:definition "SI 를 이루는 일곱 기본 단위"@ko , "The seven base units of the SI"@en .
+
+unit:derived a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:topConceptOf unit: ;
+  skos:narrower unit:radian , unit:steradian , unit:hertz , unit:newton , unit:pascal , unit:joule , unit:watt , unit:coulomb , unit:volt , unit:farad , unit:ohm , unit:siemens , unit:weber , unit:tesla , unit:henry , unit:degreeCelsius , unit:lumen , unit:lux , unit:becquerel , unit:gray , unit:sievert , unit:katal ;
+  skos:prefLabel "고유 명칭 SI 유도 단위"@ko , "SI derived units with special names"@en ;
+  skos:definition "고유한 이름과 기호를 가진 22 개 일관 유도 단위"@ko , "The 22 coherent derived units with special names and symbols"@en .
+
+unit:nonsi a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:topConceptOf unit: ;
+  skos:narrower unit:nonsi-timeangle , unit:nonsi-historical , unit:nonsi-intl , unit:nonsi-special ;
+  skos:prefLabel "SI 이외 단위"@ko , "Non-SI units"@en ;
+  skos:definition "SI 브로슈어 Table 8 의 비SI 단위 (SI 안에서 특별한 지위 없음, v4.01)"@ko , "Non-SI units listed in Table 8 of the SI Brochure (no special status within the SI, v4.01)"@en .
+
+unit:nonsi-timeangle a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi ;
+  skos:narrower unit:minute , unit:hour , unit:day , unit:degree , unit:arcminute , unit:arcsecond ;
+  skos:prefLabel "시간·각도의 관용 단위"@ko , "Long-standing units of time and angle"@en ;
+  skos:definition "오래 써 온 시간·평면각 단위"@ko , "Long-standing units of time and plane angle"@en .
+
+unit:nonsi-historical a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi ;
+  skos:narrower unit:are , unit:hectare , unit:barn , unit:litre , unit:tonne , unit:angstrom , unit:gal , unit:bar ;
+  skos:prefLabel "SI 십진 배수의 역사적 이름 단위"@ko , "Historical names for decimal multiples and submultiples of SI units"@en ;
+  skos:definition "SI 단위의 십진 배수·분수에 붙은 역사적 이름"@ko , "Historical names for decimal multiples and submultiples of SI units"@en .
+
+unit:nonsi-intl a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi ;
+  skos:narrower unit:dalton , unit:astronomicalUnit , unit:nauticalMile , unit:knot , unit:electronvolt ;
+  skos:prefLabel "국제적으로 인정된 비십진 단위"@ko , "Internationally recognised units that are not decimal multiples of SI units"@en ;
+  skos:definition "SI 단위의 십진 배수가 아닌 국제 공인 단위"@ko , "Internationally recognised units that are not decimal multiples or submultiples of SI units"@en .
+
+unit:nonsi-special a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi ;
+  skos:narrower unit:neper , unit:bel , unit:decibel , unit:var ;
+  skos:prefLabel "특수 기술 분야 단위"@ko , "Units used in specialized technical disciplines"@en ;
+  skos:definition "특수 기술 분야에서 쓰는 단위"@ko , "Units used in specialized technical disciplines"@en .
+
+unit:second a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:base ;
+  skos:prefLabel "초(시간 단위)"@ko , "second"@en ;
+  skos:definition "시간의 단위"@ko , "unit of time"@en ;
+  skos:notation "s" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11574> .
+
+unit:metre a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:base ;
+  skos:prefLabel "미터"@ko , "metre"@en ;
+  skos:definition "길이의 단위"@ko , "unit of length"@en ;
+  skos:notation "m" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11573> .
+
+unit:kilogram a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:base ;
+  skos:prefLabel "킬로그램"@ko , "kilogram"@en ;
+  skos:definition "질량의 단위"@ko , "unit of mass"@en ;
+  skos:notation "kg" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11570> .
+
+unit:ampere a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:base ;
+  skos:prefLabel "암페어"@ko , "ampere"@en ;
+  skos:definition "전류의 단위"@ko , "unit of electric current"@en ;
+  skos:notation "A" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25272> .
+
+unit:kelvin a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:base ;
+  skos:prefLabel "켈빈"@ko , "kelvin"@en ;
+  skos:definition "열역학 온도의 단위"@ko , "unit of thermodynamic temperature"@en ;
+  skos:notation "K" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11579> .
+
+unit:mole a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:base ;
+  skos:prefLabel "몰(물질량 단위)"@ko , "mole"@en ;
+  skos:definition "물질량의 단위"@ko , "unit of amount of substance"@en ;
+  skos:notation "mol" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q41509> .
+
+unit:candela a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:base ;
+  skos:prefLabel "칸델라"@ko , "candela"@en ;
+  skos:definition "광도의 단위"@ko , "unit of luminous intensity"@en ;
+  skos:notation "cd" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q83216> .
+
+unit:radian a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "라디안"@ko , "radian"@en ;
+  skos:definition "평면각의 단위"@ko , "unit of plane angle"@en ;
+  skos:notation "rad" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q33680> .
+
+unit:steradian a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "스테라디안"@ko , "steradian"@en ;
+  skos:definition "입체각의 단위"@ko , "unit of solid angle"@en ;
+  skos:notation "sr" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q177612> .
+
+unit:hertz a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "헤르츠"@ko , "hertz"@en ;
+  skos:definition "진동수의 단위"@ko , "unit of frequency"@en ;
+  skos:notation "Hz" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q39369> .
+
+unit:newton a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "뉴턴(힘 단위)"@ko , "newton"@en ;
+  skos:definition "힘의 단위"@ko , "unit of force"@en ;
+  skos:notation "N" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q12438> .
+
+unit:pascal a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "파스칼(압력 단위)"@ko , "pascal"@en ;
+  skos:definition "압력·응력의 단위"@ko , "unit of pressure, stress"@en ;
+  skos:notation "Pa" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q44395> .
+
+unit:joule a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "줄(에너지 단위)"@ko , "joule"@en ;
+  skos:definition "에너지·일·열량의 단위"@ko , "unit of energy, work, amount of heat"@en ;
+  skos:notation "J" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25269> .
+
+unit:watt a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "와트"@ko , "watt"@en ;
+  skos:definition "일률·방사선속의 단위"@ko , "unit of power, radiant flux"@en ;
+  skos:notation "W" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25236> .
+
+unit:coulomb a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "쿨롱"@ko , "coulomb"@en ;
+  skos:definition "전하의 단위"@ko , "unit of electric charge"@en ;
+  skos:notation "C" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25406> .
+
+unit:volt a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "볼트(전압 단위)"@ko , "volt"@en ;
+  skos:definition "전위차의 단위"@ko , "unit of electric potential difference"@en ;
+  skos:notation "V" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25250> .
+
+unit:farad a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "패럿"@ko , "farad"@en ;
+  skos:definition "전기용량의 단위"@ko , "unit of capacitance"@en ;
+  skos:notation "F" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q131255> .
+
+unit:ohm a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "옴"@ko , "ohm"@en ;
+  skos:definition "전기저항의 단위"@ko , "unit of electric resistance"@en ;
+  skos:notation "Ω" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q47083> .
+
+unit:siemens a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "지멘스(전기전도도 단위)"@ko , "siemens"@en ;
+  skos:definition "전기전도도의 단위"@ko , "unit of electric conductance"@en ;
+  skos:notation "S" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q169893> .
+
+unit:weber a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "웨버"@ko , "weber"@en ;
+  skos:definition "자기선속의 단위"@ko , "unit of magnetic flux"@en ;
+  skos:notation "Wb" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q170804> .
+
+unit:tesla a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "테슬라(자기선속밀도 단위)"@ko , "tesla"@en ;
+  skos:definition "자기선속밀도의 단위"@ko , "unit of magnetic flux density"@en ;
+  skos:notation "T" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q163343> .
+
+unit:henry a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "헨리(인덕턴스 단위)"@ko , "henry"@en ;
+  skos:definition "인덕턴스의 단위"@ko , "unit of inductance"@en ;
+  skos:notation "H" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q163354> .
+
+unit:degreeCelsius a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "섭씨도"@ko , "degree Celsius"@en ;
+  skos:definition "섭씨온도의 단위"@ko , "unit of Celsius temperature"@en ;
+  skos:notation "°C" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25267> .
+
+unit:lumen a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "루멘"@ko , "lumen"@en ;
+  skos:definition "광선속의 단위"@ko , "unit of luminous flux"@en ;
+  skos:notation "lm" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q484092> .
+
+unit:lux a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "럭스"@ko , "lux"@en ;
+  skos:definition "조도의 단위"@ko , "unit of illuminance"@en ;
+  skos:notation "lx" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q179836> .
+
+unit:becquerel a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "베크렐"@ko , "becquerel"@en ;
+  skos:definition "방사능의 단위"@ko , "unit of activity referred to a radionuclide"@en ;
+  skos:notation "Bq" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q102573> .
+
+unit:gray a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "그레이(흡수선량 단위)"@ko , "gray"@en ;
+  skos:definition "흡수선량·커마의 단위"@ko , "unit of absorbed dose, kerma"@en ;
+  skos:notation "Gy" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q190095> .
+
+unit:sievert a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "시버트"@ko , "sievert"@en ;
+  skos:definition "선량당량의 단위"@ko , "unit of dose equivalent"@en ;
+  skos:notation "Sv" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q103246> .
+
+unit:katal a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:derived ;
+  skos:prefLabel "캐탈"@ko , "katal"@en ;
+  skos:definition "촉매활성도의 단위"@ko , "unit of catalytic activity"@en ;
+  skos:notation "kat" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q208634> .
+
+unit:minute a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-timeangle ;
+  skos:prefLabel "분(시간 단위)"@ko , "minute"@en ;
+  skos:definition "시간의 단위"@ko , "unit of time"@en ;
+  skos:notation "min" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7727> .
+
+unit:hour a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-timeangle ;
+  skos:prefLabel "시간(시간 단위)"@ko , "hour"@en ;
+  skos:definition "시간의 단위"@ko , "unit of time"@en ;
+  skos:notation "h" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25235> .
+
+unit:day a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-timeangle ;
+  skos:prefLabel "일(시간 단위)"@ko , "day"@en ;
+  skos:definition "시간의 단위"@ko , "unit of time"@en ;
+  skos:notation "d" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q573> .
+
+unit:degree a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-timeangle ;
+  skos:prefLabel "도(각도 단위)"@ko , "degree"@en ;
+  skos:definition "평면각·위상각의 단위"@ko , "unit of plane and phase angle"@en ;
+  skos:notation "°" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28390> .
+
+unit:arcminute a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-timeangle ;
+  skos:prefLabel "분(각도 단위)"@ko , "minute of arc"@en ;
+  skos:definition "평면각·위상각의 단위"@ko , "unit of plane and phase angle"@en ;
+  skos:notation "′" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q209426> .
+
+unit:arcsecond a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-timeangle ;
+  skos:prefLabel "초(각도 단위)"@ko , "second of arc"@en ;
+  skos:definition "평면각·위상각의 단위"@ko , "unit of plane and phase angle"@en ;
+  skos:notation "″" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q829073> .
+
+unit:are a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-historical ;
+  skos:prefLabel "아르(넓이 단위)"@ko , "are"@en ;
+  skos:definition "넓이의 단위"@ko , "unit of area"@en ;
+  skos:notation "a" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q185078> .
+
+unit:hectare a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-historical ;
+  skos:prefLabel "헥타르"@ko , "hectare"@en ;
+  skos:definition "넓이의 단위"@ko , "unit of area"@en ;
+  skos:notation "ha" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q35852> .
+
+unit:barn a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-historical ;
+  skos:prefLabel "반(단면적 단위)"@ko , "barn"@en ;
+  skos:definition "넓이(유효 단면적)의 단위"@ko , "unit of area (effective cross section)"@en ;
+  skos:notation "b" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q209351> .
+
+unit:litre a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-historical ;
+  skos:prefLabel "리터"@ko , "litre"@en ;
+  skos:definition "부피의 단위"@ko , "unit of volume"@en ;
+  skos:notation "L" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11582> .
+
+unit:tonne a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-historical ;
+  skos:prefLabel "톤(질량 단위)"@ko , "tonne"@en ;
+  skos:definition "질량의 단위"@ko , "unit of mass"@en ;
+  skos:notation "t" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q191118> .
+
+unit:angstrom a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-historical ;
+  skos:prefLabel "옹스트롬"@ko , "angstrom"@en ;
+  skos:definition "길이의 단위"@ko , "unit of length"@en ;
+  skos:notation "Å" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q81454> .
+
+unit:gal a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-historical ;
+  skos:prefLabel "갈(가속도 단위)"@ko , "gal"@en ;
+  skos:definition "가속도의 단위"@ko , "unit of acceleration"@en ;
+  skos:notation "Gal" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q500515> .
+
+unit:bar a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-historical ;
+  skos:prefLabel "바(압력 단위)"@ko , "bar"@en ;
+  skos:definition "압력의 단위"@ko , "unit of pressure"@en ;
+  skos:notation "bar" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q103510> .
+
+unit:dalton a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-intl ;
+  skos:prefLabel "돌턴"@ko , "dalton"@en ;
+  skos:definition "질량의 단위"@ko , "unit of mass"@en ;
+  skos:notation "Da" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q483261> .
+
+unit:astronomicalUnit a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-intl ;
+  skos:prefLabel "천문단위"@ko , "astronomical unit"@en ;
+  skos:definition "길이의 단위"@ko , "unit of length"@en ;
+  skos:notation "au" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1811> .
+
+unit:nauticalMile a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-intl ;
+  skos:prefLabel "해리(거리 단위)"@ko , "nautical mile"@en ;
+  skos:definition "길이의 단위"@ko , "unit of length"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q93318> .
+
+unit:knot a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-intl ;
+  skos:prefLabel "노트(속력 단위)"@ko , "knot"@en ;
+  skos:definition "속력의 단위"@ko , "unit of speed"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q128822> .
+
+unit:electronvolt a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-intl ;
+  skos:prefLabel "전자볼트"@ko , "electronvolt"@en ;
+  skos:definition "에너지의 단위"@ko , "unit of energy"@en ;
+  skos:notation "eV" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q83327> .
+
+unit:neper a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-special ;
+  skos:prefLabel "네퍼"@ko , "neper"@en ;
+  skos:definition "로그 비율량의 단위"@ko , "unit of logarithmic ratio quantity"@en ;
+  skos:notation "Np" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q50094> .
+
+unit:bel a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-special ;
+  skos:prefLabel "벨(로그 단위)"@ko , "bel"@en ;
+  skos:definition "로그 비율량의 단위"@ko , "unit of logarithmic ratio quantity"@en ;
+  skos:notation "B" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q50098> .
+
+unit:decibel a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-special ;
+  skos:prefLabel "데시벨"@ko , "decibel"@en ;
+  skos:definition "로그 비율량의 단위"@ko , "unit of logarithmic ratio quantity"@en ;
+  skos:notation "dB" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q5329> .
+
+unit:var a skos:Concept ;
+  skos:inScheme unit: ;
+  skos:broader unit:nonsi-special ;
+  skos:prefLabel "바르(무효전력 단위)"@ko , "var"@en ;
+  skos:definition "무효전력의 단위"@ko , "unit of reactive power"@en ;
+  skos:notation "var" ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q630369> .
+

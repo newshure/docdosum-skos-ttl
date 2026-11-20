@@ -1,0 +1,9 @@
+# 순서와 무관한 별칭 거르기: altLabel/hiddenLabel 의 글자(소문자, 언어 무관)가
+# 다른 개념의 어떤 이름(pref/alt/hidden)과 같으면 그 글자를 모든 개념에서 별칭으로 쓰지 않는다.
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT DISTINCT ?s WHERE {
+  ?a skos:altLabel|skos:hiddenLabel ?l1 .
+  ?b skos:prefLabel|skos:altLabel|skos:hiddenLabel ?l2 .
+  FILTER(?a != ?b && LCASE(STR(?l1)) = LCASE(STR(?l2)))
+  BIND(LCASE(STR(?l1)) AS ?s)
+} ORDER BY ?s

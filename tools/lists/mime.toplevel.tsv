@@ -1,0 +1,11 @@
+# 최상위 유형	한국어 이름	영어 이름	설명(ko)	설명(en)
+application	응용 데이터 형식(application)	application media types	프로그램이 처리하는 데이터 형식	Data formats processed by applications
+audio	오디오 형식(audio)	audio media types	소리 데이터 형식	Audio data formats
+font	글꼴 형식(font)	font media types	글꼴 데이터 형식	Font data formats
+haptics	햅틱 형식(haptics)	haptics media types	촉각 데이터 형식	Haptic data formats
+image	이미지 형식(image)	image media types	정지 이미지 데이터 형식	Still image data formats
+message	메시지 형식(message)	message media types	캡슐화된 메시지 형식	Encapsulated message formats
+model	3D 모델 형식(model)	model media types	3차원 모델 데이터 형식	3D model data formats
+multipart	멀티파트 형식(multipart)	multipart media types	여러 부분으로 이루어진 데이터 형식	Data consisting of multiple parts
+text	텍스트 형식(text)	text media types	사람이 읽을 수 있는 텍스트 형식	Human-readable text formats
+video	비디오 형식(video)	video media types	동영상 데이터 형식	Video data formats

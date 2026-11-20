@@ -1,0 +1,49 @@
+# 미디어 타입	별칭(ko, | 로 여럿)	별칭(en, | 로 여럿)   — 사람이 고른 흔한 이름
+application/pdf	PDF 문서	PDF|Portable Document Format
+application/json	JSON 데이터	JSON
+application/ld+json	JSON-LD 데이터	JSON-LD
+application/xml	XML 데이터	XML
+application/yaml	YAML 데이터	YAML
+application/toml	TOML 데이터	TOML
+application/sql	SQL 스크립트	SQL
+application/zip	ZIP 압축 파일	ZIP
+application/gzip	GZIP 압축 파일	GZIP
+application/epub+zip	EPUB 전자책	EPUB
+application/rtf	RTF 문서	RTF|Rich Text Format
+application/msword	MS 워드 문서(doc)	DOC|Microsoft Word 97-2003
+application/vnd.ms-excel	MS 엑셀 문서(xls)	XLS|Microsoft Excel 97-2003
+application/vnd.ms-powerpoint	MS 파워포인트 문서(ppt)	Microsoft PowerPoint 97-2003
+application/vnd.openxmlformats-officedocument.wordprocessingml.document	워드 문서(docx)	DOCX|Microsoft Word document
+application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	엑셀 문서(xlsx)	XLSX|Microsoft Excel workbook
+application/vnd.openxmlformats-officedocument.presentationml.presentation	파워포인트 문서(pptx)	PPTX|Microsoft PowerPoint presentation
+text/plain	일반 텍스트	plain text|TXT
+text/html	HTML 문서	HTML
+text/markdown	마크다운 문서	Markdown
+text/csv	CSV 데이터	comma-separated values
+text/tab-separated-values	TSV 데이터	TSV|tab-separated values
+text/css	CSS 스타일시트	CSS
+text/javascript	자바스크립트	JavaScript
+text/calendar	iCalendar 일정	iCalendar|ICS
+text/turtle	Turtle RDF	Turtle
+image/png	PNG 이미지	PNG
+image/jpeg	JPEG 이미지	JPEG|JPG
+image/gif	GIF 이미지	GIF
+image/svg+xml	SVG 벡터 이미지	SVG
+image/webp	WebP 이미지	WebP
+image/tiff	TIFF 이미지	TIFF
+image/bmp	BMP 이미지	BMP
+image/heic	HEIC 이미지	HEIC
+image/avif	AVIF 이미지	AVIF
+audio/mpeg	MP3 오디오	MP3
+audio/mp4	MP4 오디오	M4A
+audio/aac	AAC 오디오	AAC
+audio/flac	FLAC 오디오	FLAC
+audio/ogg	Ogg 오디오	Ogg audio
+video/mp4	MP4 동영상	MP4
+video/mpeg	MPEG 동영상	MPEG video
+video/quicktime	QuickTime 동영상	MOV|QuickTime
+video/ogg	Ogg 동영상	Ogg video
+font/ttf	TrueType 글꼴	TTF|TrueType
+font/otf	OpenType 글꼴	OTF|OpenType
+font/woff	WOFF 글꼴	WOFF
+font/woff2	WOFF2 글꼴	WOFF2

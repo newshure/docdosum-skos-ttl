@@ -1,0 +1,18 @@
+# 미디어 타입 (Media types, MIME) — SKOS ConceptScheme
+# 생성: tools/build.sh (직접 고치지 말 것 — tools/headers, tools/lists 를 고친다)
+# 네임스페이스를 바꾸려면 아래 mime: 한 줄만 바꾼다.
+@prefix mime: <https://vocab.theknowledges.net/skos/mime/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+mime: a skos:ConceptScheme ;
+  skos:prefLabel "미디어 타입"@ko , "Media types"@en ;
+  dct:title "미디어 타입"@ko , "Media types"@en ;
+  dct:description "IANA Media Types 등록부의 현행 미디어 타입(MIME). 최상위 유형 아래 미디어 타입. 폐지 항목은 대체 타입의 숨은 이름으로 둔다."@ko , "Current media types (MIME) from the IANA Media Types registry, grouped under top-level types. Obsoleted types are kept as hidden labels of their replacements."@en ;
+  dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+  dct:created "__DATE__"^^xsd:date ;
+  owl:versionInfo "__VERSION__" ;
+  dct:source <https://www.iana.org/assignments/media-types/media-types.xhtml> ;
+  dct:source <https://www.iana.org/help/licensing-terms> .

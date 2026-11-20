@@ -1,0 +1,19 @@
+# 단위 (Units of measurement) — SKOS ConceptScheme
+# 생성: tools/build.sh (직접 고치지 말 것 — tools/lists/units.tsv 를 고친다)
+# 네임스페이스를 바꾸려면 아래 unit: 한 줄만 바꾼다.
+@prefix unit: <https://vocab.theknowledges.net/skos/units/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+unit: a skos:ConceptScheme ;
+  skos:prefLabel "단위"@ko , "Units of measurement"@en ;
+  dct:title "단위"@ko , "Units of measurement"@en ;
+  dct:description "SI 브로슈어 9판 v4.01(BIPM, 2026-06)의 SI 기본 단위 7, 고유 명칭 SI 유도 단위 22, SI 이외 단위(Table 8) 23. 기호는 skos:notation."@ko , "SI base units (7), SI derived units with special names (22) and non-SI units (Table 8, 23) per the SI Brochure 9th edition v4.01 (BIPM, 2026-06). Symbols in skos:notation."@en ;
+  dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+  dct:created "__DATE__"^^xsd:date ;
+  owl:versionInfo "__VERSION__" ;
+  dct:source <https://www.bipm.org/en/si-brochure-9> ;
+  dct:source <https://doi.org/10.59161/AUEZ1291> ;
+  dct:source <https://www.wikidata.org/> .

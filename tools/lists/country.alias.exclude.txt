@@ -1,0 +1,3 @@
+# 코드	별칭  (부정확한 Wikidata 별칭 제외. 코드 * = 모든 개념)
+KR	Silla
+KR	Choson

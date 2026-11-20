@@ -1,0 +1,62 @@
+# SI 브로슈어 9판 v4.01 (BIPM, 2026-06, CC BY 4.0): Table 2 기본 단위, Table 4 고유 명칭 유도 단위 22, Table 8 비SI 단위(4 범주).
+# 구성원·기호는 브로슈어, 한국어 이름은 이 세트가 정함(모호한 이름은 한정어), QID 는 Wikidata(CC0).
+# id	상위	기호	QID	한국어	영어	양(ko)	양(en)
+base	-	-	-	SI 기본 단위	SI base units	SI 를 이루는 일곱 기본 단위	The seven base units of the SI
+derived	-	-	-	고유 명칭 SI 유도 단위	SI derived units with special names	고유한 이름과 기호를 가진 22 개 일관 유도 단위	The 22 coherent derived units with special names and symbols
+nonsi	-	-	-	SI 이외 단위	Non-SI units	SI 브로슈어 Table 8 의 비SI 단위 (SI 안에서 특별한 지위 없음, v4.01)	Non-SI units listed in Table 8 of the SI Brochure (no special status within the SI, v4.01)
+nonsi-timeangle	nonsi	-	-	시간·각도의 관용 단위	Long-standing units of time and angle	오래 써 온 시간·평면각 단위	Long-standing units of time and plane angle
+nonsi-historical	nonsi	-	-	SI 십진 배수의 역사적 이름 단위	Historical names for decimal multiples and submultiples of SI units	SI 단위의 십진 배수·분수에 붙은 역사적 이름	Historical names for decimal multiples and submultiples of SI units
+nonsi-intl	nonsi	-	-	국제적으로 인정된 비십진 단위	Internationally recognised units that are not decimal multiples of SI units	SI 단위의 십진 배수가 아닌 국제 공인 단위	Internationally recognised units that are not decimal multiples or submultiples of SI units
+nonsi-special	nonsi	-	-	특수 기술 분야 단위	Units used in specialized technical disciplines	특수 기술 분야에서 쓰는 단위	Units used in specialized technical disciplines
+second	base	s	Q11574	초(시간 단위)	second	시간	time
+metre	base	m	Q11573	미터	metre	길이	length
+kilogram	base	kg	Q11570	킬로그램	kilogram	질량	mass
+ampere	base	A	Q25272	암페어	ampere	전류	electric current
+kelvin	base	K	Q11579	켈빈	kelvin	열역학 온도	thermodynamic temperature
+mole	base	mol	Q41509	몰(물질량 단위)	mole	물질량	amount of substance
+candela	base	cd	Q83216	칸델라	candela	광도	luminous intensity
+radian	derived	rad	Q33680	라디안	radian	평면각	plane angle
+steradian	derived	sr	Q177612	스테라디안	steradian	입체각	solid angle
+hertz	derived	Hz	Q39369	헤르츠	hertz	진동수	frequency
+newton	derived	N	Q12438	뉴턴(힘 단위)	newton	힘	force
+pascal	derived	Pa	Q44395	파스칼(압력 단위)	pascal	압력·응력	pressure, stress
+joule	derived	J	Q25269	줄(에너지 단위)	joule	에너지·일·열량	energy, work, amount of heat
+watt	derived	W	Q25236	와트	watt	일률·방사선속	power, radiant flux
+coulomb	derived	C	Q25406	쿨롱	coulomb	전하	electric charge
+volt	derived	V	Q25250	볼트(전압 단위)	volt	전위차	electric potential difference
+farad	derived	F	Q131255	패럿	farad	전기용량	capacitance
+ohm	derived	Ω	Q47083	옴	ohm	전기저항	electric resistance
+siemens	derived	S	Q169893	지멘스(전기전도도 단위)	siemens	전기전도도	electric conductance
+weber	derived	Wb	Q170804	웨버	weber	자기선속	magnetic flux
+tesla	derived	T	Q163343	테슬라(자기선속밀도 단위)	tesla	자기선속밀도	magnetic flux density
+henry	derived	H	Q163354	헨리(인덕턴스 단위)	henry	인덕턴스	inductance
+degreeCelsius	derived	°C	Q25267	섭씨도	degree Celsius	섭씨온도	Celsius temperature
+lumen	derived	lm	Q484092	루멘	lumen	광선속	luminous flux
+lux	derived	lx	Q179836	럭스	lux	조도	illuminance
+becquerel	derived	Bq	Q102573	베크렐	becquerel	방사능	activity referred to a radionuclide
+gray	derived	Gy	Q190095	그레이(흡수선량 단위)	gray	흡수선량·커마	absorbed dose, kerma
+sievert	derived	Sv	Q103246	시버트	sievert	선량당량	dose equivalent
+katal	derived	kat	Q208634	캐탈	katal	촉매활성도	catalytic activity
+minute	nonsi-timeangle	min	Q7727	분(시간 단위)	minute	시간	time
+hour	nonsi-timeangle	h	Q25235	시간(시간 단위)	hour	시간	time
+day	nonsi-timeangle	d	Q573	일(시간 단위)	day	시간	time
+degree	nonsi-timeangle	°	Q28390	도(각도 단위)	degree	평면각·위상각	plane and phase angle
+arcminute	nonsi-timeangle	′	Q209426	분(각도 단위)	minute of arc	평면각·위상각	plane and phase angle
+arcsecond	nonsi-timeangle	″	Q829073	초(각도 단위)	second of arc	평면각·위상각	plane and phase angle
+are	nonsi-historical	a	Q185078	아르(넓이 단위)	are	넓이	area
+hectare	nonsi-historical	ha	Q35852	헥타르	hectare	넓이	area
+barn	nonsi-historical	b	Q209351	반(단면적 단위)	barn	넓이(유효 단면적)	area (effective cross section)
+litre	nonsi-historical	L	Q11582	리터	litre	부피	volume
+tonne	nonsi-historical	t	Q191118	톤(질량 단위)	tonne	질량	mass
+angstrom	nonsi-historical	Å	Q81454	옹스트롬	angstrom	길이	length
+gal	nonsi-historical	Gal	Q500515	갈(가속도 단위)	gal	가속도	acceleration
+bar	nonsi-historical	bar	Q103510	바(압력 단위)	bar	압력	pressure
+dalton	nonsi-intl	Da	Q483261	돌턴	dalton	질량	mass
+astronomicalUnit	nonsi-intl	au	Q1811	천문단위	astronomical unit	길이	length
+nauticalMile	nonsi-intl	-	Q93318	해리(거리 단위)	nautical mile	길이	length
+knot	nonsi-intl	-	Q128822	노트(속력 단위)	knot	속력	speed
+electronvolt	nonsi-intl	eV	Q83327	전자볼트	electronvolt	에너지	energy
+neper	nonsi-special	Np	Q50094	네퍼	neper	로그 비율량	logarithmic ratio quantity
+bel	nonsi-special	B	Q50098	벨(로그 단위)	bel	로그 비율량	logarithmic ratio quantity
+decibel	nonsi-special	dB	Q5329	데시벨	decibel	로그 비율량	logarithmic ratio quantity
+var	nonsi-special	var	Q630369	바르(무효전력 단위)	var	무효전력	reactive power

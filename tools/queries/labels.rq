@@ -1,0 +1,3 @@
+# 모든 이름 (소문자, 언어 무관) — 예약 이름 목록 만들기용
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT DISTINCT ?s WHERE { ?c skos:prefLabel|skos:altLabel|skos:hiddenLabel ?l . BIND(LCASE(STR(?l)) AS ?s) } ORDER BY ?s

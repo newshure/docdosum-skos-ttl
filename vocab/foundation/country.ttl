@@ -23,6 +23,7 @@ cty:AD a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "안도라"@ko , "Andorra"@en ;
+  skos:altLabel "Principality of Andorra"@en , "Principality of the Valleys of Andorra"@en ;
   skos:definition "서남유럽의 국가"@ko , "sovereign microstate between France and Spain, in Western Europe"@en ;
   skos:notation "AD" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q228> .
@@ -31,6 +32,7 @@ cty:AE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "아랍에미리트"@ko , "United Arab Emirates"@en ;
+  skos:altLabel "Emirates"@en , "U.A.E."@en , "the Emirates"@en , "the U.A.E."@en , "the UAE"@en , "the United Arab Emirates"@en , "아랍에미리트 연합국"@ko , "아랍에미리트연합국"@ko ;
   skos:definition "서아시아의 국가"@ko , "country in Western Asia"@en ;
   skos:notation "AE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q878> .
@@ -39,6 +41,7 @@ cty:AF a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "아프가니스탄"@ko , "Afghanistan"@en ;
+  skos:altLabel "Affghanistan"@en , "Affghanisthan"@en , "Affghaunistan"@en , "Afghania"@en , "Afghanisthan"@en , "Afghaunistan"@en , "Afghaunistaun"@en , "아프간"@ko ;
   skos:definition "중앙아시아와 남아시아의 국가"@ko , "country in Central and South Asia"@en ;
   skos:notation "AF" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q889> .
@@ -47,6 +50,7 @@ cty:AG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "앤티가 바부다"@ko , "Antigua and Barbuda"@en ;
+  skos:altLabel "Antigua & Barbuda"@en , "Antigua-Barbuda"@en , "Antigua–Barbuda"@en ;
   skos:definition "카리브해의 국가"@ko , "island sovereign state in the Caribbean Sea"@en ;
   skos:notation "AG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q781> .
@@ -55,6 +59,7 @@ cty:AI a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "앵귈라"@ko , "Anguilla"@en ;
+  skos:altLabel "Malliouhana"@en ;
   skos:definition "영국의 해외 영토"@ko , "British overseas territory in the Caribbean"@en ;
   skos:notation "AI" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q25228> .
@@ -63,6 +68,7 @@ cty:AL a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "알바니아"@ko , "Albania"@en ;
+  skos:altLabel "People's Republic of Albania"@en , "People's Socialist Republic of Albania"@en , "Republic of Albania"@en , "Republika Popullore Socialiste e Shqiperise"@en , "Republika Popullore e Shqiperise"@en , "Shqipërisë"@en , "알바니아 공화국"@ko ;
   skos:definition "유럽 남동부의 국가"@ko , "country in southeastern Europe"@en ;
   skos:notation "AL" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q222> .
@@ -71,6 +77,7 @@ cty:AM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "아르메니아"@ko , "Armenia"@en ;
+  skos:altLabel "Hayastani Hanrapetut’yun"@en , "Republic of Armenia"@en , "아르메니아 공화국"@ko , "하야스탄 공화국"@ko , "하야스탄"@ko ;
   skos:definition "서아시아와 동유럽의 국가"@ko , "sovereign state in the South Caucasus region of Eurasia"@en ;
   skos:notation "AM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q399> .
@@ -79,6 +86,7 @@ cty:AO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "앙골라"@ko , "Angola"@en ;
+  skos:altLabel "Ngola"@en , "Republic of Angola"@en ;
   skos:definition "아프리카 남서부의 국가"@ko , "country on the west coast of Southern Africa"@en ;
   skos:notation "AO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q916> .
@@ -95,6 +103,7 @@ cty:AR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "아르헨티나"@ko , "Argentina"@en ;
+  skos:altLabel "Argentine Republic"@en , "Republic of Argentina"@en , "Republica Argentina"@en ;
   skos:definition "남아메리카의 국가"@ko , "country in South America"@en ;
   skos:notation "AR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q414> .
@@ -103,6 +112,7 @@ cty:AS a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "아메리칸사모아"@ko , "American Samoa"@en ;
+  skos:altLabel "American Sāmoa"@en , "East Samoa"@en , "ISO 3166-1:AS"@en , "Samoa (American)"@en , "Samoa, United States"@en , "Territory of American Samoa"@en , "U.S. Samoa"@en , "US Samoa"@en ;
   skos:definition "unincorporated territory of the United States of America, located in the Pacific Ocean"@en ;
   skos:notation "AS" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q16641> .
@@ -111,6 +121,7 @@ cty:AT a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "오스트리아"@ko , "Austria"@en ;
+  skos:altLabel "Republic of Austria"@en ;
   skos:definition "중앙유럽의 국가"@ko , "country in Central Europe"@en ;
   skos:notation "AT" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q40> .
@@ -119,6 +130,7 @@ cty:AU a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "오스트레일리아"@ko , "Australia"@en ;
+  skos:altLabel "'Straya"@en , "Aussieland"@en , "Commonwealth of Australia"@en , "Down Under"@en , "New Holland"@en , "New Hollandia"@en , "Nova Hollandia"@en , "Stralia"@en , "Straya"@en , "Stria"@en , "The Commonwealth of Australia"@en , "호주"@ko ;
   skos:definition "오세아니아의 국가"@ko , "country in Oceania"@en ;
   skos:notation "AU" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q408> .
@@ -127,6 +139,7 @@ cty:AW a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "아루바"@ko , "Aruba"@en ;
+  skos:altLabel "Country of Aruba"@en , "Island of Aruba"@en , "아루바섬"@ko ;
   skos:definition "네덜란드의 카리브해 섬 구성국"@ko , "Caribbean island constituent country of the Kingdom of the Netherlands"@en ;
   skos:notation "AW" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q21203> .
@@ -135,6 +148,7 @@ cty:AX a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "올란드 제도"@ko , "Åland"@en ;
+  skos:altLabel "Aaland Islands"@en , "Aaland"@en , "Aland Islands"@en , "Aland Isles"@en , "Åland Islands"@en , "Åland region"@en , "아흐베난마 제도"@ko ;
   skos:definition "핀란드의 속령"@ko , "autonomous region of Finland"@en ;
   skos:notation "AX" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q5689> .
@@ -143,6 +157,7 @@ cty:AZ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "아제르바이잔"@ko , "Azerbaijan"@en ;
+  skos:altLabel "Republic of Azerbaijan"@en , "아제르바이잔 공화국"@ko ;
   skos:definition "서아시아와 동유럽의 국가"@ko , "country in the Caucasus in Eastern Europe and Western Asia"@en ;
   skos:notation "AZ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q227> .
@@ -151,6 +166,7 @@ cty:BA a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "보스니아 헤르체고비나"@ko , "Bosnia and Herzegovina"@en ;
+  skos:altLabel "B&H"@en , "Bosnia & Herzegovina"@en , "Bosnia and Hercegovina"@en , "Bosnia-Herzegovina"@en , "보스니아헤르체고비나"@ko ;
   skos:definition "유럽 남동부의 국가"@ko , "country in Southeast Europe"@en ;
   skos:notation "BA" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q225> .
@@ -159,6 +175,7 @@ cty:BB a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "바베이도스"@ko , "Barbados"@en ;
+  skos:altLabel "Barbadoes"@en ;
   skos:definition "카리브 해에 위치한 나라"@ko , "island nation in the Caribbean"@en ;
   skos:notation "BB" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q244> .
@@ -167,6 +184,7 @@ cty:BD a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "방글라데시"@ko , "Bangladesh"@en ;
+  skos:altLabel "Bangla Desh"@en , "Country of Bengal"@en , "Land of Bengal"@en , "People's Republic of Bangladesh"@en ;
   skos:definition "남아시아의 국가"@ko , "country in South Asia"@en ;
   skos:notation "BD" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q902> .
@@ -175,6 +193,7 @@ cty:BE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "벨기에"@ko , "Belgium"@en ;
+  skos:altLabel "Kingdom of Belgium"@en , "벨기에 왕국"@ko , "벨기에왕국"@ko ;
   skos:definition "서유럽의 국가"@ko , "country in western Europe"@en ;
   skos:notation "BE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q31> .
@@ -183,6 +202,7 @@ cty:BF a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "부르키나파소"@ko , "Burkina Faso"@en ;
+  skos:altLabel "Republic of Burkina Faso"@en , "Republic of Upper Volta (-1984)"@en ;
   skos:definition "아프리카의 국가"@ko , "sovereign state in Africa"@en ;
   skos:notation "BF" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q965> .
@@ -191,6 +211,7 @@ cty:BG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "불가리아"@ko , "Bulgaria"@en ;
+  skos:altLabel "Bulgarian Republic"@en , "Republic of Bulgaria"@en , "벌가리아"@ko , "벌가리야"@ko , "불가리아 공화국"@ko ;
   skos:definition "동남유럽의 국가"@ko , "country in southeast Europe"@en ;
   skos:notation "BG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q219> .
@@ -199,6 +220,7 @@ cty:BH a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "바레인"@ko , "Bahrain"@en ;
+  skos:altLabel "Bahrein Islands"@en , "Dawlat al-Bahrain"@en , "ISO 3166-1:BH"@en , "Kingdom of Bahrain"@en , "Mamlakat al-Baḥrayn"@en ;
   skos:definition "서아시아의 국가"@ko , "country in the Persian Gulf"@en ;
   skos:notation "BH" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q398> .
@@ -207,6 +229,7 @@ cty:BI a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "부룬디"@ko , "Burundi"@en ;
+  skos:altLabel "Gouvernement du Burundi"@en , "Republic of Burundi"@en , "Republika y'Uburundi"@en , "부룬디 공화국"@ko ;
   skos:definition "아프리카의 국가"@ko , "sovereign state in Africa"@en ;
   skos:notation "BI" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q967> .
@@ -215,6 +238,7 @@ cty:BJ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "베냉"@ko , "Benin"@en ;
+  skos:altLabel "Republic of Benin"@en , "다호메이"@ko , "베냉 공화국"@ko ;
   skos:definition "서아프리카의 주권국"@ko , "sovereign state in West Africa"@en ;
   skos:notation "BJ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q962> .
@@ -223,6 +247,7 @@ cty:BL a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "생바르텔레미"@ko , "Saint Barthélemy"@en ;
+  skos:altLabel "Collectivite de Saint-Barthelemy"@en , "Collectivity of Saint Barthelemy"@en , "Collectivity of Saint Barthélemy"@en , "Collectivité de Saint-Barthélemy"@en , "Ile Saint-Barthelemy"@en , "Ile Saint-Barthélemy"@en , "Ouanalao"@en , "Saint Barth"@en , "Saint Barths"@en , "Saint Barthélémy"@en , "Saint Barts"@en , "Saint Bartz"@en , "Saint-Barthélémy"@en , "St barthelemy"@en , "St barths"@en , "St barts"@en , "St. Barth"@en , "St. Barthelemy"@en , "St. Barths"@en , "St. Barthélemy"@en , "St. Barts"@en , "Île Saint-Barthélemy"@en , "생 바르텔레미"@ko , "생바르텔레미 섬"@ko ;
   skos:definition "overseas collectivity of France, island of the Little Antilles"@en ;
   skos:notation "BL" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q25362> .
@@ -231,6 +256,7 @@ cty:BM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "버뮤다"@ko , "Bermuda"@en ;
+  skos:altLabel "Atlantic/Bermuda"@en , "Barmuda I."@en , "Barmuda Isl."@en , "Barmuda Islands"@en , "Barmuda"@en , "Barmudas"@en , "Bermoothes"@en , "Bermuda Islands"@en , "Bermudian Islands"@en , "Colony of Bermuda"@en , "Devil's Isles"@en , "Isle of Devils"@en , "Somers Islands"@en , "Somers Isles"@en , "Summer's Isles"@en , "Summers' Isles"@en , "Territory of Bermuda"@en , "The Somers Isles"@en , "Virgineola"@en , "대서양의 버뮤다"@ko , "마의 제도"@ko , "바뮤다 재도"@ko , "바뮤다"@ko , "버뮤다 식민지"@ko , "버뮤다 영토"@ko , "버뮤다 제도"@ko , "버뮤츠"@ko , "비르기네올라"@ko , "소머스 제도"@ko ;
   skos:definition "북대서양의 영국 해외 영토"@ko , "British overseas territory in the North Atlantic Ocean"@en ;
   skos:notation "BM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q23635> .
@@ -239,6 +265,7 @@ cty:BN a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "브루나이"@ko , "Brunei"@en ;
+  skos:altLabel "Nation of Brunei, the Abode of Peace"@en , "Negara Brunei Darussalam"@en ;
   skos:definition "동남아시아의 국가"@ko , "sovereign country and sultanate on the island of Borneo in south-east Asia, member of the Commonwealth of Nations"@en ;
   skos:notation "BN" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q921> .
@@ -247,6 +274,7 @@ cty:BO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "볼리비아"@ko , "Bolivia"@en ;
+  skos:altLabel "Bolivia (Plurinational State of)"@en , "Plurinational State of Bolivia"@en , "Republic of Bolivia"@en ;
   skos:definition "남아메리카의 나라"@ko , "sovereign state in South America"@en ;
   skos:notation "BO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q750> .
@@ -255,6 +283,7 @@ cty:BQ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "카리브 네덜란드"@ko , "Caribbean Netherlands"@en ;
+  skos:altLabel "BES islands"@en , "Bonaire, Saint Eustatius and Saba"@en ;
   skos:definition "grouping of the Caribbean islands of Bonaire, Sint Eustatius, and Saba, part of the Netherlands"@en ;
   skos:notation "BQ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q27561> .
@@ -263,6 +292,7 @@ cty:BR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "브라질"@ko , "Brazil"@en ;
+  skos:altLabel "Federative Republic of Brazil"@en ;
   skos:definition "남아메리카의 국가"@ko , "country in South America"@en ;
   skos:notation "BR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q155> .
@@ -271,6 +301,7 @@ cty:BS a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "바하마"@ko , "The Bahamas"@en ;
+  skos:altLabel "Bahama Islands"@en , "Bahamas"@en , "Bahamas, The"@en , "Commonwealth of the Bahamas"@en ;
   skos:definition "북아메리카의 국가"@ko , "island sovereign state in the West Indies"@en ;
   skos:notation "BS" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q778> .
@@ -279,6 +310,7 @@ cty:BT a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "부탄"@ko , "Bhutan"@en ;
+  skos:altLabel "Kingdom of Bhutan"@en ;
   skos:definition "남아시아의 국가"@ko , "sovereign state in South Asia"@en ;
   skos:notation "BT" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q917> .
@@ -295,6 +327,7 @@ cty:BW a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "보츠와나"@ko , "Botswana"@en ;
+  skos:altLabel "Lefatshe la Botswana"@en , "Republic of Botswana"@en ;
   skos:definition "남아프리카의 국가"@ko , "sovereign state in Southern Africa"@en ;
   skos:notation "BW" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q963> .
@@ -303,6 +336,7 @@ cty:BY a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "벨라루스"@ko , "Belarus"@en ;
+  skos:altLabel "Belorussia"@en , "Bielaruś"@en , "Bielorussia"@en , "Byeloruss"@en , "Byelorussia"@en , "Republic of Belarus"@en , "Respublika Belarus'"@en , "Respublika Bielaruś"@en , "White Russia"@en , "White Ruthenia"@en , "벨라루스 공화국"@ko ;
   skos:definition "유럽의 주권 국가"@ko , "country in Eastern Europe"@en ;
   skos:notation "BY" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q184> .
@@ -327,6 +361,7 @@ cty:CC a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "코코스 제도"@ko , "Cocos (Keeling) Islands"@en ;
+  skos:altLabel "Territory of the Cocos (Keeling) Islands"@en ;
   skos:definition "인도양 말레이제도와 가까운 오스트레일리아의 영토"@ko , "territory of Australia in the Indian Ocean"@en ;
   skos:notation "CC" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q36004> .
@@ -335,6 +370,7 @@ cty:CD a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "콩고 민주 공화국"@ko , "Democratic Republic of the Congo"@en ;
+  skos:altLabel "Congo (Kinshasa)"@en , "D.R.C."@en , "DR Congo"@en , "DR 콩고"@ko , "Dem. Rep. Congo"@en , "Dem. Republic of Congo"@en , "Dem. Republic of the Congo"@en , "Democratic Republic of Congo"@en , "민주 콩고"@ko , "자이르"@ko , "콩고 킨샤사"@ko , "콩고"@ko , "콩고민주공화국"@ko , "킨샤사 콩고"@ko ;
   skos:definition "중앙아프리카의 국가"@ko , "country in Central Africa"@en ;
   skos:notation "CD" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q974> .
@@ -343,6 +379,7 @@ cty:CF a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "중앙아프리카 공화국"@ko , "Central African Republic"@en ;
+  skos:altLabel "Central Africa"@en , "중앙아프리카"@ko ;
   skos:definition "중앙아프리카의 주권국"@ko , "country in Central Africa"@en ;
   skos:notation "CF" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q929> .
@@ -351,6 +388,7 @@ cty:CG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "콩고 공화국"@ko , "Republic of the Congo"@en ;
+  skos:altLabel "Congo (Brazzaville)"@en , "Congo Republic"@en , "Rep. Congo"@en , "Republic of Congo"@en , "Republique du Congo"@en , "République du Congo"@en ;
   skos:definition "중앙아프리카의 국가"@ko , "country in Central Africa, capital Brazzaville"@en ;
   skos:notation "CG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q971> .
@@ -359,6 +397,7 @@ cty:CH a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "스위스"@ko , "Switzerland"@en ;
+  skos:altLabel "Confoederatio Helvetica"@en , "Swiss Confederation"@en , "Swiss"@en ;
   skos:definition "중앙유럽의 국가"@ko , "country in Central Europe"@en ;
   skos:notation "CH" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q39> .
@@ -367,6 +406,7 @@ cty:CI a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "코트디부아르"@ko , "Ivory Coast"@en ;
+  skos:altLabel "Cote Ivoire"@en , "Cote d'Ivoire"@en , "Cote d'lvoire"@en , "Cote-d'Ivoire"@en , "Côte-d'Ivoire"@en , "Republic of Cote d'Ivoire"@en , "Republic of Côte d'Ivoire"@en , "Republic of Ivory Coast"@en , "Republic of the Ivory Coast"@en , "The Ivory Coast"@en , "아이보리코스트"@ko ;
   skos:definition "서아프리카의 주권국"@ko , "sovereign state in West Africa"@en ;
   skos:notation "CI" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1008> .
@@ -375,6 +415,7 @@ cty:CK a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "쿡 제도"@ko , "Cook Islands"@en ;
+  skos:altLabel "Cook Group"@en , "Hervey Islands"@en , "쿡아일랜드"@ko , "쿡제도"@ko ;
   skos:definition "뉴질랜드와 자유연합 관계에 있는 오세아니아의 섬나라"@ko , "country in the South Pacific Ocean in free association with New Zealand"@en ;
   skos:notation "CK" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q26988> .
@@ -383,6 +424,7 @@ cty:CL a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "칠레"@ko , "Chile"@en ;
+  skos:altLabel "Republic of Chile"@en ;
   skos:definition "남아메리카의 국가"@ko , "country in South America"@en ;
   skos:notation "CL" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q298> .
@@ -391,6 +433,7 @@ cty:CM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "카메룬"@ko , "Cameroon"@en ;
+  skos:altLabel "Republic of Cameroon"@en ;
   skos:definition "서아프리카의 국가"@ko , "sovereign state in West-Central Africa"@en ;
   skos:notation "CM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1009> .
@@ -399,6 +442,7 @@ cty:CN a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "중화인민공화국"@ko , "People's Republic of China"@en ;
+  skos:altLabel "China PR"@en , "Communist China"@en , "P.R.C."@en , "PR China"@en , "Red China"@en , "The PRC"@en , "the People's Republic of China"@en , "중국"@ko , "중화"@ko ;
   skos:definition "동아시아의 국가"@ko , "country in East Asia"@en ;
   skos:notation "CN" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q148> .
@@ -407,6 +451,7 @@ cty:CO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "콜롬비아"@ko , "Colombia"@en ;
+  skos:altLabel "Colombiá"@en , "Republic of Colombia"@en , "The Republic of Colombia"@en ;
   skos:definition "남아메리카에 있는 공화국"@ko , "country in South America"@en ;
   skos:notation "CO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q739> .
@@ -415,6 +460,7 @@ cty:CR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "코스타리카"@ko , "Costa Rica"@en ;
+  skos:altLabel "Republic of Costa Rica"@en , "코스타 리카"@ko , "코스타리카 공화국"@ko ;
   skos:definition "중앙아메리카의 국가"@ko , "country in Central America"@en ;
   skos:notation "CR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q800> .
@@ -423,6 +469,7 @@ cty:CU a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "쿠바"@ko , "Cuba"@en ;
+  skos:altLabel "Republic of Cuba"@en ;
   skos:definition "카리브해의 국가"@ko , "sovereign state situated on an island in the Caribbean Sea"@en ;
   skos:notation "CU" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q241> .
@@ -431,6 +478,7 @@ cty:CV a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "카보베르데"@ko , "Cape Verde"@en ;
+  skos:altLabel "Cape Verde Islands"@en , "Republic of Cabo Verde"@en , "Republic of Cape Verde"@en ;
   skos:definition "아프리카 대륙의 서부 해안에 십 여개의 섬으로 이루어진 나라"@ko , "sovereign state comprising ten islands off the Western coast of Africa"@en ;
   skos:notation "CV" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1011> .
@@ -439,6 +487,7 @@ cty:CW a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "퀴라소"@ko , "Curaçao"@en ;
+  skos:altLabel "Country of Curaçao"@en , "Curacau"@en , "Curazao"@en , "Curaçoa"@en , "Curaςao"@en , "Curocao"@en , "ISO 3166-1:CW"@en , "Island Territory of Curaçao"@en , "쿠라사오 섬"@ko , "쿠라사오"@ko , "쿠라사우 섬"@ko , "퀴라소 섬"@ko ;
   skos:definition "네덜란드의 카리브해 섬 구성국"@ko , "island state in the Caribbean, part of the Kingdom of the Netherlands"@en ;
   skos:notation "CW" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q25279> .
@@ -447,6 +496,7 @@ cty:CX a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "크리스마스섬"@ko , "Christmas Island"@en ;
+  skos:altLabel "Christmas Island, Other Territories"@en , "Christmas Island, Other Territories, Australia"@en , "Territory of Christmas Island"@en ;
   skos:definition "인도양의 작은 섬이자 오스트레일리아의 비자치령"@ko , "island and external territory of Australia, located in the Indian Ocean"@en ;
   skos:notation "CX" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q31063> .
@@ -455,6 +505,7 @@ cty:CY a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "키프로스"@ko , "Cyprus"@en ;
+  skos:altLabel "Greek Administration of Southern Cyprus"@en , "Greek Cypriot State"@en , "Republic of Cyprus"@en , "그리스 남부 키프로스 행정부"@ko , "그리스계 키프로스국"@ko , "사이프러스 공화국"@ko , "사이프러스"@ko , "키프로스 공화국"@ko ;
   skos:definition "유럽의 지중해 섬나라"@ko , "country in the Mediterranean Sea"@en ;
   skos:notation "CY" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q229> .
@@ -463,6 +514,7 @@ cty:CZ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "체코"@ko , "Czech Republic"@en ;
+  skos:altLabel "Czechia"@en , "the Czech Republic"@en , "체코 공화국"@ko ;
   skos:definition "중앙유럽의 국가"@ko , "country in Central Europe"@en ;
   skos:notation "CZ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q213> .
@@ -471,6 +523,7 @@ cty:DE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "독일"@ko , "Germany"@en ;
+  skos:altLabel "Federal Republic of Germany"@en , "도이칠란트"@ko , "독일연방공화국"@ko ;
   skos:definition "중앙유럽의 국가"@ko , "country in Central Europe"@en ;
   skos:notation "DE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q183> .
@@ -479,6 +532,7 @@ cty:DJ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "지부티"@ko , "Djibouti"@en ;
+  skos:altLabel "Gabuuti"@en , "Jabuuti"@en , "Jībūtī"@en , "Republic of Djibouti"@en ;
   skos:definition "동아프리카의 나라"@ko , "sovereign state in Africa"@en ;
   skos:notation "DJ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q977> .
@@ -487,6 +541,7 @@ cty:DK a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "덴마크"@ko , "Denmark"@en ;
+  skos:altLabel "Danemark"@en , "Dania"@en , "Danmark"@en , "Denmark proper"@en , "metropolitan Denmark"@en ;
   skos:definition "북유럽의 국가"@ko , "country in Northern Europe"@en ;
   skos:notation "DK" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q35> .
@@ -495,6 +550,7 @@ cty:DM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "도미니카 연방"@ko , "Dominica"@en ;
+  skos:altLabel "Commonwealth of Dominica"@en , "Island of Dominica"@en , "The Commonwealth of Dominica"@en , "Wai'tu kubuli"@en , "Wai‘tu kubuli"@en , "도미니카"@ko ;
   skos:definition "카리브해의 국가"@ko , "island sovereign state in the Caribbean Sea"@en ;
   skos:notation "DM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q784> .
@@ -503,6 +559,7 @@ cty:DO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "도미니카 공화국"@ko , "Dominican Republic"@en ;
+  skos:altLabel "DomRep"@en , "Dominicana"@en , "Republica Dominicana"@en , "República Dominicana"@en ;
   skos:definition "카리브해의 국가"@ko , "island sovereign state in the Caribbean Sea"@en ;
   skos:notation "DO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q786> .
@@ -511,6 +568,7 @@ cty:DZ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "알제리"@ko , "Algeria"@en ;
+  skos:altLabel "Djazaïr"@en , "Dzayer"@en , "People's Democratic Republic of Algeria"@en ;
   skos:definition "북아프리카의 국가"@ko , "country in North Africa"@en ;
   skos:notation "DZ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q262> .
@@ -519,6 +577,7 @@ cty:EC a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "에콰도르"@ko , "Ecuador"@en ;
+  skos:altLabel "Republic of Ecuador"@en , "Republic of Equator"@en , "Republic of the Equator"@en , "The Ecuadorian State"@en , "에콰도르 공화국"@ko ;
   skos:definition "남아메리카의 국가"@ko , "sovereign state in South America"@en ;
   skos:notation "EC" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q736> .
@@ -527,6 +586,7 @@ cty:EE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "에스토니아"@ko , "Estonia"@en ;
+  skos:altLabel "Eesti Vabariik"@en , "Estland"@en , "Republic of Estonia"@en , "에스토니아 공화국"@ko ;
   skos:definition "북유럽의 국가"@ko , "country in Northern Europe"@en ;
   skos:notation "EE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q191> .
@@ -535,6 +595,7 @@ cty:EG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "이집트"@ko , "Egypt"@en ;
+  skos:altLabel "Arab Rep. Egypt"@en , "Arab Republic of Egypt"@en , "Misr"@en , "Rep. Egypt"@en , "Republic of Egypt"@en , "애급"@ko ;
   skos:definition "북아프리카와 서아시아의 국가"@ko , "country in Northeast Africa and Southwest Asia"@en ;
   skos:notation "EG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q79> .
@@ -543,6 +604,7 @@ cty:EH a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "서사하라"@ko , "Western Sahara"@en ;
+  skos:altLabel "Southern Provinces"@en , "Spanish Sahara"@en , "West Sahara"@en ;
   skos:definition "territory in North and West Africa"@en ;
   skos:notation "EH" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q6250> .
@@ -551,6 +613,7 @@ cty:ER a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "에리트레아"@ko , "Eritrea"@en ;
+  skos:altLabel "Ertrā"@en , "Iritriyā"@en , "State of Eritrea"@en ;
   skos:definition "아프리카의 나라"@ko , "country in the Horn of Africa"@en ;
   skos:notation "ER" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q986> .
@@ -559,6 +622,7 @@ cty:ES a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "스페인"@ko , "Spain"@en ;
+  skos:altLabel "Kingdom of Spain"@en , "스페인 왕국"@ko , "에스파냐"@ko ;
   skos:definition "아프리카에 영토를 두고 있는 유럽 남서부의 국가"@ko , "country in southwestern Europe with territories in Africa"@en ;
   skos:notation "ES" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q29> .
@@ -567,6 +631,7 @@ cty:ET a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "에티오피아"@ko , "Ethiopia"@en ;
+  skos:altLabel "Federal Democratic Republic of Ethiopia"@en ;
   skos:definition "동북 아프리카의 국가"@ko , "country in the Horn of Africa"@en ;
   skos:notation "ET" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q115> .
@@ -575,6 +640,7 @@ cty:FI a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "핀란드"@ko , "Finland"@en ;
+  skos:altLabel "Finnia"@en , "Land of Thousand Lakes"@en , "Republic of Finland"@en , "Republiken Finland"@en , "Suomen tasavalta"@en ;
   skos:definition "북유럽의 국가"@ko , "country in Northern Europe"@en ;
   skos:notation "FI" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q33> .
@@ -583,6 +649,7 @@ cty:FJ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "피지"@ko , "Fiji"@en ;
+  skos:altLabel "Fijī Gaṇarājya"@en , "Fijī"@en , "Matanitu Tugalala o Viti"@en , "Republic of Fiji"@en , "Republic of the Fiji Islands"@en , "Viti"@en , "피지 공화국"@ko , "피지 제도 공화국"@ko ;
   skos:definition "오세아니아에 위치한 나라"@ko , "island sovereign state in Oceania"@en ;
   skos:notation "FJ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q712> .
@@ -591,6 +658,7 @@ cty:FK a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "포클랜드 제도"@ko , "Falkland Islands"@en ;
+  skos:altLabel "Falklands"@en , "Malvinas Islands"@en , "말비나스 제도"@ko , "말비나스"@ko , "포클랜드"@ko ;
   skos:definition "남대서양에 위치한 군도이자 아르헨티나와 영유권 분쟁 중인 영국의 해외 영토"@ko , "archipelago in the South Atlantic Ocean, and a British Overseas Territory, disputed by Argentina"@en ;
   skos:notation "FK" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q9648> .
@@ -599,6 +667,7 @@ cty:FM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "미크로네시아 연방"@ko , "Federated States of Micronesia"@en ;
+  skos:altLabel "Fed. Sts. Micronesia"@en , "Fed. Sts. of Micronesia"@en , "Federated States of Micronesia, FSM"@en , "Micronesia"@en ;
   skos:definition "오세아니아의 국가"@ko , "island sovereign state in Oceania"@en ;
   skos:notation "FM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q702> .
@@ -607,6 +676,7 @@ cty:FO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "페로 제도"@ko , "Faroe Islands"@en ;
+  skos:altLabel "Atlantic/Faroe"@en , "Faer Oer"@en , "Faeroe Is"@en , "Faeroe Islands"@en , "Faeroe Isles"@en , "Faeroer"@en , "Faeroerne"@en , "Faeroes"@en , "Faeroyene"@en , "Far Oer"@en , "Fareo islands"@en , "Faroe Island"@en , "Faroe Isles"@en , "Faroer"@en , "Faroes"@en , "Faroese Islands"@en , "Farre I."@en , "Farre Is."@en , "Farre Isl."@en , "Farre Islands"@en , "Farre"@en , "Faröe Islands"@en , "Fær Øer"@en , "Færeyjar"@en , "Færoes"@en , "Færøer"@en , "Færøyene"@en , "Sheep Islands"@en , "the Faeroe Islands"@en , "the Faroe Islands"@en , "파로 군도"@ko , "파로 제도"@ko , "페로스 제도"@ko , "페로제도"@ko ;
   skos:definition "덴마크의 속령"@ko , "North Atlantic archipelago organized as an autonomous constituent country of the Kingdom of Denmark"@en ;
   skos:notation "FO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q4628> .
@@ -615,6 +685,7 @@ cty:FR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "프랑스"@ko , "France"@en ;
+  skos:altLabel "French Republic"@en , "법국"@ko , "불란서"@ko , "프랑스 공화국"@ko ;
   skos:definition "서유럽의 국가"@ko , "country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)"@en ;
   skos:notation "FR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q142> .
@@ -623,6 +694,7 @@ cty:GA a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "가봉"@ko , "Gabon"@en ;
+  skos:altLabel "Gabonese Republic"@en , "Republique Gabonaise"@en , "République Gabonaise"@en , "가봉 공화국"@ko ;
   skos:definition "아프리카 중서부에 있는 나라"@ko , "country on the Atlantic coast of Central Africa"@en ;
   skos:notation "GA" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1000> .
@@ -631,6 +703,7 @@ cty:GB a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "영국"@ko , "United Kingdom"@en ;
+  skos:altLabel "G B"@en , "Great Britain and Northern Ireland"@en , "Great Britain"@en , "U K"@en , "United Kingdom of Great Britain and Northern Ireland"@en , "the UK"@en , "the United Kingdom of Great Britain and Northern Ireland"@en , "the United Kingdom"@en , "그레이트브리튼 북아일랜드 연합 왕국"@ko ;
   skos:definition "서유럽의 국가"@ko , "island country in north-west Europe"@en ;
   skos:notation "GB" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q145> .
@@ -647,6 +720,7 @@ cty:GE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "조지아"@ko , "Georgia"@en ;
+  skos:altLabel "Georgia (Sakartvelo)"@en , "Georgia (country)"@en , "Republic of Georgia"@en , "Sakartvelo"@en , "사카르트벨로"@ko , "유럽 조지아"@ko , "조지아 (국가)"@ko , "조지아 공화국"@ko ;
   skos:definition "캅카스의 국가"@ko , "country in the Caucasus region of Europe and Asia"@en ;
   skos:notation "GE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q230> .
@@ -655,6 +729,7 @@ cty:GF a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "프랑스령 기아나"@ko , "French Guiana"@en ;
+  skos:altLabel "Guiana"@en , "Guiana, France"@en , "Guyane"@en , "프랑스령 기아나 주"@ko ;
   skos:definition "남아메리카에 있는 프랑스령의 해외 레지옹이다."@ko , "French overseas department and region in South America"@en ;
   skos:notation "GF" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q3769> .
@@ -663,6 +738,7 @@ cty:GG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "건지 행정관 관할구"@ko , "Guernsey"@en ;
+  skos:altLabel "Bailliage de Guernesey"@en , "Bailliage dé Guernési"@en , "GB-GSY"@en , "Giernési"@en , "Great Britain Guernsey"@en , "Lisia"@en , "XA-GG"@en , "건지 관할구"@ko , "건지"@ko ;
   skos:definition "one of the British Crown Dependencies in the Channel Islands"@en ;
   skos:notation "GG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q25230> .
@@ -687,6 +763,7 @@ cty:GL a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "그린란드"@ko , "Greenland"@en ;
+  skos:altLabel "Greenlandia"@en , "Groenland"@en ;
   skos:definition "덴마크의 자치령"@ko , "autonomous territory of the Kingdom of Denmark and world's largest island"@en ;
   skos:notation "GL" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q223> .
@@ -695,6 +772,7 @@ cty:GM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "감비아"@ko , "The Gambia"@en ;
+  skos:altLabel "Gambia"@en , "Islamic Republic of the Gambia"@en , "Republic of the Gambia"@en ;
   skos:definition "아프리카 서해안에 있는 국가"@ko , "sovereign state in West Africa"@en ;
   skos:notation "GM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1005> .
@@ -703,6 +781,7 @@ cty:GN a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "기니"@ko , "Guinea"@en ;
+  skos:altLabel "Guinea-Conakry"@en , "Republic of Guinea"@en ;
   skos:definition "서아프리카의 국가"@ko , "sovereign state in West Africa"@en ;
   skos:notation "GN" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1006> .
@@ -711,6 +790,7 @@ cty:GP a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "과들루프"@ko , "Guadeloupe"@en ;
+  skos:altLabel "Gwada"@en , "Gwadloup"@en , "Karukera"@en ;
   skos:definition "프랑스의 레지옹"@ko , "overseas region and department of France, and archipelago in the Caribbean"@en ;
   skos:notation "GP" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q17012> .
@@ -719,6 +799,7 @@ cty:GQ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "적도 기니"@ko , "Equatorial Guinea"@en ;
+  skos:altLabel "Republic of Equatorial Guinea"@en ;
   skos:definition "아프리카의 나라"@ko , "sovereign state in Central Africa"@en ;
   skos:notation "GQ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q983> .
@@ -727,6 +808,7 @@ cty:GR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "그리스"@ko , "Greece"@en ;
+  skos:altLabel "Greek Republic"@en , "Hellas, Greece"@en , "Hellenic Republic"@en ;
   skos:definition "발칸반도의 국가"@ko , "country in Southeast Europe"@en ;
   skos:notation "GR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q41> .
@@ -735,6 +817,7 @@ cty:GS a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "사우스조지아 사우스샌드위치 제도"@ko , "South Georgia and the South Sandwich Islands"@en ;
+  skos:altLabel "SGSSI"@en , "South Georgia and South Sandwich Islands"@en , "South Georgia"@en , "South Sandwich Islands"@en , "사우스샌드위치 제도"@ko , "사우스조지아 섬"@ko , "사우스조지아"@ko ;
   skos:definition "British overseas territory in the Southern Atlantic Ocean"@en ;
   skos:notation "GS" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q35086> .
@@ -743,6 +826,7 @@ cty:GT a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "과테말라"@ko , "Guatemala"@en ;
+  skos:altLabel "Republic of Guatemala"@en ;
   skos:definition "중앙아메리카에 위치한 공화국"@ko , "sovereign state in Central America"@en ;
   skos:notation "GT" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q774> .
@@ -751,6 +835,7 @@ cty:GU a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "괌"@ko , "Guam"@en ;
+  skos:altLabel "Guahan"@en , "Guam (USA)"@en , "Guåhan"@en , "Guåhån"@en , "ISO 3166-1:GU"@en , "Island of Guam"@en , "Territory of Guam"@en ;
   skos:definition "미국의 해외 속령의 하나"@ko , "unincorporated territory of the United States of America"@en ;
   skos:notation "GU" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q16635> .
@@ -759,6 +844,7 @@ cty:GW a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "기니비사우"@ko , "Guinea-Bissau"@en ;
+  skos:altLabel "Republic of Guinea-Bissau"@en ;
   skos:definition "아프리카의 국가"@ko , "sovereign state in Western Africa"@en ;
   skos:notation "GW" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1007> .
@@ -767,6 +853,7 @@ cty:GY a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "가이아나"@ko , "Guyana"@en ;
+  skos:altLabel "Co-operative Republic of Guyana"@en , "Republic of Guyana"@en ;
   skos:definition "남아메리카의 국가"@ko , "country in South America"@en ;
   skos:notation "GY" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q734> .
@@ -775,6 +862,7 @@ cty:HK a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "홍콩"@ko , "Hong Kong"@en ;
+  skos:altLabel "HKSAR"@en , "Hong Kong SAR"@en , "Hong Kong SAR, China"@en , "Hong Kong Special Administrative Region of the People's Republic of China"@en , "Hong Kong Special Administrative Region"@en , "Hong Kong, China"@en , "Hongkong"@en , "향항"@ko , "향항특별행정구"@ko , "홍콩 특별행정구"@ko ;
   skos:definition "중화인민공화국의 도시이자 특별행정구"@ko , "city and special administrative region of China"@en ;
   skos:notation "HK" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q8646> .
@@ -783,6 +871,7 @@ cty:HM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "허드 맥도널드 제도"@ko , "Heard Island and McDonald Islands"@en ;
+  skos:altLabel "HIMI"@en , "Heard and Macdonald Islands"@en , "Heard and McDonald Islands"@en , "Territory of Heard Island and McDonald Islands"@en , "맥도널드 제도"@ko , "허드 맥도날드 제도"@ko , "허드 섬"@ko ;
   skos:definition "인도양 남부의 화산섬이자 무인도"@ko , "Australian external territory and volcanic group of barren Antarctic islands"@en ;
   skos:notation "HM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q131198> .
@@ -791,6 +880,7 @@ cty:HN a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "온두라스"@ko , "Honduras"@en ;
+  skos:altLabel "Honduran Republic"@en , "Republic of Honduras"@en ;
   skos:definition "중앙아메리카의 국가"@ko , "sovereign state in Central America"@en ;
   skos:notation "HN" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q783> .
@@ -799,6 +889,7 @@ cty:HR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "크로아티아"@ko , "Croatia"@en ;
+  skos:altLabel "Republic of Croatia"@en , "크로아티아 공화국"@ko ;
   skos:definition "동남유럽의 국가"@ko , "country in Central Europe"@en ;
   skos:notation "HR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q224> .
@@ -807,6 +898,7 @@ cty:HT a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "아이티"@ko , "Haiti"@en ;
+  skos:altLabel "Ayiti"@en , "Haitian Republic"@en , "Hayti"@en , "Republic of Haiti"@en ;
   skos:definition "북아메리카 카리브해의 섬나라"@ko , "country in the Caribbean Sea"@en ;
   skos:notation "HT" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q790> .
@@ -823,6 +915,7 @@ cty:ID a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "인도네시아"@ko , "Indonesia"@en ;
+  skos:altLabel "Republic of Indonesia"@en , "인니"@ko ;
   skos:definition "동남아시아의 국가"@ko , "island country in Southeast Asia and Oceania"@en ;
   skos:notation "ID" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q252> .
@@ -831,6 +924,7 @@ cty:IE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "아일랜드"@ko , "Ireland"@en ;
+  skos:altLabel "Irish Republic"@en , "Republic of Ireland"@en , "Southern Ireland"@en , "아이얼랜드"@ko , "아일랜드 공화국"@ko , "아일랜드공화국"@ko , "에이레"@ko ;
   skos:definition "서유럽의 국가"@ko , "country in Northwestern Europe"@en ;
   skos:notation "IE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q27> .
@@ -839,6 +933,7 @@ cty:IL a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "이스라엘"@ko , "Israel"@en ;
+  skos:altLabel "State of Israel"@en , "Yisrael"@en ;
   skos:definition "서아시아의 국가"@ko , "country in West Asia"@en ;
   skos:notation "IL" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q801> .
@@ -847,6 +942,7 @@ cty:IM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "맨섬"@ko , "Isle of Man"@en ;
+  skos:altLabel "I. M."@en , "I. Man"@en , "I. Mann"@en , "I. Mannin"@en , "Isle of Mann"@en , "Mann"@en , "the Isle of Man"@en , "아일 오브 맨"@ko , "아일오브맨"@ko ;
   skos:definition "아일랜드 해에 있는 브리튼 제도에 속하는 영국 왕실령섬"@ko , "historic nation and a self-governing British Crown dependency"@en ;
   skos:notation "IM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q9676> .
@@ -855,6 +951,7 @@ cty:IN a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "인도"@ko , "India"@en ;
+  skos:altLabel "Al Hind"@en , "Bharat Ganarajya"@en , "Bharata"@en , "Bharatvarsh"@en , "Hindoostan"@en , "Hindustan"@en , "Indostan"@en , "Republic of India"@en , "Tenjiku"@en , "Tianzhu"@en , "바라트"@ko , "인도 공화국"@ko , "인디아"@ko , "힌두스탄"@ko ;
   skos:definition "남아시아의 국가"@ko , "country in South Asia"@en ;
   skos:notation "IN" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q668> .
@@ -863,6 +960,7 @@ cty:IO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "영국령 인도양 지역"@ko , "British Indian Ocean Territory"@en ;
+  skos:altLabel "The British Indian Ocean Territory"@en ;
   skos:definition "British overseas territory in the Indian Ocean"@en ;
   skos:notation "IO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q43448> .
@@ -871,6 +969,7 @@ cty:IQ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "이라크"@ko , "Iraq"@en ;
+  skos:altLabel "Republic of Iraq"@en ;
   skos:definition "서아시아의 국가"@ko , "sovereign state in Western Asia"@en ;
   skos:notation "IQ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q796> .
@@ -879,6 +978,7 @@ cty:IR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "이란"@ko , "Iran"@en ;
+  skos:altLabel "Islamic Rep. Iran"@en , "Islamic Republic of Iran"@en , "이란 이슬람 공화국"@ko ;
   skos:definition "서아시아의 국가"@ko , "country in Western Asia"@en ;
   skos:notation "IR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q794> .
@@ -887,6 +987,7 @@ cty:IS a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "아이슬란드"@ko , "Iceland"@en ;
+  skos:altLabel "Icelandic republic"@en , "Isl."@en , "Republic of Iceland"@en , "Ysland"@en , "아이슬란드 공화국"@ko ;
   skos:definition "북유럽의 국가"@ko , "Nordic island country in the North Atlantic Ocean"@en ;
   skos:notation "IS" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q189> .
@@ -895,6 +996,7 @@ cty:IT a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "이탈리아"@ko , "Italy"@en ;
+  skos:altLabel "Italian Republic"@en , "Republic of Italy"@en , "이태리"@ko ;
   skos:definition "남유럽의 국가"@ko , "country in southern Europe"@en ;
   skos:notation "IT" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q38> .
@@ -903,6 +1005,7 @@ cty:JE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "저지섬"@ko , "Jersey"@en ;
+  skos:altLabel "Bailliage de Jerri"@en , "Bailliage de Jersey"@en , "Bailliage de Jèrri"@en , "Balliwick of Jersey"@en , "I. Iersey"@en , "I. Jersey"@en , "Iersey I."@en , "Iersey"@en , "Isle of Jersey"@en , "Jerri"@en , "Jersey I."@en , "Jersey Island"@en , "Jèrri"@en , "저지"@ko ;
   skos:definition "채널제도에 위치한 영국의 속령"@ko , "British Crown dependency in the Channel Islands"@en ;
   skos:notation "JE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q785> .
@@ -911,6 +1014,7 @@ cty:JM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "자메이카"@ko , "Jamaica"@en ;
+  skos:altLabel "Commonwealth of Jamaica"@en ;
   skos:definition "카리브해의 국가"@ko , "island state in the Caribbean Sea"@en ;
   skos:notation "JM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q766> .
@@ -919,6 +1023,7 @@ cty:JO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "요르단"@ko , "Jordan"@en ;
+  skos:altLabel "Giordania"@en , "Hashemite Kingdom of Jordan"@en , "ISO 3166-1:JO"@en , "Kingdom of Jordan"@en , "State of Jordan"@en , "Yarden"@en ;
   skos:definition "서아시아의 국가"@ko , "country in West Asia"@en ;
   skos:notation "JO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q810> .
@@ -927,6 +1032,7 @@ cty:JP a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "일본"@ko , "Japan"@en ;
+  skos:altLabel "Iapan"@en , "Iapon"@en , "Land of Rising Sun"@en , "Land of the Rising Sun"@en , "Nihon-koku"@en , "Nippon-koku"@en , "State of Japan"@en , "일본국"@ko ;
   skos:definition "동아시아의 국가"@ko , "island country in East Asia"@en ;
   skos:notation "JP" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q17> .
@@ -935,6 +1041,7 @@ cty:KE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "케냐"@ko , "Kenya"@en ;
+  skos:altLabel "Republic of Kenya"@en ;
   skos:definition "동아프리카의 나라"@ko , "country in Eastern Africa"@en ;
   skos:notation "KE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q114> .
@@ -943,6 +1050,7 @@ cty:KG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "키르기스스탄"@ko , "Kyrgyzstan"@en ;
+  skos:altLabel "Kyrgyz Republic"@en , "키르기즈 공화국"@ko , "키르기즈"@ko ;
   skos:definition "중앙아시아의 주권국"@ko , "sovereign state in Central Asia"@en ;
   skos:notation "KG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q813> .
@@ -951,6 +1059,7 @@ cty:KH a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "캄보디아"@ko , "Cambodia"@en ;
+  skos:altLabel "Camboya"@en , "Campuchia"@en , "Kambodzha"@en , "Kamboja"@en , "Kampuchea"@en , "Kingdom of Cambodia"@en , "캄보디아 왕국"@ko ;
   skos:definition "동남아시아의 국가"@ko , "country in Southeast Asia"@en ;
   skos:notation "KH" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q424> .
@@ -959,6 +1068,7 @@ cty:KI a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "키리바시"@ko , "Kiribati"@en ;
+  skos:altLabel "Republic of Kiribati"@en ;
   skos:definition "오세아니아에 있는 섬 나라"@ko , "island sovereign state in the central Pacific Ocean"@en ;
   skos:notation "KI" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q710> .
@@ -967,6 +1077,7 @@ cty:KM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "코모로"@ko , "Comoros"@en ;
+  skos:altLabel "Juzur al-Qamar"@en , "Juzur al-Qumur"@en , "Massiwa ya komori"@en , "Udzima wa Komori"@en , "Union des Comores"@en , "Union of the Comoros"@en , "al-Ittiḥād al-Qumurī"@en , "ouvoimoja wakomori"@en , "the Comoros"@en ;
   skos:definition "아프리카의 섬 나라"@ko , "sovereign state situated on an archipelago in the Indian Ocean off the eastern coast of Africa"@en ;
   skos:notation "KM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q970> .
@@ -975,6 +1086,7 @@ cty:KN a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "세인트키츠 네비스"@ko , "Saint Kitts and Nevis"@en ;
+  skos:altLabel "Federation of Saint Christopher and Nevis"@en , "Federation of Saint Kitts and Nevis"@en , "Kitts & Nevis"@en , "Kitts and Nevis"@en , "Saint Christopher and Nevis"@en , "St Kitts & Nevis"@en , "St Kitts and Nevis"@en , "St. Kitts & Nevis"@en , "St. Kitts and Nevis"@en ;
   skos:definition "카리브해의 국가"@ko , "island sovereign state in the Caribbean Sea"@en ;
   skos:notation "KN" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q763> .
@@ -983,6 +1095,7 @@ cty:KP a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "조선민주주의인민공화국"@ko , "North Korea"@en ;
+  skos:altLabel "DPR Korea"@en , "DPRK"@en , "Democratic People's Republic of Korea"@en , "N. Korea"@en , "북조선"@ko , "북한"@ko , "조선"@ko ;
   skos:definition "동아시아의 국가"@ko , "sovereign state in East Asia"@en ;
   skos:notation "KP" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q423> .
@@ -991,6 +1104,7 @@ cty:KR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "대한민국"@ko , "South Korea"@en ;
+  skos:altLabel "Daehan Minguk"@en , "Daehanminguk"@en , "Hanguk"@en , "Korea (South)"@en , "Korea Republic"@en , "Rep. Korea"@en , "Republic of Korea"@en , "S. Korea"@en , "남조선"@ko , "남한"@ko , "코리아"@ko , "한국"@ko ;
   skos:definition "동아시아의 국가"@ko , "country in East Asia"@en ;
   skos:notation "KR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q884> .
@@ -999,6 +1113,7 @@ cty:KW a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "쿠웨이트"@ko , "Kuwait"@en ;
+  skos:altLabel "State of Kuwait"@en ;
   skos:definition "서아시아의 국가"@ko , "sovereign state in Western Asia"@en ;
   skos:notation "KW" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q817> .
@@ -1007,6 +1122,7 @@ cty:KY a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "케이맨 제도"@ko , "Cayman Islands"@en ;
+  skos:altLabel "Caymans"@en , "케이맨"@ko ;
   skos:definition "카리브해의 영국 해외 영토"@ko , "British overseas territory in the Caribbean"@en ;
   skos:notation "KY" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q5785> .
@@ -1015,6 +1131,7 @@ cty:KZ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "카자흐스탄"@ko , "Kazakhstan"@en ;
+  skos:altLabel "Republic of Kazakhstan"@en , "Republic of Qazaqstan"@en , "카자흐스탄 공화국"@ko ;
   skos:definition "중앙아시아와 동유럽의 국가"@ko , "sovereign state in Eastern Europe and Central Asia"@en ;
   skos:notation "KZ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q232> .
@@ -1023,6 +1140,7 @@ cty:LA a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "라오스"@ko , "Laos"@en ;
+  skos:altLabel "Lao PDR"@en , "Lao People's Democratic Republic"@en ;
   skos:definition "동남아시아의 국가"@ko , "country in Southeast Asia"@en ;
   skos:notation "LA" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q819> .
@@ -1031,6 +1149,7 @@ cty:LB a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "레바논"@ko , "Lebanon"@en ;
+  skos:altLabel "Lebanese Republic"@en , "Lubnan"@en , "Republic of Lebanon"@en , "State of Lebanon"@en ;
   skos:definition "서아시아의 국가"@ko , "country in West Asia"@en ;
   skos:notation "LB" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q822> .
@@ -1039,6 +1158,7 @@ cty:LC a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "세인트루시아"@ko , "Saint Lucia"@en ;
+  skos:altLabel "Hewanorra"@en , "Iyonola"@en , "St Lucia"@en , "St. Lucia"@en ;
   skos:definition "카리브해의 국가"@ko , "island sovereign state in the Caribbean Sea"@en ;
   skos:notation "LC" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q760> .
@@ -1047,6 +1167,7 @@ cty:LI a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "리히텐슈타인"@ko , "Liechtenstein"@en ;
+  skos:altLabel "Principality of Liechtenstein"@en , "리히텐슈타인 공국"@ko ;
   skos:definition "중앙유럽의 국가"@ko , "country in Central Europe"@en ;
   skos:notation "LI" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q347> .
@@ -1055,6 +1176,7 @@ cty:LK a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "스리랑카"@ko , "Sri Lanka"@en ;
+  skos:altLabel "Ceylan"@en , "Democratic Socialist Republic of Sri Lanka"@en , "Lanka, Sri"@en , "Serendib"@en , "Srilanka"@en , "Taprobane"@en ;
   skos:definition "남아시아의 국가"@ko , "island country in South Asia"@en ;
   skos:notation "LK" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q854> .
@@ -1063,6 +1185,7 @@ cty:LR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "라이베리아"@ko , "Liberia"@en ;
+  skos:altLabel "Liber"@en , "Republic of Liberia"@en ;
   skos:definition "서아프리카의 나라"@ko , "sovereign state in West Africa"@en ;
   skos:notation "LR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1014> .
@@ -1071,6 +1194,7 @@ cty:LS a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "레소토"@ko , "Lesotho"@en ;
+  skos:altLabel "Kingdom of Lesotho"@en , "The Mountain Kingdom"@en ;
   skos:definition "남아프리카에 위치한 국가"@ko , "sovereign state in southern Africa"@en ;
   skos:notation "LS" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1013> .
@@ -1079,6 +1203,7 @@ cty:LT a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "리투아니아"@ko , "Lithuania"@en ;
+  skos:altLabel "Republic of Lithuania"@en ;
   skos:definition "북유럽의 국가"@ko , "country in northeastern Europe"@en ;
   skos:notation "LT" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q37> .
@@ -1087,6 +1212,7 @@ cty:LU a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "룩셈부르크"@ko , "Luxembourg"@en ;
+  skos:altLabel "Grand Duchy of Luxembourg"@en , "룩셈부르크 대공국"@ko ;
   skos:definition "유럽 북서부의 국가"@ko , "country in Western Europe"@en ;
   skos:notation "LU" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q32> .
@@ -1095,6 +1221,7 @@ cty:LV a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "라트비아"@ko , "Latvia"@en ;
+  skos:altLabel "Latveja"@en , "Latvejas Republika"@en , "Latvian Republic"@en , "Latvija"@en , "Latvijas Republika"@en , "Leţmо̄ Vabāmо̄"@en , "Leţmо̄"@en , "Republic of Latvia"@en , "라트비아 공화국"@ko ;
   skos:definition "북유럽의 국가"@ko , "sovereign state in northeastern Europe"@en ;
   skos:notation "LV" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q211> .
@@ -1103,6 +1230,7 @@ cty:LY a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "리비아"@ko , "Libya"@en ;
+  skos:altLabel "State of Libya"@en ;
   skos:definition "북아프리카의 국가"@ko , "sovereign state in North Africa"@en ;
   skos:notation "LY" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1016> .
@@ -1111,6 +1239,7 @@ cty:MA a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "모로코"@ko , "Morocco"@en ;
+  skos:altLabel "Kingdom of Morocco"@en , "Lmaġrib"@en , "Maroc"@en , "Marocco"@en , "al-Maġrib"@en , "마그리브 왕국"@ko , "모로코 왕국"@ko ;
   skos:definition "아프리카의 서북쪽에 있는 국가"@ko , "sovereign state in North Africa"@en ;
   skos:notation "MA" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1028> .
@@ -1119,6 +1248,7 @@ cty:MC a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "모나코"@ko , "Monaco"@en ;
+  skos:altLabel "Fort-Hercule"@en , "Mùnegu"@en , "Principality and Diocese of Monaco"@en , "Principality of Monaco"@en , "Principato di Monaco"@en , "Principatu de Mu̍negu"@en , "Principauté de Monaco"@en , "Prinçipatu de Mùnegu"@en ;
   skos:definition "서유럽의 국가"@ko , "microstate in Western Europe"@en ;
   skos:notation "MC" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q235> .
@@ -1127,6 +1257,7 @@ cty:MD a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "몰도바"@ko , "Moldova"@en ;
+  skos:altLabel "Moldavia"@en , "Republic of Moldova"@en , "Republica Moldova"@en , "몰다비아"@ko , "몰도바 공화국"@ko ;
   skos:definition "동유럽의 국가"@ko , "country in Eastern Europe"@en ;
   skos:notation "MD" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q217> .
@@ -1135,6 +1266,7 @@ cty:ME a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "몬테네그로"@ko , "Montenegro"@en ;
+  skos:altLabel "Republic of Montenegro"@en ;
   skos:definition "동남유럽의 국가"@ko , "country in southeastern Europe"@en ;
   skos:notation "ME" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q236> .
@@ -1143,6 +1275,7 @@ cty:MF a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "생마르탱"@ko , "Saint-Martin"@en ;
+  skos:altLabel "Collectivity of Saint Martin"@en , "FR-MF"@en , "Saint Martin (France)"@en , "Saint Martin (French part)"@en , "St. Martin (French part)"@en , "St. Martin"@en , "생 마르탱"@ko , "생마르텡"@ko ;
   skos:definition "French overseas collectivity, part of the island of Saint Martin in the Lesser Antilles"@en ;
   skos:notation "MF" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q126125> .
@@ -1151,6 +1284,7 @@ cty:MG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "마다가스카르"@ko , "Madagascar"@en ;
+  skos:altLabel "Malagascar"@en , "Malagaskar"@en , "Republic of Madagascar"@en ;
   skos:definition "동아프리카의 국가"@ko , "island sovereign state off the coast of Southeast Africa, in the Indian Ocean"@en ;
   skos:notation "MG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1019> .
@@ -1159,6 +1293,7 @@ cty:MH a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "마셜 제도"@ko , "Marshall Islands"@en ;
+  skos:altLabel "Republic of the Marshall Islands"@en ;
   skos:definition "오세아니아의 국가"@ko , "country near the equator in the Pacific Ocean"@en ;
   skos:notation "MH" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q709> .
@@ -1167,6 +1302,7 @@ cty:MK a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "북마케도니아"@ko , "North Macedonia"@en ;
+  skos:altLabel "FYR Macedonia"@en , "Former Yugoslav Republic of Macedonia"@en , "Macedonia"@en , "Makedonia"@en , "Republic of Macedonia"@en , "Republic of North Macedonia"@en , "구유고슬라비아 마케도니아 공화국"@ko , "마케도니아 공화국"@ko , "마케도니아"@ko , "북마케도니아 공화국"@ko ;
   skos:definition "동남유럽의 국가"@ko , "country in southeastern Europe"@en ;
   skos:notation "MK" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q221> .
@@ -1175,6 +1311,7 @@ cty:ML a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "말리"@ko , "Mali"@en ;
+  skos:altLabel "Republic of Mali"@en ;
   skos:definition "서아프리카의 국가"@ko , "country in West Africa"@en ;
   skos:notation "ML" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q912> .
@@ -1183,6 +1320,7 @@ cty:MM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "미얀마"@ko , "Myanmar"@en ;
+  skos:altLabel "Birmania"@en , "Republic of the Union of Myanmar"@en , "Union of Burma"@en , "버마"@ko ;
   skos:definition "동남아시아의 국가"@ko , "country in Southeast Asia"@en ;
   skos:notation "MM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q836> .
@@ -1191,6 +1329,7 @@ cty:MN a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "몽골"@ko , "Mongolia"@en ;
+  skos:altLabel "Mongol State"@en , "State of Mongolia"@en , "몽고"@ko ;
   skos:definition "동아시아의 국가"@ko , "country in East Asia"@en ;
   skos:notation "MN" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q711> .
@@ -1199,6 +1338,7 @@ cty:MO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "마카오"@ko , "Macau"@en ;
+  skos:altLabel "Aomen"@en , "Macao S.A.R."@en , "Macao SAR"@en , "Macao SAR, China"@en , "Macao Special Administrative Region of the People's Republic of China"@en , "Macao Special Administrative Region"@en , "Macau SAR"@en , "Macau SAR, China"@en , "Macau Special Administrative Region of the People's Republic of China"@en , "Macau Special Administrative Region"@en , "마카오 특별행정구"@ko , "오문"@ko , "오문특별행정구"@ko ;
   skos:definition "중화인민공화국의 도시이자 특별행정구"@ko , "city and special administrative region of China"@en ;
   skos:notation "MO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q14773> .
@@ -1207,6 +1347,7 @@ cty:MP a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "북마리아나 제도"@ko , "Northern Mariana Islands"@en ;
+  skos:altLabel "Commonwealth of the Northern Maria Islands"@en , "Commonwealth of the Northern Mariana Islands"@en , "ISO 3166-1:MP"@en , "Northern Marianas"@en , "the Northern Mariana Islands"@en ;
   skos:definition "미국의 자치령"@ko , "unincorporated territory of the United States of America, located in the Pacific Ocean"@en ;
   skos:notation "MP" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q16644> .
@@ -1215,6 +1356,7 @@ cty:MQ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "마르티니크"@ko , "Martinique"@en ;
+  skos:altLabel "Jouanacaëra"@en , "Madiana"@en , "Madinina"@en , "Martinica"@en , "Matinik"@en , "Matinino"@en , "Matnik"@en , "Territorial Collectivity of Martinique"@en , "Wanakaera"@en ;
   skos:definition "프랑스의 레지옹"@ko , "island in the Lesser Antilles, overseas region and department of France"@en ;
   skos:notation "MQ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q17054> .
@@ -1223,6 +1365,7 @@ cty:MR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "모리타니"@ko , "Mauritania"@en ;
+  skos:altLabel "Agawej"@en , "Gannaar"@en , "Gànnaar"@en , "Islamic Republic of Mauritania"@en , "Mauretania"@en , "Moritani"@en , "Muritanya"@en , "Murutaane"@en ;
   skos:definition "서아프리카의 나라"@ko , "sovereign state in West Africa and North Africa"@en ;
   skos:notation "MR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1025> .
@@ -1231,6 +1374,7 @@ cty:MS a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "몬트세랫"@ko , "Montserrat"@en ;
+  skos:altLabel "Island of Montserrat"@en ;
   skos:definition "British overseas territory and island in the Caribbean"@en ;
   skos:notation "MS" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q13353> .
@@ -1239,6 +1383,7 @@ cty:MT a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "몰타"@ko , "Malta"@en ;
+  skos:altLabel "Republic of Malta"@en , "몰타 공화국"@ko ;
   skos:definition "지중해의 군도에 위치한 남유럽의 주권국"@ko , "country in Southern Europe situated on an archipelago in the Mediterranean Sea"@en ;
   skos:notation "MT" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q233> .
@@ -1247,6 +1392,7 @@ cty:MU a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "모리셔스"@ko , "Mauritius"@en ;
+  skos:altLabel "Maurice"@en , "Moris"@en , "Republic of Mauritius"@en ;
   skos:definition "아프리카의 섬 나라"@ko , "island sovereign state off of East Africa in the Indian Ocean"@en ;
   skos:notation "MU" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1027> .
@@ -1255,6 +1401,7 @@ cty:MV a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "몰디브"@ko , "Maldives"@en ;
+  skos:altLabel "Republic of Maldives"@en ;
   skos:definition "남아시아의 국가"@ko , "sovereign state in South Asia, situated on an archipelago in the Arabian Sea"@en ;
   skos:notation "MV" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q826> .
@@ -1263,6 +1410,7 @@ cty:MW a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "말라위"@ko , "Malawi"@en ;
+  skos:altLabel "Republic of Malawi"@en ;
   skos:definition "과거 니아살랜드라고 불리던 동남부 아프리카에 있는 내륙국"@ko , "sovereign state in Africa"@en ;
   skos:notation "MW" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1020> .
@@ -1271,6 +1419,7 @@ cty:MX a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "멕시코"@ko , "Mexico"@en ;
+  skos:altLabel "Mexican Republic"@en , "Mexican United States"@en , "US of M"@en , "United Mexican States"@en , "United States of Mexico"@en , "멕시코 합중국"@ko ;
   skos:definition "북아메리카의 국가"@ko , "country in North America"@en ;
   skos:notation "MX" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q96> .
@@ -1279,6 +1428,7 @@ cty:MY a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "말레이시아"@ko , "Malaysia"@en ;
+  skos:altLabel "Federation of Malaysia"@en , "Malaysia Federation"@en ;
   skos:definition "동남아시아의 국가"@ko , "country in Southeast Asia"@en ;
   skos:notation "MY" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q833> .
@@ -1287,6 +1437,7 @@ cty:MZ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "모잠비크"@ko , "Mozambique"@en ;
+  skos:altLabel "Moçambique"@en , "Republic of Mozambique"@en , "República de Moçambique"@en ;
   skos:definition "남동부 아프리카의 국가"@ko , "country in Southeastern Africa; the current form of Mozambique since 1975"@en ;
   skos:notation "MZ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1029> .
@@ -1295,6 +1446,7 @@ cty:NA a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "나미비아"@ko , "Namibia"@en ;
+  skos:altLabel "Republic of Namibia"@en , "니미비아"@ko ;
   skos:definition "남아프리카의 국가"@ko , "country in Southern Africa"@en ;
   skos:notation "NA" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1030> .
@@ -1303,6 +1455,7 @@ cty:NC a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "누벨칼레도니"@ko , "New Caledonia"@en ;
+  skos:altLabel "New Cal"@en , "Territory of New Caledonia and Dependencies"@en , "누벨 칼레도니"@ko , "누벨칼레도니 섬"@ko , "뉴 칼레도니아"@ko , "뉴칼레도니아 섬"@ko , "뉴칼레도니아"@ko ;
   skos:definition "프랑스의 해외 영토"@ko , "French special collectivity and archipelago in Oceania"@en ;
   skos:notation "NC" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q33788> .
@@ -1311,6 +1464,7 @@ cty:NE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "니제르"@ko , "Niger"@en ;
+  skos:altLabel "Republic Niger"@en , "Republic of Niger"@en , "Republic of the Niger"@en , "The Niger"@en , "니제르 공화국"@ko ;
   skos:definition "서아프리카에 위치한 국가"@ko , "sovereign state in western Africa"@en ;
   skos:notation "NE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1032> .
@@ -1319,6 +1473,7 @@ cty:NF a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "노퍽섬"@ko , "Norfolk Island"@en ;
+  skos:altLabel "Norfolk Island, Australia"@en , "Norfolk Island, Other Territories"@en , "Norfolk Island, Other Territories, Australia"@en , "Territory of Norfolk Island"@en , "노르푸크 섬"@ko , "노포크 섬"@ko , "노포크 제도"@ko ;
   skos:definition "external territory of Australia in the South Pacific Ocean, consisting of the island of the same name plus neighbouring islands"@en ;
   skos:notation "NF" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q31057> .
@@ -1327,6 +1482,7 @@ cty:NG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "나이지리아"@ko , "Nigeria"@en ;
+  skos:altLabel "Federal Republic of Nigeria"@en , "Naija"@en ;
   skos:definition "서아프리카의 국가"@ko , "sovereign state in West Africa"@en ;
   skos:notation "NG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1033> .
@@ -1335,6 +1491,7 @@ cty:NI a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "니카라과"@ko , "Nicaragua"@en ;
+  skos:altLabel "Republic of Nicaragua"@en ;
   skos:definition "중앙아메리카에 있는 나라"@ko , "sovereign state in Central America"@en ;
   skos:notation "NI" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q811> .
@@ -1343,6 +1500,7 @@ cty:NL a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "네덜란드 왕국"@ko , "Kingdom of the Netherlands"@en ;
+  skos:altLabel "Kingdom of Netherlands"@en , "Nederlanden"@en , "Netherlands"@en , "the Netherlands"@en ;
   skos:definition "transcontinental sovereign state and constitutional monarchy"@en ;
   skos:notation "NL" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q29999> .
@@ -1351,6 +1509,7 @@ cty:NO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "노르웨이"@ko , "Norway"@en ;
+  skos:altLabel "Kingdom of Norway"@en ;
   skos:definition "북유럽의 국가"@ko , "country in Northern Europe"@en ;
   skos:notation "NO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q20> .
@@ -1359,6 +1518,7 @@ cty:NP a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "네팔"@ko , "Nepal"@en ;
+  skos:altLabel "Bal-bo"@en , "Bal-po'i yul"@en , "Bal-yul"@en , "Balbo"@en , "Balpo"@en , "Balpo-yul"@en , "Federal Democratic Republic of Nepal"@en , "Naipala"@en , "Naipál"@en , "Naipála"@en , "Ne-pel"@en , "Necbal"@en , "Nehpal"@en , "Nei-pal"@en , "Nekbal"@en , "Nekpal"@en , "Nepall"@en , "Nepaul"@en , "Nepál"@en , "Nercerri"@en , "Ni-po-lo"@en , "Ni-po-louo"@en , "Niepal"@en , "Nipal"@en , "Népaal"@en , "Népál"@en , "Pa-eul-pou"@en , "Pa-le-pou"@en , "Pa-lo-pou"@en , "Pai-pou"@en , "Palpa"@en , "Palpou"@en , "Paï-pou"@en ;
   skos:definition "남아시아의 국가"@ko , "country in South Asia"@en ;
   skos:notation "NP" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q837> .
@@ -1367,6 +1527,7 @@ cty:NR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "나우루"@ko , "Nauru"@en ;
+  skos:altLabel "Naoero"@en , "Pleasant Island"@en , "Republic of Naoero"@en , "Republic of Nauru"@en ;
   skos:definition "오세아니아의 나라"@ko , "country in Oceania"@en ;
   skos:notation "NR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q697> .
@@ -1375,6 +1536,7 @@ cty:NU a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "니우에"@ko , "Niue"@en ;
+  skos:altLabel "니우에 섬"@ko ;
   skos:definition "뉴질랜드와 자유연합 관계에 있는 오세아니아의 섬나라"@ko , "island country in the South Pacific Ocean in free association with New Zealand"@en ;
   skos:notation "NU" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q34020> .
@@ -1383,6 +1545,7 @@ cty:NZ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "뉴질랜드"@ko , "New Zealand"@en ;
+  skos:altLabel "Aotearoa New Zealand"@en , "Dominion of New Zealand"@en ;
   skos:definition "오세아니아의 국가"@ko , "island country in the southwest Pacific Ocean"@en ;
   skos:notation "NZ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q664> .
@@ -1391,6 +1554,7 @@ cty:OM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "오만"@ko , "Oman"@en ;
+  skos:altLabel "Sultanate of Oman"@en , "Uman"@en ;
   skos:definition "서아시아의 국가"@ko , "sovereign state in western Asia"@en ;
   skos:notation "OM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q842> .
@@ -1399,6 +1563,7 @@ cty:PA a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "파나마"@ko , "Panama"@en ;
+  skos:altLabel "Republic of Panama"@en ;
   skos:definition "중앙아메리카의 국가"@ko , "sovereign state in Central America"@en ;
   skos:notation "PA" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q804> .
@@ -1407,6 +1572,7 @@ cty:PE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "페루"@ko , "Peru"@en ;
+  skos:altLabel "Republic of Peru"@en , "Republica del Peru"@en ;
   skos:definition "남아메리카의 국가"@ko , "sovereign state in South America"@en ;
   skos:notation "PE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q419> .
@@ -1415,6 +1581,7 @@ cty:PF a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "프랑스령 폴리네시아"@ko , "French Polynesia"@en ;
+  skos:altLabel "French Establishments in Oceania"@en , "French Oceania"@en , "French Settlements in Oceania"@en , "Territory of French Polynesia"@en ;
   skos:definition "French overseas country in the southern Pacific Ocean"@en ;
   skos:notation "PF" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q30971> .
@@ -1423,6 +1590,7 @@ cty:PG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "파푸아뉴기니"@ko , "Papua New Guinea"@en ;
+  skos:altLabel "Independent State of Papua New Guinea"@en ;
   skos:definition "오세아니아의 국가"@ko , "country in Oceania"@en ;
   skos:notation "PG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q691> .
@@ -1431,6 +1599,7 @@ cty:PH a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "필리핀"@ko , "Philippines"@en ;
+  skos:altLabel "Philippine Islands"@en , "Republic of the Philippines"@en , "The Philippines"@en , "필리핀 공화국"@ko ;
   skos:definition "동남아시아의 국가"@ko , "archipelagic country in Southeast Asia"@en ;
   skos:notation "PH" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q928> .
@@ -1439,6 +1608,7 @@ cty:PK a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "파키스탄"@ko , "Pakistan"@en ;
+  skos:altLabel "Hồi Quốc"@en , "Islamic Republic of Pakistan"@en , "Republic of Pakistan"@en , "Tây Hồi"@en , "파키스탄 이슬람 공화국"@ko ;
   skos:definition "남아시아의 국가"@ko , "sovereign state in South Asia"@en ;
   skos:notation "PK" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q843> .
@@ -1447,6 +1617,7 @@ cty:PL a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "폴란드"@ko , "Poland"@en ;
+  skos:altLabel "Republic of Poland"@en , "폴란드 공화국"@ko ;
   skos:definition "중앙유럽의 국가"@ko , "country in Central Europe"@en ;
   skos:notation "PL" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q36> .
@@ -1455,6 +1626,7 @@ cty:PM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "생피에르 미클롱"@ko , "Saint Pierre and Miquelon"@en ;
+  skos:altLabel "FR-PM"@en , "Saint Pierre & Miquelon"@en , "Saint-Pierre & Miquelon"@en , "Saint-Pierre and Miquelon"@en , "St Pierre & Miquelon"@en , "St Pierre and Miquelon"@en , "St-Pierre & Miquelon"@en , "St. Pierre & Miquelon"@en , "St. Pierre and Miquelon"@en , "St.-Pierre & Miquelon"@en , "St.-Pierre and Miquelon"@en , "Territorial Collectivity of Saint Pierre and Miquelon"@en , "생 피에르 미클롱"@ko ;
   skos:definition "self-governing territorial overseas collectivity of France"@en ;
   skos:notation "PM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q34617> .
@@ -1463,6 +1635,7 @@ cty:PN a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "핏케언 제도"@ko , "Pitcairn Islands"@en ;
+  skos:altLabel "Occas Island"@en , "Pitcairn, Henderson, Ducie and Oeno Islands"@en , "피트케언제도"@ko , "피트케인 제도"@ko , "피트케인제도"@ko , "핏케언 섬"@ko , "핏케언제도"@ko ;
   skos:definition "남태평양에 위치한 영국의 해외 영토"@ko , "British overseas territory in the South Pacific"@en ;
   skos:notation "PN" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q35672> .
@@ -1471,6 +1644,7 @@ cty:PR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "푸에르토리코"@ko , "Puerto Rico"@en ;
+  skos:altLabel "Borikén"@en , "Borinquen"@en , "Boriquén"@en , "Commonwealth of Puerto Rico"@en , "Free Associated State of Puerto Rico"@en , "Island of Enchantment"@en , "Isle of Enchantment"@en , "Porto Rico"@en , "Territory of Porto Rico"@en , "Territory of Puerto Rico"@en ;
   skos:definition "unincorporated territory of the United States of America"@en ;
   skos:notation "PR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1183> .
@@ -1479,6 +1653,7 @@ cty:PS a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "팔레스타인"@ko , "Palestine"@en ;
+  skos:altLabel "State of Palestine"@en , "팔레스타인국"@ko ;
   skos:definition "서아시아의 부분적 승인 국가"@ko , "political entity that enjoys incomplete recognition as a state, located in West Asia"@en ;
   skos:notation "PS" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q219060> .
@@ -1487,6 +1662,7 @@ cty:PT a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "포르투갈"@ko , "Portugal"@en ;
+  skos:altLabel "Portuguese Republic"@en , "포르투갈 공화국"@ko ;
   skos:definition "유럽 남서부의 국가"@ko , "country in Southwestern Europe"@en ;
   skos:notation "PT" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q45> .
@@ -1495,6 +1671,7 @@ cty:PW a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "팔라우"@ko , "Palau"@en ;
+  skos:altLabel "Belau"@en , "Peeloo"@en , "Pelew islands"@en , "Pelew"@en , "Pellew"@en , "Republic of Belau"@en , "Republic of Palau"@en ;
   skos:definition "태평양 서부의 연방 국가로서, 필리핀의 남동쪽, 인도네시아령 서뉴기니의 북쪽에 인접한 섬나라이다."@ko , "island sovereign state in Oceania"@en ;
   skos:notation "PW" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q695> .
@@ -1503,6 +1680,7 @@ cty:PY a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "파라과이"@ko , "Paraguay"@en ;
+  skos:altLabel "Heart of South America"@en , "Republic of Paraguay"@en ;
   skos:definition "남아메리카에 있는 내륙국"@ko , "sovereign state in South America"@en ;
   skos:notation "PY" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q733> .
@@ -1511,6 +1689,7 @@ cty:QA a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "카타르"@ko , "Qatar"@en ;
+  skos:altLabel "State of Qatar"@en ;
   skos:definition "서아시아의 국가"@ko , "country in West Asia"@en ;
   skos:notation "QA" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q846> .
@@ -1519,6 +1698,7 @@ cty:RE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "레위니옹"@ko , "Réunion"@en ;
+  skos:altLabel ".re"@en , "Bourbon Island"@en , "ISO 3166-1:RE"@en , "La Reunion"@en , "La Réunion Island"@en , "La Réunion"@en , "Reunion Island"@en , "Île de Bourbon"@en , "Île de la Réunion"@en , "레위니옹 주"@ko , "레위니옹주"@ko ;
   skos:definition "프랑스의 레지옹"@ko , "overseas department of France in the Indian Ocean"@en ;
   skos:notation "RE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q17070> .
@@ -1527,6 +1707,7 @@ cty:RO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "루마니아"@ko , "Romania"@en ;
+  skos:altLabel "Roumania"@en , "Rumania"@en ;
   skos:definition "동남유럽의 국가"@ko , "country in Southeast Europe"@en ;
   skos:notation "RO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q218> .
@@ -1535,6 +1716,7 @@ cty:RS a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "세르비아"@ko , "Serbia"@en ;
+  skos:altLabel "Republic of Serbia"@en , "세르비아 공화국"@ko ;
   skos:definition "동남유럽의 국가"@ko , "country in Southeast Europe"@en ;
   skos:notation "RS" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q403> .
@@ -1543,6 +1725,7 @@ cty:RU a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "러시아"@ko , "Russia"@en ;
+  skos:altLabel "Russian Federation"@en , "러시아 연방국"@ko , "로시야"@ko ;
   skos:definition "동유럽과 북아시아의 국가"@ko , "country in Eastern Europe and Northern Asia, the largest in the world by area"@en ;
   skos:notation "RU" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q159> .
@@ -1551,6 +1734,7 @@ cty:RW a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "르완다"@ko , "Rwanda"@en ;
+  skos:altLabel "Republic of Rwanda"@en , "The Land of a Thousand Hills"@en , "르완다 공화국"@ko ;
   skos:definition "동아프리카에 위치한 국가"@ko , "country in East Africa"@en ;
   skos:notation "RW" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1037> .
@@ -1559,6 +1743,7 @@ cty:SA a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "사우디아라비아"@ko , "Saudi Arabia"@en ;
+  skos:altLabel "Kingdom of Saudi Arabia"@en , "Saudi"@en ;
   skos:definition "서아시아의 국가"@ko , "country in West Asia"@en ;
   skos:notation "SA" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q851> .
@@ -1567,6 +1752,7 @@ cty:SB a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "솔로몬 제도"@ko , "Solomon Islands"@en ;
+  skos:altLabel "the Solomon Islands"@en ;
   skos:definition "오세아니아의 국가"@ko , "island sovereign state in Oceania"@en ;
   skos:notation "SB" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q685> .
@@ -1575,6 +1761,7 @@ cty:SC a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "세이셸"@ko , "Seychelles"@en ;
+  skos:altLabel "Republic of Seychelles"@en ;
   skos:definition "어프리카의 섬 나라"@ko , "island sovereign state off the eastern coast of Africa"@en ;
   skos:notation "SC" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1042> .
@@ -1583,6 +1770,7 @@ cty:SD a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "수단"@ko , "Sudan"@en ;
+  skos:altLabel "North Sudan"@en , "Republic of Sudan"@en , "Republic of the Sudan"@en , "Soudan"@en , "al-Sudan"@en , "as-Sudan"@en , "as-Sūdān"@en , "the Sudan"@en ;
   skos:definition "북아프리카의 국가"@ko , "country in Northeast Africa"@en ;
   skos:notation "SD" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1049> .
@@ -1591,6 +1779,7 @@ cty:SE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "스웨덴"@ko , "Sweden"@en ;
+  skos:altLabel "Kingdom of Sweden"@en , "Swedish Kingdom"@en ;
   skos:definition "북유럽의 국가"@ko , "country in Northern Europe"@en ;
   skos:notation "SE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q34> .
@@ -1599,6 +1788,7 @@ cty:SG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "싱가포르"@ko , "Singapore"@en ;
+  skos:altLabel "Garden City"@en , "Lion City"@en , "Republic of Singapore"@en , "S'pore"@en , "Singapore City"@en ;
   skos:definition "동남아시아의 국가"@ko , "sovereign island country and city-state in maritime Southeast Asia"@en ;
   skos:notation "SG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q334> .
@@ -1607,6 +1797,7 @@ cty:SH a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "세인트헬레나 어센션 트리스탄다쿠냐"@ko , "Saint Helena, Ascension and Tristan da Cunha"@en ;
+  skos:altLabel "Saint Helena and Dependencies"@en , "Saint Helena, Ascension, and Tristan da Cunha"@en , "세인트헬레나 및 속령"@ko ;
   skos:definition "남대서양에 위치한 영국의 해외 영토"@ko , "British overseas territory in the southern Atlantic Ocean"@en ;
   skos:notation "SH" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q192184> .
@@ -1615,6 +1806,7 @@ cty:SI a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "슬로베니아"@ko , "Slovenia"@en ;
+  skos:altLabel "Republic of Slovenia"@en , "Slovenija"@en , "슬로베니아 공화국"@ko ;
   skos:definition "동남유럽의 국가"@ko , "country in Central Europe"@en ;
   skos:notation "SI" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q215> .
@@ -1623,6 +1815,7 @@ cty:SJ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "스발바르 얀마옌 제도"@ko , "Svalbard and Jan Mayen"@en ;
+  skos:altLabel "스발바르 얀마옌"@ko ;
   skos:definition "two parts of Norway under separate jurisdictions"@en ;
   skos:notation "SJ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q842829> .
@@ -1631,6 +1824,7 @@ cty:SK a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "슬로바키아"@ko , "Slovakia"@en ;
+  skos:altLabel "Slovak Republic"@en ;
   skos:definition "중앙유럽의 국가"@ko , "country in Central Europe"@en ;
   skos:notation "SK" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q214> .
@@ -1639,6 +1833,7 @@ cty:SL a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "시에라리온"@ko , "Sierra Leone"@en ;
+  skos:altLabel "Republic of Sierra Leone"@en ;
   skos:definition "서아프리카의 국가"@ko , "sovereign state in West Africa"@en ;
   skos:notation "SL" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1044> .
@@ -1647,6 +1842,7 @@ cty:SM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "산마리노"@ko , "San Marino"@en ;
+  skos:altLabel "Most Serene Republic of San Marino"@en , "가장 고귀한 산마리노 공화국"@ko ;
   skos:definition "이탈리아에 둘러싸인 남유럽의 주권국"@ko , "sovereign state in southern Europe, enclaved within Italy"@en ;
   skos:notation "SM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q238> .
@@ -1655,6 +1851,7 @@ cty:SN a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "세네갈"@ko , "Senegal"@en ;
+  skos:altLabel "Republic of Senegal"@en ;
   skos:definition "country on the coast of West Africa"@en ;
   skos:notation "SN" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1041> .
@@ -1663,6 +1860,7 @@ cty:SO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "소말리아"@ko , "Somalia"@en ;
+  skos:altLabel "Federal Republic of Somalia"@en , "소말리아 연방공화국"@ko ;
   skos:definition "동아프리카의 국가"@ko , "sovereign state in Africa"@en ;
   skos:notation "SO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1045> .
@@ -1671,6 +1869,7 @@ cty:SR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "수리남"@ko , "Suriname"@en ;
+  skos:altLabel "Dutch Guiana"@en , "Republic of Surinam"@en , "Republic of Suriname"@en , "Surinam"@en , "Surrinam"@en ;
   skos:definition "남아메리카의 국가"@ko , "country in South America"@en ;
   skos:notation "SR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q730> .
@@ -1679,6 +1878,7 @@ cty:SS a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "남수단"@ko , "South Sudan"@en ;
+  skos:altLabel "Republic of South Sudan"@en , "Southern Sudan"@en ;
   skos:definition "동아프리카의 국가"@ko , "country in East Africa"@en ;
   skos:notation "SS" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q958> .
@@ -1687,6 +1887,7 @@ cty:ST a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "상투메 프린시페"@ko , "São Tomé and Príncipe"@en ;
+  skos:altLabel "Democratic Republic of São Tomé and Príncipe"@en , "Sao Tome & Principe"@en , "Sao Tome and Principe"@en , "São Tomé og Príncipe"@en ;
   skos:definition "아프리카의 나라"@ko , "island sovereign state in Africa"@en ;
   skos:notation "ST" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1039> .
@@ -1695,6 +1896,7 @@ cty:SV a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "엘살바도르"@ko , "El Salvador"@en ;
+  skos:altLabel "Republic of El Salvador"@en , "Salvador"@en ;
   skos:definition "sovereign state in Central America"@en ;
   skos:notation "SV" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q792> .
@@ -1703,6 +1905,7 @@ cty:SX a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "신트마르턴"@ko , "Sint Maarten"@en ;
+  skos:altLabel "NL-SX"@en , "Saint Martin (Dutch part)"@en , "Saint Martin"@en , "Sint Maarten (Dutch part)"@en , "Sint Martin"@en , "신트마르턴 섬"@ko , "신트마르텐 섬"@ko , "신트마르텐"@ko ;
   skos:definition "네덜란드 영토의 구성국"@ko , "country on the Caribbean island of Saint Martin, part of the Kingdom of the Netherlands"@en ;
   skos:notation "SX" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q26273> .
@@ -1711,6 +1914,7 @@ cty:SY a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "시리아"@ko , "Syria"@en ;
+  skos:altLabel "Syrian Arab Republic"@en , "Sūriyā"@en ;
   skos:definition "서아시아의 국가"@ko , "country in West Asia"@en ;
   skos:notation "SY" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q858> .
@@ -1719,6 +1923,7 @@ cty:SZ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "에스와티니"@ko , "Eswatini"@en ;
+  skos:altLabel "Kingdom of Swaziland"@en , "Umbuso weSwatini"@en , "스와질란드 왕국"@ko , "스와질란드"@ko , "에스와티니 왕국"@ko ;
   skos:definition "남아프리카 동부의 왕국"@ko , "sovereign state in southern Africa"@en ;
   skos:notation "SZ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1050> .
@@ -1727,6 +1932,7 @@ cty:TC a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "터크스 케이커스 제도"@ko , "Turks and Caicos Islands"@en ;
+  skos:altLabel "Turks & Caicos"@en , "Turks and Caicos"@en ;
   skos:definition "British overseas territory in the Caribbean"@en ;
   skos:notation "TC" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q18221> .
@@ -1735,6 +1941,7 @@ cty:TD a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "차드"@ko , "Chad"@en ;
+  skos:altLabel "Republic of Chad"@en ;
   skos:definition "중앙아프리카의 주권국"@ko , "sovereign state in central Africa"@en ;
   skos:notation "TD" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q657> .
@@ -1743,6 +1950,7 @@ cty:TF a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "프랑스령 남방 및 남극 지역"@ko , "French Southern and Antarctic Lands"@en ;
+  skos:altLabel "French Southern Territories"@en , "프랑스령 남부 지역"@ko ;
   skos:definition "프랑스의 해외 영토"@ko , "overseas territory of France"@en ;
   skos:notation "TF" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q129003> .
@@ -1751,6 +1959,7 @@ cty:TG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "토고"@ko , "Togo"@en ;
+  skos:altLabel "Togolese Republic"@en , "토고 공화국"@ko ;
   skos:definition "서아프리카의 국가"@ko , "country in West Africa"@en ;
   skos:notation "TG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q945> .
@@ -1759,6 +1968,7 @@ cty:TH a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "태국"@ko , "Thailand"@en ;
+  skos:altLabel "Kingdom of Siam"@en , "Kingdom of Thailand"@en , "Prathet Thai"@en , "Ratcha-anachak Thai"@en , "The Kingdom of Siam"@en , "The Kingdom of Thailand"@en , "타이 왕국"@ko , "타이"@ko ;
   skos:definition "동남아시아의 국가"@ko , "country in Southeast Asia"@en ;
   skos:notation "TH" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q869> .
@@ -1767,6 +1977,7 @@ cty:TJ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "타지키스탄"@ko , "Tajikistan"@en ;
+  skos:altLabel "Republic of Tajikistan"@en , "타지크"@ko ;
   skos:definition "중앙아시아의 국가"@ko , "sovereign state in Central Asia"@en ;
   skos:notation "TJ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q863> .
@@ -1775,6 +1986,7 @@ cty:TK a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "토켈라우"@ko , "Tokelau"@en ;
+  skos:altLabel "Tokelau Islands"@en , "Union Islands"@en , "토켈라우 제도"@ko ;
   skos:definition "New Zealand territory in the Pacific Ocean"@en ;
   skos:notation "TK" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q36823> .
@@ -1783,6 +1995,7 @@ cty:TL a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "동티모르"@ko , "Timor-Leste"@en ;
+  skos:altLabel "Democratic Republic of Timor-Leste"@en , "East Timor"@en ;
   skos:definition "동남아시아의 국가"@ko , "sovereign state situated on several islands in Southeast Asia"@en ;
   skos:notation "TL" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q574> .
@@ -1791,6 +2004,7 @@ cty:TM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "투르크메니스탄"@ko , "Turkmenistan"@en ;
+  skos:altLabel "Turkmenia"@en , "투르크멘"@ko ;
   skos:definition "중앙아시아의 국가"@ko , "country in Central Asia"@en ;
   skos:notation "TM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q874> .
@@ -1799,6 +2013,7 @@ cty:TN a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "튀니지"@ko , "Tunisia"@en ;
+  skos:altLabel "Republic of Tunisia"@en , "Tunisian Republic"@en ;
   skos:definition "북아프리카에 위치한 국가"@ko , "country in North Africa"@en ;
   skos:notation "TN" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q948> .
@@ -1807,6 +2022,7 @@ cty:TO a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "통가"@ko , "Tonga"@en ;
+  skos:altLabel "Friendly Islands"@en , "Kingdom of Tonga"@en , "Tonga Islands"@en ;
   skos:definition "오세아니아의 국가"@ko , "sovereign state in Oceania, situated on an archipelago"@en ;
   skos:notation "TO" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q678> .
@@ -1815,6 +2031,7 @@ cty:TR a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "튀르키예"@ko , "Turkey"@en ;
+  skos:altLabel "Republic of Turkey"@en , "Republic of Türkiye"@en , "터키 공화국"@ko , "터키"@ko , "튀르키예 공화국"@ko ;
   skos:definition "서아시아와 동남유럽의 국가"@ko , "country in West Asia and Southeast Europe"@en ;
   skos:notation "TR" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q43> .
@@ -1823,6 +2040,7 @@ cty:TT a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "트리니다드 토바고"@ko , "Trinidad and Tobago"@en ;
+  skos:altLabel "Republic of Trinidad and Tobago"@en , "Trinidad & Tobago"@en ;
   skos:definition "카리브해의 국가"@ko , "island sovereign state in the Caribbean"@en ;
   skos:notation "TT" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q754> .
@@ -1831,6 +2049,7 @@ cty:TV a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "투발루"@ko , "Tuvalu"@en ;
+  skos:altLabel "Ellice Islands"@en ;
   skos:definition "오세아니아의 국가"@ko , "country in Oceania"@en ;
   skos:notation "TV" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q672> .
@@ -1839,6 +2058,7 @@ cty:TW a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "중화민국"@ko , "Taiwan"@en ;
+  skos:altLabel "China, Republic of"@en , "Chinese Republic"@en , "Chinese Republic"@ko , "Chinese Taipei"@en , "Chunghwa Minkuo"@en , "Chunghwa Minkwo"@en , "Free China"@en , "Nationalist China"@en , "Republic of China (Taiwan)"@en , "Republic of China"@en , "Taiwan ROC"@en , "The ROC"@en , "대만"@ko , "따이완"@ko , "민주중국"@ko , "자유중국"@ko , "타이완"@ko ;
   skos:definition "동아시아의 국가"@ko , "country in East Asia"@en ;
   skos:notation "TW" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q865> .
@@ -1847,6 +2067,7 @@ cty:TZ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "탄자니아"@ko , "Tanzania"@en ;
+  skos:altLabel "Tanzania, United Republic of"@en , "United Republic of Tanganyika and Zanzibar"@en , "United Republic of Tanzania"@en ;
   skos:definition "동아프리카의 나라"@ko , "country in East Africa"@en ;
   skos:notation "TZ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q924> .
@@ -1855,6 +2076,7 @@ cty:UA a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "우크라이나"@ko , "Ukraine"@en ;
+  skos:altLabel "Ukr."@en , "Ukrainia"@en , "Ukraïna"@en , "우크라이나 공화국"@ko ;
   skos:definition "유럽의 주권 국가"@ko , "country in Eastern Europe"@en ;
   skos:notation "UA" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q212> .
@@ -1863,6 +2085,7 @@ cty:UG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "우간다"@ko , "Uganda"@en ;
+  skos:altLabel "Ouganda"@en , "Pearl of Africa"@en , "Republic of Uganda"@en , "The Republic of Uganda"@en , "Ugandah"@en ;
   skos:definition "동아프리카의 나라"@ko , "country in East Africa"@en ;
   skos:notation "UG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q1036> .
@@ -1871,6 +2094,7 @@ cty:UM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "미국령 군소 제도"@ko , "United States Minor Outlying Islands"@en ;
+  skos:altLabel "U.S. Minor Outlying Islands"@en , "US Minor Outlying Islands"@en , "US-UM"@en , "USMOI"@en ;
   skos:definition "statistical designation of small islands of the United States"@en ;
   skos:notation "UM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q16645> .
@@ -1879,6 +2103,7 @@ cty:US a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "미국"@ko , "United States"@en ;
+  skos:altLabel "'Murica"@en , "Merica"@en , "Murica"@en , "U. S. A."@en , "U. S."@en , "U.S. of America"@en , "US of A"@en , "US of America"@en , "United States of America"@en , "the States"@en , "the U.S. of A"@en , "the U.S. of America"@en , "the U.S."@en , "the U.S.A."@en , "the US of A"@en , "the US of America"@en , "the US"@en , "the USA"@en , "the United States of America"@en , "the United States"@en , "미합중국"@ko , "아메리카 합중국"@ko , "아메리카"@ko , "합중국"@ko ;
   skos:definition "북아메리카의 국가"@ko , "country located primarily in North America"@en ;
   skos:notation "US" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q30> .
@@ -1887,6 +2112,7 @@ cty:UY a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "우루과이"@ko , "Uruguay"@en ;
+  skos:altLabel "Eastern Republic of Uruguay"@en , "Oriental Republic of Uruguay"@en ;
   skos:definition "남아메리카 남동부에 있는 공화국"@ko , "sovereign state in South America"@en ;
   skos:notation "UY" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q77> .
@@ -1895,6 +2121,7 @@ cty:UZ a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "우즈베키스탄"@ko , "Uzbekistan"@en ;
+  skos:altLabel "Republic of Uzbekistan"@en , "우즈벡"@ko ;
   skos:definition "중앙아시아의 국가"@ko , "sovereign state in Central Asia"@en ;
   skos:notation "UZ" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q265> .
@@ -1903,6 +2130,7 @@ cty:VA a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "바티칸 시국"@ko , "Vatican City"@en ;
+  skos:altLabel "Città del Vaticano"@en , "Holy See"@en , "Papal State"@en , "State of Vatican City"@en , "Stato della Città del Vaticano"@en , "Status Civitatis Vaticanae"@en , "The Vatican"@en , "Vatican City State"@en , "Vatican"@en , "교황령"@ko , "바티칸 시티"@ko , "바티칸"@ko ;
   skos:definition "이탈리아 로마에 있는 성좌의 독립 도시 국가"@ko , "Holy See's independent state, an enclave within Rome, Italy"@en ;
   skos:notation "VA" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q237> .
@@ -1911,6 +2139,7 @@ cty:VC a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "세인트빈센트 그레나딘"@ko , "Saint Vincent and the Grenadines"@en ;
+  skos:altLabel "Saint Vincent"@en , "St Vincent and the Grenadines"@en , "St Vincent"@en , "St. Vincent and the Grenadines"@en , "St. Vincent"@en ;
   skos:definition "카리브해에 위치한 섬나라"@ko , "island sovereign state in the Caribbean Sea"@en ;
   skos:notation "VC" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q757> .
@@ -1919,6 +2148,7 @@ cty:VE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "베네수엘라"@ko , "Venezuela"@en ;
+  skos:altLabel "BR Venezuela"@en , "Bolivarian Republic of Venezuela"@en , "Republic of Venezuela"@en ;
   skos:definition "남아메리카에 있는 나라"@ko , "country in South America"@en ;
   skos:notation "VE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q717> .
@@ -1927,6 +2157,7 @@ cty:VG a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "영국령 버진아일랜드"@ko , "British Virgin Islands"@en ;
+  skos:altLabel "B.V.I."@en , "Virgin Islands of the United Kingdom"@en , "Virgin Islands, United Kingdom"@en , "영국령 버진 제도"@ko , "영령 버진 제도"@ko ;
   skos:definition "British overseas territory in the Caribbean"@en ;
   skos:notation "VG" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q25305> .
@@ -1935,6 +2166,7 @@ cty:VI a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "미국령 버진아일랜드"@ko , "United States Virgin Islands"@en ;
+  skos:altLabel "American Virgin Islands"@en , "US Virgin Islands"@en , "Virgin Islands of the United States"@en , "the United States Virgin Islands"@en ;
   skos:definition "unincorporated territory of the United States of America"@en ;
   skos:notation "VI" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q11703> .
@@ -1943,6 +2175,7 @@ cty:VN a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "베트남"@ko , "Vietnam"@en ;
+  skos:altLabel "Socialist Republic of Viet Nam"@en , "베트남 사회주의 공화국"@ko , "월남 사회주의 공화국"@ko , "월남"@ko ;
   skos:definition "동남아시아의 국가"@ko , "country in Southeast Asia"@en ;
   skos:notation "VN" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q881> .
@@ -1951,6 +2184,7 @@ cty:VU a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "바누아투"@ko , "Vanuatu"@en ;
+  skos:altLabel "Republic of Vanuatu"@en ;
   skos:definition "오세아니아 남태평양에 위치한 공화국"@ko , "island country in Oceania"@en ;
   skos:notation "VU" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q686> .
@@ -1959,6 +2193,7 @@ cty:WF a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "왈리스 푸투나"@ko , "Wallis and Futuna"@en ;
+  skos:altLabel "Wallis & Futuna"@en , "Wallis and Futuna Islands"@en ;
   skos:definition "오세아니아에 있는 프랑스의 해외 속령"@ko , "overseas collectivity of France"@en ;
   skos:notation "WF" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q35555> .
@@ -1967,6 +2202,7 @@ cty:WS a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "사모아"@ko , "Samoa"@en ;
+  skos:altLabel "Independent State of Samoa"@en , "Western Samoa"@en , "사모아 독립국"@ko , "서사모아"@ko ;
   skos:definition "오세아니아의 국가"@ko , "sovereign state made up of six islands in the Pacific Ocean"@en ;
   skos:notation "WS" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q683> .
@@ -1975,6 +2211,7 @@ cty:YE a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "예멘"@ko , "Yemen"@en ;
+  skos:altLabel "Rep. Yemen"@en , "Republic of Yemen"@en , "예멘 공화국"@ko ;
   skos:definition "서아시아의 국가"@ko , "country in West Asia"@en ;
   skos:notation "YE" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q805> .
@@ -1983,6 +2220,7 @@ cty:YT a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "마요트"@ko , "Mayotte"@en ;
+  skos:altLabel "Department of Mayotte"@en ;
   skos:definition "프랑스의 레지옹"@ko , "French overseas region and department located in the Indian Ocean"@en ;
   skos:notation "YT" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q17063> .
@@ -1991,6 +2229,7 @@ cty:ZA a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "남아프리카 공화국"@ko , "South Africa"@en ;
+  skos:altLabel "R.S.A."@en , "Republic of South Africa"@en , "남아공"@ko , "남아프리카"@ko ;
   skos:definition "남아프리카의 국가"@ko , "country in southern Africa"@en ;
   skos:notation "ZA" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q258> .
@@ -1999,6 +2238,7 @@ cty:ZM a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "잠비아"@ko , "Zambia"@en ;
+  skos:altLabel "Republic of Zambia"@en ;
   skos:definition "남아프리카의 국가"@ko , "country at the crossroads of Central and Southern Africa"@en ;
   skos:notation "ZM" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q953> .
@@ -2007,6 +2247,7 @@ cty:ZW a skos:Concept ;
   skos:inScheme cty: ;
   skos:topConceptOf cty: ;
   skos:prefLabel "짐바브웨"@ko , "Zimbabwe"@en ;
+  skos:altLabel "Republic of Zimbabwe"@en , "Rhodesia"@en , "Southern Rhodesia"@en , "Zimbabwe Rhodesia"@en ;
   skos:definition "남아프리카의 국가"@ko , "sovereign state in southern Africa"@en ;
   skos:notation "ZW" ;
   skos:exactMatch <http://www.wikidata.org/entity/Q954> .
