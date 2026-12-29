@@ -1,0 +1,841 @@
+# 문서·자료 유형 (Document and resource types) — SKOS ConceptScheme
+# 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/document-type.txt 를 고친다)
+# 네임스페이스를 바꾸려면 아래 doctype: 한 줄만 바꾼다.
+@prefix doctype: <https://vocab.theknowledges.net/skos/document-type/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+doctype: a skos:ConceptScheme ;
+  skos:prefLabel "문서·자료 유형"@ko , "Document and resource types"@en ;
+  dct:title "문서·자료 유형"@ko , "Document and resource types"@en ;
+  dct:description "COAR Resource Types 3.2 와 DCMI Type Vocabulary 를 참고해 새로 구성한 유형 체계. 한국어 이름·설명은 새로 썼고 원본 개념은 exactMatch·closeMatch 로 잇는다. DCMI Type Vocabulary: © DCMI, CC BY 4.0, 구조와 이름을 고쳐 씀."@ko , "Types of documents and resources, newly arranged with reference to COAR Resource Types 3.2 and the DCMI Type Vocabulary (© DCMI, CC BY 4.0; modified). Source concepts are linked with exactMatch or closeMatch."@en ;
+  dct:license <http://creativecommons.org/licenses/by/4.0/> ;
+  dct:created "2026-12-29"^^xsd:date ;
+  owl:versionInfo "0.1.0" ;
+  dct:source <https://vocabularies.coar-repositories.org/resource_types/> ;
+  dct:source <https://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/> .
+
+doctype: skos:hasTopConcept doctype:textual-resource , doctype:data-resource , doctype:visual-resource , doctype:cartographic-material , doctype:audio-resource , doctype:software-resource , doctype:interactive-resource , doctype:learning-object , doctype:workflow , doctype:research-instrument , doctype:knowledge-organization-system , doctype:intellectual-property-document , doctype:collection-of-resources , doctype:artistic-work , doctype:physical-sample .
+
+doctype:textual-resource a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:narrower doctype:book , doctype:journal , doctype:conference-output , doctype:preprint , doctype:working-paper , doctype:thesis , doctype:institutional-report , doctype:research-proposal , doctype:technical-documentation-resource , doctype:review , doctype:magazine , doctype:newspaper , doctype:other-periodical , doctype:blog-post , doctype:lecture , doctype:letter-correspondence , doctype:manuscript , doctype:annotation , doctype:bibliography , doctype:transcription , doctype:musical-notation ;
+  skos:altLabel "텍스트 문헌"@ko ;
+  skos:scopeNote "글이 중심인 자료. 더 맞는 하위 유형이 있으면 그것을 쓴다"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_18cf> ;
+  skos:closeMatch <http://purl.org/dc/dcmitype/Text> ;
+  skos:prefLabel "텍스트 자료"@ko , "Textual resource"@en .
+
+doctype:book a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:narrower doctype:book-part ;
+  skos:altLabel "단행본"@ko , "책"@ko ;
+  skos:scopeNote "한 권으로 완결된 출판물"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_2f33> ;
+  skos:prefLabel "도서"@ko , "Book"@en .
+
+doctype:book-part a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:book ;
+  skos:altLabel "북챕터"@ko , "book chapter"@en ;
+  skos:scopeNote "도서 가운데 한 장이나 일부만 다룰 때"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_3248> ;
+  skos:prefLabel "도서의 장"@ko , "Book part"@en .
+
+doctype:journal a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:narrower doctype:journal-article , doctype:editorial , doctype:letter-to-the-editor ;
+  skos:altLabel "저널"@ko , "academic journal"@en ;
+  skos:scopeNote "학술지 자체나 한 호 전체"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_0640> ;
+  skos:prefLabel "학술지"@ko , "Journal"@en .
+
+doctype:journal-article a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:journal ;
+  skos:narrower doctype:research-article , doctype:review-article , doctype:data-paper , doctype:software-paper , doctype:corrigendum ;
+  skos:altLabel "저널 논문"@ko ;
+  skos:scopeNote "학술지에 실린 글. 종류가 분명하면 하위 유형을 쓴다"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_6501> ;
+  skos:prefLabel "학술지 논문"@ko , "Journal article"@en .
+
+doctype:research-article a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:journal-article ;
+  skos:altLabel "원저 논문"@ko , "original article"@en ;
+  skos:scopeNote "새로운 연구 결과를 처음 보고하는 논문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_2df8fbb1> ;
+  skos:prefLabel "연구 논문"@ko , "Research article"@en .
+
+doctype:review-article a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:journal-article ;
+  skos:altLabel "종설"@ko , "총설"@ko ;
+  skos:scopeNote "기존 연구를 정리하고 평가하는 논문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_dcae04bc> ;
+  skos:prefLabel "리뷰 논문"@ko , "Review article"@en .
+
+doctype:data-paper a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:journal-article ;
+  skos:altLabel "data article"@en ;
+  skos:scopeNote "데이터셋의 수집과 구조를 설명하는 논문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_beb9> ;
+  skos:prefLabel "데이터 논문"@ko , "Data paper"@en .
+
+doctype:software-paper a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:journal-article ;
+  skos:scopeNote "연구용 소프트웨어를 설명하는 논문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_7bab> ;
+  skos:prefLabel "소프트웨어 논문"@ko , "Software paper"@en .
+
+doctype:corrigendum a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:journal-article ;
+  skos:altLabel "erratum"@en ;
+  skos:scopeNote "이미 발표한 글의 오류를 바로잡는 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_7acd> ;
+  skos:prefLabel "정오표"@ko , "Corrigendum"@en .
+
+doctype:editorial a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:journal ;
+  skos:altLabel "권두언"@ko ;
+  skos:scopeNote "편집진의 의견을 담은 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_b239> ;
+  skos:prefLabel "사설"@ko , "Editorial"@en .
+
+doctype:letter-to-the-editor a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:journal ;
+  skos:altLabel "독자 투고"@ko ;
+  skos:scopeNote "실린 글에 대한 독자의 짧은 의견"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_545b> ;
+  skos:prefLabel "편집자에게 보내는 글"@ko , "Letter to the editor"@en .
+
+doctype:conference-output a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:narrower doctype:conference-proceedings , doctype:conference-paper-not-in-proceedings , doctype:conference-poster-not-in-proceedings , doctype:conference-presentation ;
+  skos:altLabel "학회 자료"@ko , "콘퍼런스 자료"@ko ;
+  skos:scopeNote "학술대회에서 나온 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_c94f> ;
+  skos:prefLabel "학술대회 자료"@ko , "Conference output"@en .
+
+doctype:conference-proceedings a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:conference-output ;
+  skos:narrower doctype:conference-paper , doctype:conference-poster ;
+  skos:altLabel "프로시딩"@ko , "proceedings"@en ;
+  skos:scopeNote "학술대회 발표 논문을 모은 책"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_f744> ;
+  skos:prefLabel "학술대회 논문집"@ko , "Conference proceedings"@en .
+
+doctype:conference-paper a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:conference-proceedings ;
+  skos:altLabel "학회 논문"@ko , "proceedings paper"@en ;
+  skos:scopeNote "논문집에 실린 논문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_5794> ;
+  skos:prefLabel "학술대회 논문"@ko , "Conference paper"@en .
+
+doctype:conference-poster a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:conference-proceedings ;
+  skos:altLabel "학회 포스터"@ko ;
+  skos:scopeNote "논문집에 실린 포스터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_6670> ;
+  skos:prefLabel "학술대회 포스터"@ko , "Conference poster"@en .
+
+doctype:conference-paper-not-in-proceedings a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:conference-output ;
+  skos:scopeNote "발표했으나 논문집에는 없는 논문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_18cp> ;
+  skos:prefLabel "미수록 학술대회 논문"@ko , "Conference paper not in proceedings"@en .
+
+doctype:conference-poster-not-in-proceedings a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:conference-output ;
+  skos:scopeNote "발표했으나 논문집에는 없는 포스터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_18co> ;
+  skos:prefLabel "미수록 학술대회 포스터"@ko , "Conference poster not in proceedings"@en .
+
+doctype:conference-presentation a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:conference-output ;
+  skos:altLabel "학회 발표 자료"@ko ;
+  skos:scopeNote "학술대회에서 쓴 슬라이드나 발표문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/R60J-J5BD> ;
+  skos:prefLabel "학술대회 발표 자료"@ko , "Conference presentation"@en .
+
+doctype:preprint a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "사전 공개 논문"@ko ;
+  skos:scopeNote "동료심사 전에 공개한 논문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_816b> ;
+  skos:prefLabel "프리프린트"@ko , "Preprint"@en .
+
+doctype:working-paper a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "연구 초고"@ko , "discussion paper"@en ;
+  skos:scopeNote "의견을 받으려고 먼저 공개한 연구 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_8042> ;
+  skos:prefLabel "워킹 페이퍼"@ko , "Working paper"@en .
+
+doctype:thesis a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:narrower doctype:bachelor-thesis , doctype:master-thesis , doctype:doctoral-thesis ;
+  skos:altLabel "dissertation"@en ;
+  skos:scopeNote "학위를 받으려고 낸 논문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_46ec> ;
+  skos:prefLabel "학위논문"@ko , "Thesis"@en .
+
+doctype:bachelor-thesis a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:thesis ;
+  skos:altLabel "졸업 논문"@ko ;
+  skos:scopeNote "학사 과정의 논문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_7a1f> ;
+  skos:prefLabel "학사 학위논문"@ko , "Bachelor thesis"@en .
+
+doctype:master-thesis a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:thesis ;
+  skos:altLabel "석사 논문"@ko ;
+  skos:scopeNote "석사 과정의 논문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_bdcc> ;
+  skos:prefLabel "석사 학위논문"@ko , "Master thesis"@en .
+
+doctype:doctoral-thesis a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:thesis ;
+  skos:altLabel "박사 논문"@ko , "doctoral dissertation"@en ;
+  skos:scopeNote "박사 과정의 논문"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_db06> ;
+  skos:prefLabel "박사 학위논문"@ko , "Doctoral thesis"@en .
+
+doctype:institutional-report a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:narrower doctype:research-findings-report , doctype:technical-report , doctype:policy-report , doctype:clinical-study , doctype:project-deliverable , doctype:data-management-plan , doctype:research-protocol , doctype:knowledge-synthesis-protocol , doctype:memorandum ;
+  skos:scopeNote "기관이나 연구팀이 조사·연구 결과를 정리한 보고서. 사내 업무 보고는 '보고서'를 쓴다"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_93fc> ;
+  skos:prefLabel "기관 보고서"@ko , "Institutional report"@en .
+
+doctype:research-findings-report a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:institutional-report ;
+  skos:altLabel "연구 결과 보고서"@ko ;
+  skos:scopeNote "연구 과제의 결과를 정리한 보고서"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_18ws> ;
+  skos:prefLabel "연구 성과 보고서"@ko , "Research findings report"@en .
+
+doctype:technical-report a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:institutional-report ;
+  skos:altLabel "테크니컬 리포트"@ko ;
+  skos:scopeNote "기술 개발의 과정과 결과를 적은 보고서"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_18gh> ;
+  skos:prefLabel "기술 보고서"@ko , "Technical report"@en .
+
+doctype:policy-report a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:institutional-report ;
+  skos:altLabel "이슈 페이퍼"@ko , "policy brief"@en ;
+  skos:scopeNote "정책을 분석하거나 제안하는 보고서"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_186u> ;
+  skos:prefLabel "정책 보고서"@ko , "Policy report"@en .
+
+doctype:clinical-study a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:institutional-report ;
+  skos:altLabel "clinical study report"@en ;
+  skos:scopeNote "임상 연구의 설계와 결과"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_7877> ;
+  skos:prefLabel "임상 연구 보고서"@ko , "Clinical study"@en .
+
+doctype:project-deliverable a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:institutional-report ;
+  skos:altLabel "프로젝트 산출물"@ko ;
+  skos:scopeNote "과제 계약에 따라 내는 결과물"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_18op> ;
+  skos:prefLabel "과제 산출물"@ko , "Project deliverable"@en .
+
+doctype:data-management-plan a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:institutional-report ;
+  skos:altLabel "DMP"@en ;
+  skos:scopeNote "연구 데이터를 만들고 보관하고 나누는 계획"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_ab20> ;
+  skos:prefLabel "데이터 관리 계획"@ko , "Data management plan"@en .
+
+doctype:research-protocol a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:institutional-report ;
+  skos:altLabel "연구 계획 절차서"@ko ;
+  skos:scopeNote "연구의 방법과 절차를 미리 정한 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/YZ1N-ZFT9> ;
+  skos:prefLabel "연구 프로토콜"@ko , "Research protocol"@en .
+
+doctype:knowledge-synthesis-protocol a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:institutional-report ;
+  skos:altLabel "문헌 고찰 프로토콜"@ko ;
+  skos:scopeNote "체계적 문헌고찰의 방법을 미리 정한 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/DX5J-TA9R> ;
+  skos:prefLabel "지식 종합 프로토콜"@ko , "Knowledge synthesis protocol"@en .
+
+doctype:memorandum a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:institutional-report ;
+  skos:scopeNote "기관 안에서 남기는 짧은 기록 문서"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_18wz> ;
+  skos:prefLabel "내부 비망 문서"@ko , "Memorandum"@en .
+
+doctype:research-proposal a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "연구 계획서"@ko ;
+  skos:scopeNote "연구비나 승인을 받으려고 내는 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_baaf> ;
+  skos:prefLabel "연구 제안서"@ko , "Research proposal"@en .
+
+doctype:technical-documentation-resource a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:scopeNote "제품이나 시스템의 구조와 사용법을 적은 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_71bd> ;
+  skos:prefLabel "기술 설명 자료"@ko , "Technical documentation (resource)"@en .
+
+doctype:review a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:narrower doctype:book-review , doctype:commentary , doctype:peer-review ;
+  skos:altLabel "비평"@ko ;
+  skos:scopeNote "다른 저작을 평가하는 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_efa0> ;
+  skos:prefLabel "평론"@ko , "Review"@en .
+
+doctype:book-review a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:review ;
+  skos:scopeNote "책을 평가하는 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_ba08> ;
+  skos:prefLabel "서평"@ko , "Book review"@en .
+
+doctype:commentary a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:review ;
+  skos:altLabel "코멘터리"@ko ;
+  skos:scopeNote "특정 글이나 쟁점에 대한 의견"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/D97F-VB57> ;
+  skos:prefLabel "논평"@ko , "Commentary"@en .
+
+doctype:peer-review a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:review ;
+  skos:altLabel "심사 의견서"@ko , "referee report"@en ;
+  skos:scopeNote "심사자가 쓴 평가 의견"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/H9BQ-739P> ;
+  skos:prefLabel "동료심사 의견"@ko , "Peer review"@en .
+
+doctype:magazine a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:narrower doctype:magazine-article ;
+  skos:altLabel "매거진"@ko ;
+  skos:scopeNote "일반 독자를 위한 정기 간행물"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_2cd9> ;
+  skos:prefLabel "잡지"@ko , "Magazine"@en .
+
+doctype:magazine-article a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:magazine ;
+  skos:scopeNote "잡지에 실린 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/43KC-T6DC> ;
+  skos:prefLabel "잡지 기사"@ko , "Magazine article"@en .
+
+doctype:newspaper a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:narrower doctype:newspaper-article ;
+  skos:altLabel "일간지"@ko ;
+  skos:scopeNote "신문 자체나 한 호 전체"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_2fe3> ;
+  skos:prefLabel "신문"@ko , "Newspaper"@en .
+
+doctype:newspaper-article a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:newspaper ;
+  skos:altLabel "뉴스 기사"@ko , "news article"@en ;
+  skos:scopeNote "신문에 실린 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_998f> ;
+  skos:prefLabel "신문 기사"@ko , "Newspaper article"@en .
+
+doctype:other-periodical a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "뉴스레터"@ko , "newsletter"@en ;
+  skos:scopeNote "학술지·잡지·신문이 아닌 정기 간행물"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/QX5C-AR31> ;
+  skos:prefLabel "기타 정기 간행물"@ko , "Other periodical"@en .
+
+doctype:blog-post a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "블로그 포스트"@ko ;
+  skos:scopeNote "블로그에 올린 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_6947> ;
+  skos:prefLabel "블로그 글"@ko , "Blog post"@en .
+
+doctype:lecture a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "강의 원고"@ko ;
+  skos:scopeNote "강연이나 강의의 내용을 담은 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_8544> ;
+  skos:prefLabel "강연 자료"@ko , "Lecture"@en .
+
+doctype:letter-correspondence a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "서한"@ko ;
+  skos:scopeNote "사료나 연구 자료로 다루는 편지. 업무 편지는 '공문'이나 '이메일'을 쓴다"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_0857> ;
+  skos:prefLabel "서간"@ko , "Letter (correspondence)"@en .
+
+doctype:manuscript a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "필사본"@ko ;
+  skos:scopeNote "출판 전의 글이나 손으로 쓴 글"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_0040> ;
+  skos:prefLabel "원고"@ko , "Manuscript"@en .
+
+doctype:annotation a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "어노테이션"@ko ;
+  skos:scopeNote "다른 자료에 붙인 설명"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_1162> ;
+  skos:prefLabel "주석"@ko , "Annotation"@en .
+
+doctype:bibliography a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "참고문헌 목록"@ko ;
+  skos:scopeNote "문헌의 서지 사항을 모은 목록"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_86bc> ;
+  skos:prefLabel "서지 목록"@ko , "Bibliography"@en .
+
+doctype:transcription a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "녹취록"@ko , "transcript"@en ;
+  skos:scopeNote "말이나 손글씨를 글로 옮긴 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/6NC7-GK9S> ;
+  skos:prefLabel "전사 자료"@ko , "Transcription"@en .
+
+doctype:musical-notation a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:textual-resource ;
+  skos:altLabel "sheet music"@en ;
+  skos:scopeNote "음악을 기호로 적은 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_18cw> ;
+  skos:prefLabel "악보"@ko , "Musical notation"@en .
+
+doctype:data-resource a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:narrower doctype:aggregated-data , doctype:compiled-data , doctype:encoded-data , doctype:experimental-data , doctype:observational-data , doctype:recorded-data , doctype:measurement-and-test-data , doctype:simulation-data , doctype:survey-data , doctype:clinical-trial-data , doctype:genomic-data , doctype:geospatial-data , doctype:laboratory-notebook ;
+  skos:altLabel "연구 데이터"@ko , "research data"@en ;
+  skos:scopeNote "분석할 수 있게 구조를 갖춘 데이터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_ddb1> ;
+  skos:closeMatch <http://purl.org/dc/dcmitype/Dataset> ;
+  skos:prefLabel "데이터 자료"@ko , "Data resource"@en .
+
+doctype:aggregated-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:altLabel "통계 집계"@ko ;
+  skos:scopeNote "개별 값을 묶어 계산한 데이터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/ACF7-8YT9> ;
+  skos:prefLabel "집계 데이터"@ko , "Aggregated data"@en .
+
+doctype:compiled-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:scopeNote "여러 원천에서 모아 정리한 데이터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/FXF3-D3G7> ;
+  skos:prefLabel "편집 데이터"@ko , "Compiled data"@en .
+
+doctype:encoded-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:scopeNote "분류 기준에 따라 코드를 붙인 데이터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/AM6W-6QAW> ;
+  skos:prefLabel "부호화 데이터"@ko , "Encoded data"@en .
+
+doctype:experimental-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:scopeNote "조건을 통제한 실험에서 얻은 데이터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/63NG-B465> ;
+  skos:prefLabel "실험 데이터"@ko , "Experimental data"@en .
+
+doctype:observational-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:altLabel "관찰 데이터"@ko ;
+  skos:scopeNote "현상을 관찰해 얻은 데이터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/FF4C-28RK> ;
+  skos:prefLabel "관측 데이터"@ko , "Observational data"@en .
+
+doctype:recorded-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:scopeNote "기기나 사람이 기록한 원자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/CQMR-7K63> ;
+  skos:prefLabel "기록 데이터"@ko , "Recorded data"@en .
+
+doctype:measurement-and-test-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:altLabel "계측 데이터"@ko ;
+  skos:scopeNote "측정이나 시험에서 나온 데이터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/DD58-GFSX> ;
+  skos:prefLabel "측정 시험 데이터"@ko , "Measurement and test data"@en .
+
+doctype:simulation-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:altLabel "모의실험 데이터"@ko ;
+  skos:scopeNote "모형을 돌려 얻은 데이터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/W2XT-7017> ;
+  skos:prefLabel "시뮬레이션 데이터"@ko , "Simulation data"@en .
+
+doctype:survey-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:altLabel "설문 데이터"@ko ;
+  skos:scopeNote "설문에서 얻은 응답 데이터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/NHD0-W6SY> ;
+  skos:prefLabel "설문 조사 데이터"@ko , "Survey data"@en .
+
+doctype:clinical-trial-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:scopeNote "임상 시험에서 얻은 데이터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_cb28> ;
+  skos:prefLabel "임상 시험 데이터"@ko , "Clinical trial data"@en .
+
+doctype:genomic-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:altLabel "게놈 데이터"@ko ;
+  skos:scopeNote "유전체의 서열이나 분석 결과"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/A8F1-NPV9> ;
+  skos:prefLabel "유전체 데이터"@ko , "Genomic data"@en .
+
+doctype:geospatial-data a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:altLabel "공간 데이터"@ko , "spatial data"@en ;
+  skos:scopeNote "위치 정보를 가진 데이터"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/2H0M-X761> ;
+  skos:prefLabel "지리공간 데이터"@ko , "Geospatial data"@en .
+
+doctype:laboratory-notebook a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:data-resource ;
+  skos:altLabel "실험 노트"@ko , "lab notebook"@en ;
+  skos:scopeNote "연구의 과정과 결과를 날짜별로 적은 기록"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/H41Y-FW7B> ;
+  skos:prefLabel "연구 노트"@ko , "Laboratory notebook"@en .
+
+doctype:visual-resource a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:narrower doctype:still-image , doctype:moving-image ;
+  skos:altLabel "이미지 자료"@ko ;
+  skos:scopeNote "보는 것이 중심인 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_c513> ;
+  skos:closeMatch <http://purl.org/dc/dcmitype/Image> ;
+  skos:prefLabel "시각 자료"@ko , "Visual resource"@en .
+
+doctype:still-image a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:visual-resource ;
+  skos:scopeNote "사진·그림처럼 움직이지 않는 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_ecc8> ;
+  skos:exactMatch <http://purl.org/dc/dcmitype/StillImage> ;
+  skos:prefLabel "정지 영상 자료"@ko , "Still image"@en .
+
+doctype:moving-image a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:visual-resource ;
+  skos:narrower doctype:video-recording ;
+  skos:altLabel "영상 자료"@ko ;
+  skos:scopeNote "움직이는 장면을 담은 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_8a7e> ;
+  skos:exactMatch <http://purl.org/dc/dcmitype/MovingImage> ;
+  skos:prefLabel "동영상 자료"@ko , "Moving image"@en .
+
+doctype:video-recording a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:moving-image ;
+  skos:scopeNote "비디오로 찍거나 저장한 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_12ce> ;
+  skos:prefLabel "비디오 녹화물"@ko , "Video recording"@en .
+
+doctype:cartographic-material a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:narrower doctype:single-map ;
+  skos:altLabel "지도학 자료"@ko ;
+  skos:scopeNote "지도·지도첩·지구본처럼 공간을 나타낸 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_12cc> ;
+  skos:prefLabel "지도 자료"@ko , "Cartographic material"@en .
+
+doctype:single-map a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:cartographic-material ;
+  skos:scopeNote "한 장으로 된 지도"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_12cd> ;
+  skos:prefLabel "낱장 지도"@ko , "Single map"@en .
+
+doctype:audio-resource a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:narrower doctype:musical-composition ;
+  skos:altLabel "소리 자료"@ko ;
+  skos:scopeNote "듣는 것이 중심인 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_18cc> ;
+  skos:closeMatch <http://purl.org/dc/dcmitype/Sound> ;
+  skos:prefLabel "음향 자료"@ko , "Audio resource"@en .
+
+doctype:musical-composition a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:audio-resource ;
+  skos:altLabel "악곡"@ko ;
+  skos:scopeNote "작곡한 음악"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_18cd> ;
+  skos:prefLabel "음악 작품"@ko , "Musical composition"@en .
+
+doctype:software-resource a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:narrower doctype:research-software , doctype:program-source-code ;
+  skos:scopeNote "프로그램 자체를 자료로 다룰 때"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_5ce6> ;
+  skos:closeMatch <http://purl.org/dc/dcmitype/Software> ;
+  skos:prefLabel "소프트웨어 자료"@ko , "Software resource"@en .
+
+doctype:research-software a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:software-resource ;
+  skos:scopeNote "연구 과정에서 만들거나 쓴 소프트웨어"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_c950> ;
+  skos:prefLabel "연구용 소프트웨어"@ko , "Research software"@en .
+
+doctype:program-source-code a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:software-resource ;
+  skos:scopeNote "사람이 읽고 고칠 수 있는 프로그램 원본"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/QH80-2R4E> ;
+  skos:prefLabel "프로그램 원본 코드"@ko , "Program source code"@en .
+
+doctype:interactive-resource a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:narrower doctype:website ;
+  skos:altLabel "인터랙티브 자료"@ko ;
+  skos:scopeNote "사용자가 조작해야 하는 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_e9a0> ;
+  skos:exactMatch <http://purl.org/dc/dcmitype/InteractiveResource> ;
+  skos:prefLabel "상호작용 자료"@ko , "Interactive resource"@en .
+
+doctype:website a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:interactive-resource ;
+  skos:altLabel "웹 사이트"@ko , "홈페이지"@ko ;
+  skos:scopeNote "여러 웹 페이지로 된 사이트 전체"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_7ad9> ;
+  skos:prefLabel "웹사이트"@ko , "Website"@en .
+
+doctype:learning-object a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:altLabel "교수 학습 자료"@ko , "learning material"@en ;
+  skos:scopeNote "가르치거나 배우는 데 쓰는 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_e059> ;
+  skos:prefLabel "학습 자료"@ko , "Learning object"@en .
+
+doctype:workflow a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:scopeNote "분석이나 처리의 단계를 적은 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_393c> ;
+  skos:prefLabel "작업 흐름 자료"@ko , "Workflow"@en .
+
+doctype:research-instrument a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:altLabel "설문지"@ko , "questionnaire"@en ;
+  skos:scopeNote "설문지나 평가표처럼 자료를 모으는 도구"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/8KJG-QS0Y> ;
+  skos:prefLabel "연구 도구 자료"@ko , "Research instrument"@en .
+
+doctype:knowledge-organization-system a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:altLabel "통제 어휘"@ko , "controlled vocabulary"@en ;
+  skos:scopeNote "분류표·시소러스·온톨로지처럼 개념을 정리한 체계"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/GSZA-Y7V7> ;
+  skos:prefLabel "지식 조직 체계"@ko , "Knowledge organization system"@en .
+
+doctype:intellectual-property-document a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:narrower doctype:patent , doctype:trademark , doctype:design ;
+  skos:altLabel "산업재산권 문헌"@ko ;
+  skos:scopeNote "권리의 출원이나 등록을 담은 문헌"@ko ;
+  skos:prefLabel "지식재산 문헌"@ko , "Intellectual property document"@en .
+
+doctype:patent a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:intellectual-property-document ;
+  skos:narrower doctype:pct-application , doctype:design-patent , doctype:plant-patent , doctype:plant-variety-protection , doctype:software-patent , doctype:utility-model ;
+  skos:altLabel "특허 공보"@ko , "patent document"@en ;
+  skos:scopeNote "발명의 특허 출원이나 등록 문서"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/c_15cd> ;
+  skos:prefLabel "특허 문헌"@ko , "Patent"@en .
+
+doctype:pct-application a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:patent ;
+  skos:altLabel "PCT 출원"@ko ;
+  skos:scopeNote "특허협력조약에 따른 출원"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/SB3Y-W4EH> ;
+  skos:prefLabel "국제 특허 출원"@ko , "PCT application"@en .
+
+doctype:design-patent a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:patent ;
+  skos:scopeNote "물품의 외관을 보호하는 특허"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/C53B-JCY5> ;
+  skos:prefLabel "디자인 특허"@ko , "Design patent"@en .
+
+doctype:plant-patent a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:patent ;
+  skos:scopeNote "새로운 식물에 대한 특허"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/Z907-YMBB> ;
+  skos:prefLabel "식물 특허"@ko , "Plant patent"@en .
+
+doctype:plant-variety-protection a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:patent ;
+  skos:altLabel "품종보호권"@ko ;
+  skos:scopeNote "새 품종을 만든 사람의 권리"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/GPQ7-G5VE> ;
+  skos:prefLabel "식물 품종 보호권"@ko , "Plant variety protection"@en .
+
+doctype:software-patent a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:patent ;
+  skos:scopeNote "소프트웨어 발명에 대한 특허"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/MW8G-3CR8> ;
+  skos:prefLabel "소프트웨어 특허"@ko , "Software patent"@en .
+
+doctype:utility-model a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:patent ;
+  skos:scopeNote "물품의 형상이나 구조에 관한 고안"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/9DKX-KSAF> ;
+  skos:prefLabel "실용신안"@ko , "Utility model"@en .
+
+doctype:trademark a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:intellectual-property-document ;
+  skos:altLabel "상표 등록 문서"@ko ;
+  skos:scopeNote "상표의 출원이나 등록 문서"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/H6QP-SC1X> ;
+  skos:prefLabel "상표 문헌"@ko , "Trademark"@en .
+
+doctype:design a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:intellectual-property-document ;
+  skos:narrower doctype:industrial-design , doctype:layout-design ;
+  skos:scopeNote "디자인의 출원이나 등록 문서"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/542X-3S04> ;
+  skos:prefLabel "디자인 문헌"@ko , "Design"@en .
+
+doctype:industrial-design a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:design ;
+  skos:altLabel "공업 디자인"@ko ;
+  skos:scopeNote "제품의 모양과 외관에 관한 디자인"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/JBNF-DYAD> ;
+  skos:prefLabel "산업 디자인"@ko , "Industrial design"@en .
+
+doctype:layout-design a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:design ;
+  skos:altLabel "반도체 배치설계"@ko , "integrated circuit layout design"@en ;
+  skos:scopeNote "집적회로의 배치에 관한 설계"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/BW7T-YM2G> ;
+  skos:prefLabel "배치 설계"@ko , "Layout design"@en .
+
+doctype:collection-of-resources a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:narrower doctype:archival-collection , doctype:court-documents ;
+  skos:scopeNote "여러 자료를 하나로 묶어 다룰 때"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/RMP5-3GQ6> ;
+  skos:closeMatch <http://purl.org/dc/dcmitype/Collection> ;
+  skos:prefLabel "자료 모음"@ko , "Collection of resources"@en .
+
+doctype:archival-collection a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:collection-of-resources ;
+  skos:altLabel "아카이브 컬렉션"@ko ;
+  skos:scopeNote "개인이나 기관의 기록을 모은 것"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/YC9F-HGCF> ;
+  skos:prefLabel "기록물 모음"@ko , "Archival collection"@en .
+
+doctype:court-documents a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:broader doctype:collection-of-resources ;
+  skos:altLabel "재판 기록"@ko , "court records"@en ;
+  skos:scopeNote "재판 과정에서 나온 문서"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/1YTN-RJZE> ;
+  skos:prefLabel "법원 기록"@ko , "Court documents"@en .
+
+doctype:artistic-work a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:altLabel "미술 작품"@ko , "artwork"@en ;
+  skos:scopeNote "예술 창작물"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/F8RT-TJK0> ;
+  skos:prefLabel "예술 작품"@ko , "Artistic work"@en .
+
+doctype:physical-sample a skos:Concept ;
+  skos:inScheme doctype: ;
+  skos:topConceptOf doctype: ;
+  skos:altLabel "물리 시료"@ko , "표본"@ko ;
+  skos:scopeNote "표본이나 시료처럼 실제 물건인 자료"@ko ;
+  skos:exactMatch <http://purl.org/coar/resource_type/S7R1-K5P0> ;
+  skos:closeMatch <http://purl.org/dc/dcmitype/PhysicalObject> ;
+  skos:prefLabel "실물 자료"@ko , "Physical sample"@en .

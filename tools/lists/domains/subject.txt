@@ -1,0 +1,271 @@
+# 들여쓰기 2칸 = 하위. 칸: 한국어 | 영어 | 연결 | 별칭(;) | 쓰는 때
+# 연결: oa:d<번호>·f<번호>·s<번호> = OpenAlex domain·field·subfield
+생명과학 분야 | Life sciences | oa:d1
+  농업·생물과학 | Agricultural and biological sciences | oa:f11
+    작물학 | Agronomy and crop science | oa:s1102 | 농학;agronomy
+    동물학·축산학 | Animal science and zoology | oa:s1103 | 동물학;축산학;zoology
+    수생생물학 | Aquatic science | oa:s1104 | 수산과학
+    진화생물학·계통분류학 | Ecology, evolution, behavior and systematics | oa:s1105 | 진화생물학;evolutionary biology
+    식품과학 | Food science | oa:s1106 | 식품공학
+    임학 | Forestry science | oa:s1107 | 산림과학
+    원예학 | Horticulture | oa:s1108
+    곤충학 | Insect science | oa:s1109 | entomology
+    식물학 | Plant science | oa:s1110 | botany
+    토양학 | Soil science | oa:s1111
+  생화학·유전학·분자생물학 | Biochemistry, genetics and molecular biology | oa:f13
+    노화 연구 | Aging research | oa:s1302 | 노화생물학
+    생화학 | Biochemistry | oa:s1303
+    생물물리학 | Biophysics | oa:s1304
+    생명공학 | Biotechnology | oa:s1305 | 바이오테크놀로지
+    암 연구 | Cancer research | oa:s1306
+    세포생물학 | Cell biology | oa:s1307
+    임상생화학 | Clinical biochemistry | oa:s1308
+    발생생물학 | Developmental biology | oa:s1309
+    내분비학 | Endocrinology | oa:s1310
+    유전학 | Genetics | oa:s1311
+    분자생물학 | Molecular biology | oa:s1312
+    분자의학 | Molecular medicine | oa:s1313
+    생리학 | Physiology | oa:s1314
+    구조생물학 | Structural biology | oa:s1315
+  면역학·미생물학 | Immunology and microbiology | oa:f24
+    응용미생물학 | Applied microbiology and biotechnology | oa:s2402
+    면역학 | Immunology | oa:s2403
+    미생물학 | Microbiology | oa:s2404
+    기생충학 | Parasitology | oa:s2405
+    바이러스학 | Virology | oa:s2406
+  신경과학 | Neuroscience | oa:f28 | 뇌과학;brain science
+    행동신경과학 | Behavioral neuroscience | oa:s2802
+    생물정신의학 | Biological psychiatry | oa:s2803
+    세포·분자 신경과학 | Cellular and molecular neuroscience | oa:s2804
+    인지신경과학 | Cognitive neuroscience | oa:s2805
+    발달신경과학 | Developmental neuroscience | oa:s2806
+    내분비·자율신경계 | Endocrine and autonomic systems | oa:s2807
+    신경학 | Neurology | oa:s2808
+    감각계 | Sensory systems | oa:s2809
+  약리학·독성학·약제학 | Pharmacology, toxicology and pharmaceutics | oa:f30
+    신약 개발 | Drug discovery | oa:s3002
+    약제학 | Pharmaceutical science | oa:s3003 | pharmaceutics
+    약리학 | Pharmacology | oa:s3004
+    독성학 | Toxicology | oa:s3005
+사회과학 분야 | Social sciences domain | oa:d2 | 인문사회 분야
+  예술·인문학 | Arts and humanities | oa:f12 | 인문학;humanities
+    역사학 | History | oa:s1202
+    언어학 | Language and linguistics | oa:s1203 ~oa:s3310 | linguistics
+    고고학 | Archeology | oa:s1204 ~oa:s3302 | archaeology
+    고전학 | Classics | oa:s1205
+    문화재 보존 | Conservation of cultural property | oa:s1206 | 보존과학
+    과학사·과학철학 | History and philosophy of science | oa:s1207 | 과학사;과학철학
+    문학 | Literature and literary theory | oa:s1208 | 문예이론;literary studies
+    박물관학 | Museology | oa:s1209 | museum studies
+    음악학 | Music | oa:s1210 | musicology
+    철학 | Philosophy | oa:s1211
+    종교학 | Religious studies | oa:s1212
+    시각·공연예술 | Visual arts and performing arts | oa:s1213 | 미술;공연예술;performing arts
+  경영학 | Business, management and accounting | oa:f14 | business administration
+    회계학 | Accounting studies | oa:s1402
+    국제경영학 | Business and international management | oa:s1403 | international business
+    경영정보학 | Management information systems | oa:s1404 | 경영정보시스템
+    기술경영·혁신 | Management of technology and innovation | oa:s1405 | 기술경영;technology management
+    마케팅학 | Marketing studies | oa:s1406
+    조직행동·인적자원학 | Organizational behavior and human resource management | oa:s1407 | 조직행동론;organizational behavior
+    경영전략학 | Strategy and management | oa:s1408 | strategic management
+    관광·호스피탈리티 경영 | Tourism, leisure and hospitality management | oa:s1409 | 관광학;tourism studies
+    노사관계 | Industrial relations | oa:s1410 | labor relations
+  의사결정과학 | Decision sciences | oa:f18
+    정보시스템 관리 | Information systems and management | oa:s1802
+    경영과학·운용과학 | Management science and operations research | oa:s1803 | 경영과학;운용과학;operations research
+    불확실성·확률 의사결정 | Statistics, probability and uncertainty | oa:s1804
+  경제학·재무학 | Economics, econometrics and finance | oa:f20
+    경제학 | Economics and econometrics | oa:s2002 | 계량경제학;economics;econometrics
+    재무학 | Finance studies | oa:s2003 | 금융학
+  심리학 | Psychology | oa:f32
+    응용심리학 | Applied psychology | oa:s3202
+    임상심리학 | Clinical psychology | oa:s3203
+    발달·교육심리학 | Developmental and educational psychology | oa:s3204 | 발달심리학;교육심리학
+    실험·인지심리학 | Experimental and cognitive psychology | oa:s3205 | 인지심리학;cognitive psychology
+    신경심리학 | Neuropsychology and physiological psychology | oa:s3206 | neuropsychology
+    사회심리학 | Social psychology | oa:s3207
+  사회과학 | Social sciences | oa:f33
+    개발학 | Development studies | oa:s3303 | 국제개발
+    교육학 | Education studies | oa:s3304 | pedagogy
+    지리학·지역계획 | Geography, planning and development | oa:s3305 | 지리학;geography
+    보건사회학 | Health (social science) | oa:s3306
+    인간공학 | Human factors and ergonomics | oa:s3307 | ergonomics
+    법학 | Law studies | oa:s3308
+    문헌정보학 | Library and information sciences | oa:s3309 | library science
+    안전 연구 | Safety research | oa:s3311
+    사회학 | Sociology and political science | oa:s3312 | sociology
+    교통학 | Transportation studies | oa:s3313
+    인류학 | Anthropology | oa:s3314
+    커뮤니케이션학 | Communication studies | oa:s3315 | 언론정보학;media studies
+    문화연구 | Cultural studies | oa:s3316
+    인구학 | Demography | oa:s3317
+    젠더 연구 | Gender studies | oa:s3318 | 여성학
+    생애주기 연구 | Life-span and life-course studies | oa:s3319
+    정치학·국제관계학 | Political science and international relations | oa:s3320 | 정치학;국제관계학;political science;international relations
+    행정학 | Public administration studies | oa:s3321
+    도시학 | Urban studies | oa:s3322
+자연과학·공학 분야 | Physical sciences | oa:d3 | 이공계 분야
+  화학공학 | Chemical engineering | oa:f15
+    생물공학 | Bioengineering | oa:s1502
+    촉매 | Catalysis | oa:s1503
+    화학 안전 | Chemical health and safety | oa:s1504
+    여과·분리 | Filtration and separation | oa:s1506 | 분리공정
+    유체 이동 공정 | Fluid flow and transfer processes | oa:s1507 | 이동현상
+    공정화학 | Process chemistry and technology | oa:s1508
+  화학 | Chemistry | oa:f16
+    분석화학 | Analytical chemistry | oa:s1602
+    전기화학 | Electrochemistry | oa:s1603
+    무기화학 | Inorganic chemistry | oa:s1604
+    유기화학 | Organic chemistry | oa:s1605
+    물리화학 | Physical and theoretical chemistry | oa:s1606 | physical chemistry
+    분광학 | Spectroscopy | oa:s1607
+  컴퓨터과학 | Computer science | oa:f17 | 전산학;컴퓨터 공학 | 학문으로서의 컴퓨터과학. 구체적인 기술과 제품은 정보기술 체계를 쓴다
+    인공지능학 | Artificial intelligence (discipline) | oa:s1702
+    계산이론·계산수학 | Computational theory and mathematics | oa:s1703
+    컴퓨터 그래픽스·CAD 연구 | Computer graphics and computer-aided design | oa:s1704
+    컴퓨터 네트워크·통신 연구 | Computer networks and communications | oa:s1705
+    컴퓨터 응용 연구 | Computer science applications | oa:s1706
+    컴퓨터 비전·패턴 인식 연구 | Computer vision and pattern recognition | oa:s1707
+    하드웨어·컴퓨터 구조 연구 | Hardware and architecture | oa:s1708
+    인간-컴퓨터 상호작용 연구 | Human-computer interaction (discipline) | oa:s1709
+    정보시스템학 | Information systems (discipline) | oa:s1710
+    신호처리 | Signal processing | oa:s1711
+    소프트웨어학 | Software (discipline) | oa:s1712
+  지구·행성과학 | Earth and planetary sciences | oa:f19 | 지구과학;earth science
+    대기과학 | Atmospheric science | oa:s1902 | 기상학;meteorology
+    지표 과정 | Earth-surface processes | oa:s1904 | 지형학;geomorphology
+    지구화학·암석학 | Geochemistry and petrology | oa:s1906 | 지구화학;geochemistry
+    지질학 | Geology | oa:s1907
+    지구물리학 | Geophysics | oa:s1908
+    해양학 | Oceanography | oa:s1910
+    고생물학 | Paleontology | oa:s1911
+    우주·행성과학 | Space and planetary science | oa:s1912 | 행성과학;planetary science
+  에너지 과학 | Energy science | oa:f21
+    에너지·전력공학 | Energy engineering and power technology | oa:s2102 | 전력공학;power engineering
+    연료 기술 | Fuel technology | oa:s2103
+    원자력공학 | Nuclear energy and engineering | oa:s2104 | nuclear engineering
+    재생에너지·지속가능성 | Renewable energy, sustainability and the environment | oa:s2105 | 재생에너지;신재생에너지;renewable energy
+  공학 | Engineering | oa:f22
+    항공우주공학 | Aerospace engineering | oa:s2202
+    자동차공학 | Automotive engineering | oa:s2203
+    의공학 | Biomedical engineering | oa:s2204 | 생체의공학
+    토목·구조공학 | Civil and structural engineering | oa:s2205 | 토목공학;civil engineering
+    전산역학 | Computational mechanics | oa:s2206
+    제어·시스템공학 | Control and systems engineering | oa:s2207 | 제어공학;control engineering
+    전기·전자공학 | Electrical and electronic engineering | oa:s2208 | 전기공학;전자공학;electrical engineering
+    산업공학 | Industrial and manufacturing engineering | oa:s2209 | industrial engineering
+    기계공학 | Mechanical engineering | oa:s2210
+    재료역학 | Mechanics of materials | oa:s2211
+    해양공학 | Ocean engineering | oa:s2212
+    안전·신뢰성공학 | Safety, risk, reliability and quality | oa:s2213 | 신뢰성공학;reliability engineering
+    미디어 기술 | Media technology | oa:s2214
+    건축시공 | Building and construction | oa:s2215
+    건축학 | Architecture | oa:s2216
+  환경과학 | Environmental science | oa:f23
+    생태 모델링 | Ecological modeling | oa:s2302
+    생태학 | Ecology | oa:s2303
+    환경화학 | Environmental chemistry | oa:s2304
+    환경공학 | Environmental engineering | oa:s2305
+    지구 환경 변화 | Global and planetary change | oa:s2306 | 기후변화;climate change
+    환경보건·환경독성 | Health, toxicology and mutagenesis | oa:s2307 | 환경독성학
+    환경정책·환경법 | Management, monitoring, policy and law | oa:s2308 | 환경정책;environmental policy
+    자연 보전 | Nature and landscape conservation | oa:s2309 | 경관 보전
+    환경오염 | Pollution | oa:s2310
+    폐기물 관리 | Waste management and disposal | oa:s2311 | waste management
+    수자원 과학 | Water science and technology | oa:s2312 | 수자원
+  재료과학 | Materials science | oa:f25 | 신소재공학
+    생체재료 | Biomaterials | oa:s2502
+    세라믹·복합재료 | Ceramics and composites | oa:s2503 | 복합재료;composite materials
+    전자·광·자성 재료 | Electronic, optical and magnetic materials | oa:s2504
+    재료화학 | Materials chemistry | oa:s2505
+    금속·합금 | Metals and alloys | oa:s2506 | 금속공학;metallurgy
+    고분자·플라스틱 | Polymers and plastics | oa:s2507 | 고분자공학;polymer science
+    표면·코팅·박막 | Surfaces, coatings and films | oa:s2508
+  수학 | Mathematics | oa:f26
+    대수학·정수론 | Algebra and number theory | oa:s2602 | 대수학;정수론;algebra;number theory
+    응용수학 | Applied mathematics | oa:s2604
+    계산수학 | Computational mathematics | oa:s2605
+    이산수학·조합론 | Discrete mathematics and combinatorics | oa:s2607 | 이산수학;discrete mathematics
+    기하학·위상수학 | Geometry and topology | oa:s2608 | 기하학;위상수학;geometry;topology
+    수리물리학 | Mathematical physics | oa:s2610
+    모델링·시뮬레이션 연구 | Modeling and simulation | oa:s2611
+    수치해석 | Numerical analysis | oa:s2612
+    통계학·확률론 | Statistics and probability | oa:s2613 | 통계학;확률론;statistics
+    이론컴퓨터과학 | Theoretical computer science | oa:s2614
+  물리학·천문학 | Physics and astronomy | oa:f31 | 물리학;physics
+    음향학 | Acoustics and ultrasonics | oa:s3102 | acoustics
+    천문학·천체물리학 | Astronomy and astrophysics | oa:s3103 | 천문학;천체물리학;astronomy;astrophysics
+    응집물질물리학 | Condensed matter physics | oa:s3104 | 고체물리학;solid-state physics
+    계측 기기 | Instrumentation | oa:s3105
+    핵·고에너지 물리학 | Nuclear and high energy physics | oa:s3106 | 핵물리학;입자물리학;particle physics
+    원자·분자물리학·광학 | Atomic and molecular physics, and optics | oa:s3107 | 광학;optics
+    방사선 과학 | Radiation | oa:s3108
+    통계·비선형 물리학 | Statistical and nonlinear physics | oa:s3109 | 통계물리학;statistical physics
+보건의료 분야 | Health sciences | oa:d4 | 의약학 분야
+  의학 | Medicine | oa:f27
+    해부학 | Anatomy | oa:s2702
+    마취통증의학 | Anesthesiology and pain medicine | oa:s2703 | 마취과학;anesthesiology
+    의화학 | Biochemistry (medical) | oa:s2704
+    심장학·순환기학 | Cardiology and cardiovascular medicine | oa:s2705 | 심장학;순환기내과;cardiology
+    중환자의학 | Critical care and intensive care medicine | oa:s2706 | intensive care medicine
+    보완대체의학 | Complementary and alternative medicine | oa:s2707 | 대체의학;alternative medicine
+    피부과학 | Dermatology | oa:s2708
+    응급의학 | Emergency medicine | oa:s2711
+    내분비대사학 | Endocrinology, diabetes and metabolism | oa:s2712 | 당뇨병학;diabetology
+    역학 | Epidemiology | oa:s2713 | 질병역학 | 질병의 분포와 원인을 다루는 의학 분야. 힘과 운동의 역학이 아니다
+    가정의학 | Family practice | oa:s2714 | family medicine
+    소화기학 | Gastroenterology | oa:s2715 | 소화기내과
+    임상유전학 | Genetics (clinical) | oa:s2716 | clinical genetics
+    노인의학 | Geriatrics and gerontology | oa:s2717 | 노년학;geriatrics;gerontology
+    의료정보학 | Health informatics | oa:s2718 | medical informatics
+    혈액학 | Hematology | oa:s2720
+    간학 | Hepatology | oa:s2721
+    임상면역·알레르기학 | Immunology and allergy | oa:s2723 | 알레르기학
+    내과학 | Internal medicine | oa:s2724
+    감염병학 | Infectious diseases | oa:s2725 | 감염내과
+    의학미생물학 | Microbiology (medical) | oa:s2726 | medical microbiology
+    신장학 | Nephrology | oa:s2727 | 신장내과
+    임상신경학 | Clinical neurology | oa:s2728 | 신경과
+    산부인과학 | Obstetrics and gynecology | oa:s2729
+    종양학 | Oncology | oa:s2730
+    안과학 | Ophthalmology | oa:s2731
+    정형외과·스포츠의학 | Orthopedics and sports medicine | oa:s2732 | 정형외과학;스포츠의학;orthopedics;sports medicine
+    이비인후과학 | Otorhinolaryngology | oa:s2733 | otolaryngology
+    병리학·법의학 | Pathology and forensic medicine | oa:s2734 | 병리학;법의학;pathology;forensic medicine
+    소아청소년과학 | Pediatrics, perinatology and child health | oa:s2735 | 소아과학;pediatrics
+    임상약리학 | Pharmacology (medical) | oa:s2736 | clinical pharmacology
+    의학생리학 | Physiology (medical) | oa:s2737 | medical physiology
+    정신의학 | Psychiatry and mental health | oa:s2738 | 정신건강;psychiatry;mental health
+    공중보건학 | Public health, environmental and occupational health | oa:s2739 | 보건학;예방의학;public health
+    호흡기학 | Pulmonary and respiratory medicine | oa:s2740 | 호흡기내과;pulmonology
+    영상의학·핵의학 | Radiology, nuclear medicine and imaging | oa:s2741 | 영상의학;핵의학;radiology;nuclear medicine
+    재활의학 | Rehabilitation | oa:s2742 | rehabilitation medicine
+    생식의학 | Reproductive medicine | oa:s2743
+    류마티스학 | Rheumatology | oa:s2745
+    외과학 | Surgery | oa:s2746
+    이식의학 | Transplantation | oa:s2747
+    비뇨의학 | Urology | oa:s2748 | 비뇨기과학
+  간호학 | Nursing | oa:f29
+    간호윤리·간호법 | Issues, ethics and legal aspects | oa:s2910 | nursing ethics
+    간호관리학 | Leadership and management | oa:s2911 | nursing management
+    영양학 | Nutrition and dietetics | oa:s2916 | dietetics
+    간호연구·간호이론 | Research and theory | oa:s2922 | nursing theory
+  수의학 | Veterinary science | oa:f34 | veterinary medicine
+    말 의학 | Equine medicine | oa:s3402
+    소동물 의학 | Small animal medicine | oa:s3404 | 반려동물 의학
+  치의학 | Dentistry | oa:f35 | 치과학
+    구강외과학 | Oral surgery | oa:s3504
+    치과교정학 | Orthodontics | oa:s3505
+    치주과학 | Periodontics | oa:s3506
+  보건 전문직 | Health professions | oa:f36
+    수기요법·보완요법 | Complementary and manual therapy | oa:s3603
+    응급의료서비스 | Emergency medical services | oa:s3604
+    보건정보관리 | Health information management | oa:s3605 | 의무기록 관리
+    임상병리 기술 | Medical laboratory technology | oa:s3607
+    의학용어 | Medical terminology | oa:s3608
+    작업치료 | Occupational therapy | oa:s3609
+    약학 | Pharmacy | oa:s3611
+    물리치료·운동재활 | Physical therapy, sports therapy and rehabilitation | oa:s3612 | 물리치료;physical therapy
+    방사선·초음파 기술 | Radiological and ultrasound technology | oa:s3614
+    언어·청각 치료 | Speech and hearing | oa:s3616 | 언어치료;speech therapy

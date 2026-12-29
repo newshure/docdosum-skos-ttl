@@ -7,7 +7,7 @@ W3C SKOS 표준을 따르는 Turtle 개념체계 세트. 독도섬(docdosum) 태
 | 경로 | 내용 |
 |---|---|
 | vocab/foundation/ | 기초 공통코드: country(ISO 3166-1, 249), language(ISO 639-1, 183), currency(ISO 4217, 178), mime(IANA, 2,369), units(SI 브로슈어 v4.01, 59) |
-| vocab/domains/ | 도메인별 체계 (예정) |
+| vocab/domains/ | 분야별 체계: document-type(문서·자료 유형, 102), it-technology(정보기술 분야~제품명, 676), software-function(소프트웨어 기능·형태·계층, 181), subject(학문·주제, 269), industry(산업, 225) |
 | vocab/mappings/ | 체계 간 매핑 (예정) |
 | tools/ | 생성·검증 스크립트 |
 
@@ -23,6 +23,7 @@ W3C SKOS 표준을 따르는 Turtle 개념체계 세트. 독도섬(docdosum) 태
 
 ```bash
 tools/build.sh [--fetch] [버전]   # Wikidata 재질의는 --fetch
+tools/build-domains.sh [버전]     # 분야별 체계 (tools/lists/domains/*.txt 에서 생성, 네트워크 불필요)
 tools/validate.sh                 # 문법·SKOS SHACL·세트 규칙·독도섬 파서
 ```
 
@@ -31,5 +32,15 @@ tools/validate.sh                 # 문법·SKOS SHACL·세트 규칙·독도섬
 ## 출처
 
 이름·설명·별칭: Wikidata (CC0). 구성원: ISO 3166 / LoC ISO 639-2 RA / SIX ISO 4217 List One / IANA Media Types (CC0) / BIPM SI 브로슈어 9판 v4.01 (CC BY 4.0).
+
+분야별 체계의 원천과 이용 조건 (각 파일의 dct:license · dct:source 참고):
+
+| 파일 | 참고한 원천 | 파일 라이선스 |
+|---|---|---|
+| document-type | COAR Resource Types 3.2, DCMI Type Vocabulary (© DCMI, CC BY 4.0) | CC BY 4.0 |
+| it-technology | Computer Science Ontology 3.5 (CC BY 4.0), Wikidata (CC0) | CC BY 4.0 |
+| software-function | OSS Taxonomy 0.1.0 (CC0) | CC0 1.0 |
+| subject | OpenAlex (CC0) | CC0 1.0 |
+| industry | NACE Rev. 2.1 (© European Union, Eurostat. 한국어 이름은 비공식 번역) | Eurostat 재사용 조건 (출처·수정 표시) |
 
 별칭은 넣는 순서와 무관하게 거른다: 영문 2~3자 코드성 별칭 제외, 세트 안에서 다른 개념의 이름과 겹치는 별칭 제외, 독도섬 제공 체계 초안의 이름(tools/lists/reserved-labels.txt)과 겹치는 별칭 제외.

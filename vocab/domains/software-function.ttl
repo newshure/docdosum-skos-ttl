@@ -1,0 +1,1162 @@
+# 소프트웨어 기능·형태 (Software functions and roles) — SKOS ConceptScheme
+# 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/software-function.txt 를 고친다)
+# 네임스페이스를 바꾸려면 아래 swfn: 한 줄만 바꾼다.
+@prefix swfn: <https://vocab.theknowledges.net/skos/software-function/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+swfn: a skos:ConceptScheme ;
+  skos:prefLabel "소프트웨어 기능·형태"@ko , "Software functions and roles"@en ;
+  dct:title "소프트웨어 기능·형태"@ko , "Software functions and roles"@en ;
+  dct:description "OSS Taxonomy 0.1.0 의 기능(function)·형태(role)·계층(layer) 용어를 참고한 체계. 원본에 없는 기능 묶음 단계와 한국어 이름은 새로 만들었다. 원본 용어에 개념 주소가 없어 매핑 대신 dct:source 로 용어 파일을 적는다."@ko , "Functions, roles and layers of software, with reference to OSS Taxonomy 0.1.0. The grouping level and Korean labels are new. The source terms have no concept IRIs, so each term file is given as dct:source instead of a mapping."@en ;
+  dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+  dct:created "2026-12-29"^^xsd:date ;
+  owl:versionInfo "0.1.0" ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy> .
+
+swfn: skos:hasTopConcept swfn:software-function , swfn:software-role , swfn:software-layer .
+
+swfn:software-function a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:topConceptOf swfn: ;
+  skos:narrower swfn:development-support , swfn:build-and-delivery , swfn:testing-and-quality , swfn:runtime-and-operations , swfn:data-handling , swfn:analysis-and-computation , swfn:communication-and-integration , swfn:security-function , swfn:presentation ;
+  skos:scopeNote "소프트웨어가 하는 일. 하위 기능을 고른다"@ko ;
+  skos:prefLabel "소프트웨어 기능"@ko , "Software function"@en .
+
+swfn:development-support a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-function ;
+  skos:narrower swfn:code-editing , swfn:code-formatting , swfn:code-generation , swfn:static-analysis , swfn:type-checking , swfn:language-server , swfn:syntax-highlighting , swfn:dependency-injection , swfn:foreign-function-interface , swfn:module-resolution , swfn:source-maps , swfn:programming-language-detection , swfn:literate-programming , swfn:interactive-computing , swfn:software-documentation , swfn:compatibility ;
+  skos:prefLabel "개발 지원 기능"@ko , "Development support"@en .
+
+swfn:code-editing a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/code-editing.yml> ;
+  skos:prefLabel "코드 편집"@ko , "Code editing"@en .
+
+swfn:code-formatting a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  skos:altLabel "코드 포맷팅"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/code-formatting.yml> ;
+  skos:prefLabel "코드 서식 정리"@ko , "Code formatting"@en .
+
+swfn:code-generation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/code-generation.yml> ;
+  skos:prefLabel "코드 생성"@ko , "Code generation"@en .
+
+swfn:static-analysis a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  skos:altLabel "정적 코드 분석"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/static-analysis.yml> ;
+  skos:prefLabel "정적 분석"@ko , "Static analysis"@en .
+
+swfn:type-checking a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/type-checking.yml> ;
+  skos:prefLabel "타입 검사"@ko , "Type checking"@en .
+
+swfn:language-server a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/language-server.yml> ;
+  skos:prefLabel "언어 서버"@ko , "Language server"@en .
+
+swfn:syntax-highlighting a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/syntax-highlighting.yml> ;
+  skos:prefLabel "구문 강조"@ko , "Syntax highlighting"@en .
+
+swfn:dependency-injection a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/dependency-injection.yml> ;
+  skos:prefLabel "의존성 주입"@ko , "Dependency injection"@en .
+
+swfn:foreign-function-interface a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  skos:altLabel "FFI"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/ffi.yml> ;
+  skos:prefLabel "외부 함수 인터페이스"@ko , "Foreign function interface"@en .
+
+swfn:module-resolution a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/module-resolution.yml> ;
+  skos:prefLabel "모듈 해석"@ko , "Module resolution"@en .
+
+swfn:source-maps a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/source-maps.yml> ;
+  skos:prefLabel "소스 맵"@ko , "Source maps"@en .
+
+swfn:programming-language-detection a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/programming-language-detection.yml> ;
+  skos:prefLabel "프로그래밍 언어 감지"@ko , "Programming language detection"@en .
+
+swfn:literate-programming a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/literate-programming.yml> ;
+  skos:prefLabel "문학적 프로그래밍"@ko , "Literate programming"@en .
+
+swfn:interactive-computing a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  skos:altLabel "노트북 환경"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/interactive-computing.yml> ;
+  skos:prefLabel "대화형 컴퓨팅"@ko , "Interactive computing"@en .
+
+swfn:software-documentation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/documentation.yml> ;
+  skos:prefLabel "소프트웨어 문서화"@ko , "Software documentation"@en .
+
+swfn:compatibility a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:development-support ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/compatibility.yml> ;
+  skos:prefLabel "호환성 지원"@ko , "Compatibility"@en .
+
+swfn:build-and-delivery a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-function ;
+  skos:narrower swfn:bundling , swfn:minification , swfn:package-management , swfn:monorepo-management , swfn:version-control , swfn:release-management , swfn:ci-cd , swfn:deployment , swfn:containerization , swfn:runtime-management ;
+  skos:prefLabel "빌드·배포 기능"@ko , "Build and delivery"@en .
+
+swfn:bundling a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:build-and-delivery ;
+  skos:altLabel "모듈 번들링"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/bundling.yml> ;
+  skos:prefLabel "번들링"@ko , "Bundling"@en .
+
+swfn:minification a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:build-and-delivery ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/minification.yml> ;
+  skos:prefLabel "코드 최소화"@ko , "Minification"@en .
+
+swfn:package-management a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:build-and-delivery ;
+  skos:altLabel "의존성 관리"@ko , "dependency management"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/package-management.yml> ;
+  skos:prefLabel "패키지 관리"@ko , "Package management"@en .
+
+swfn:monorepo-management a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:build-and-delivery ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/monorepo-management.yml> ;
+  skos:prefLabel "모노레포 관리"@ko , "Monorepo management"@en .
+
+swfn:version-control a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:build-and-delivery ;
+  skos:altLabel "형상 관리"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/version-control.yml> ;
+  skos:prefLabel "버전 관리"@ko , "Version control"@en .
+
+swfn:release-management a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:build-and-delivery ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/release-management.yml> ;
+  skos:prefLabel "릴리스 관리"@ko , "Release management"@en .
+
+swfn:ci-cd a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:build-and-delivery ;
+  skos:altLabel "지속적 통합"@ko , "continuous integration"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/ci-cd.yml> ;
+  skos:prefLabel "지속적 통합·배포"@ko , "CI/CD"@en .
+
+swfn:deployment a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:build-and-delivery ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/deployment.yml> ;
+  skos:prefLabel "배포 자동화"@ko , "Deployment"@en .
+
+swfn:containerization a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:build-and-delivery ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/containerization.yml> ;
+  skos:prefLabel "컨테이너화"@ko , "Containerization"@en .
+
+swfn:runtime-management a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:build-and-delivery ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/runtime-management.yml> ;
+  skos:prefLabel "런타임 버전 관리"@ko , "Runtime management"@en .
+
+swfn:testing-and-quality a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-function ;
+  skos:narrower swfn:software-testing , swfn:mocking , swfn:test-coverage , swfn:benchmarking , swfn:protocol-conformance , swfn:synthetic-data-generation , swfn:validation ;
+  skos:prefLabel "시험·품질 기능"@ko , "Testing and quality"@en .
+
+swfn:software-testing a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:testing-and-quality ;
+  skos:altLabel "소프트웨어 테스트"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/testing.yml> ;
+  skos:prefLabel "소프트웨어 시험"@ko , "Software testing"@en .
+
+swfn:mocking a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:testing-and-quality ;
+  skos:altLabel "모킹"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/mocking.yml> ;
+  skos:prefLabel "테스트 대역"@ko , "Mocking"@en .
+
+swfn:test-coverage a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:testing-and-quality ;
+  skos:altLabel "code coverage"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/coverage.yml> ;
+  skos:prefLabel "테스트 커버리지"@ko , "Test coverage"@en .
+
+swfn:benchmarking a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:testing-and-quality ;
+  skos:altLabel "벤치마킹"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/benchmarking.yml> ;
+  skos:prefLabel "성능 측정"@ko , "Benchmarking"@en .
+
+swfn:protocol-conformance a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:testing-and-quality ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/protocol-conformance.yml> ;
+  skos:prefLabel "프로토콜 적합성 시험"@ko , "Protocol conformance"@en .
+
+swfn:synthetic-data-generation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:testing-and-quality ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/synthetic-data-generation.yml> ;
+  skos:prefLabel "합성 데이터 생성"@ko , "Synthetic data generation"@en .
+
+swfn:validation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:testing-and-quality ;
+  skos:altLabel "입력값 검증"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/validation.yml> ;
+  skos:prefLabel "유효성 검증"@ko , "Validation"@en .
+
+swfn:runtime-and-operations a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-function ;
+  skos:narrower swfn:async-runtime , swfn:parallel-execution , swfn:memory-management , swfn:process-execution , swfn:background-jobs , swfn:scheduling , swfn:automation , swfn:workflow-orchestration , swfn:event-handling , swfn:error-handling , swfn:retry , swfn:logging , swfn:monitoring , swfn:configuration , swfn:feature-flags , swfn:progress-reporting ;
+  skos:prefLabel "실행·운영 기능"@ko , "Runtime and operations"@en .
+
+swfn:async-runtime a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/async-runtime.yml> ;
+  skos:prefLabel "비동기 런타임"@ko , "Async runtime"@en .
+
+swfn:parallel-execution a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/parallel-computing.yml> ;
+  skos:prefLabel "병렬 처리 기능"@ko , "Parallel execution"@en .
+
+swfn:memory-management a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/memory-management.yml> ;
+  skos:prefLabel "메모리 관리"@ko , "Memory management"@en .
+
+swfn:process-execution a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/process-execution.yml> ;
+  skos:prefLabel "프로세스 실행"@ko , "Process execution"@en .
+
+swfn:background-jobs a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  skos:altLabel "작업 큐"@ko , "job queue"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/background-jobs.yml> ;
+  skos:prefLabel "백그라운드 작업"@ko , "Background jobs"@en .
+
+swfn:scheduling a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  skos:altLabel "스케줄링"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/scheduling.yml> ;
+  skos:prefLabel "작업 예약"@ko , "Scheduling"@en .
+
+swfn:automation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/automation.yml> ;
+  skos:prefLabel "작업 자동화"@ko , "Automation"@en .
+
+swfn:workflow-orchestration a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  skos:altLabel "워크플로 오케스트레이션"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/workflow-orchestration.yml> ;
+  skos:prefLabel "작업 흐름 조율"@ko , "Workflow orchestration"@en .
+
+swfn:event-handling a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/event-handling.yml> ;
+  skos:prefLabel "이벤트 처리"@ko , "Event handling"@en .
+
+swfn:error-handling a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  skos:altLabel "예외 처리"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/error-handling.yml> ;
+  skos:prefLabel "오류 처리"@ko , "Error handling"@en .
+
+swfn:retry a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/retry.yml> ;
+  skos:prefLabel "재시도"@ko , "Retry"@en .
+
+swfn:logging a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  skos:altLabel "로깅"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/logging.yml> ;
+  skos:prefLabel "로그 기록"@ko , "Logging"@en .
+
+swfn:monitoring a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  skos:altLabel "모니터링"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/monitoring.yml> ;
+  skos:prefLabel "시스템 관측"@ko , "Monitoring"@en .
+
+swfn:configuration a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  skos:altLabel "구성 관리"@ko , "configuration management"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/configuration.yml> ;
+  skos:prefLabel "설정 관리"@ko , "Configuration"@en .
+
+swfn:feature-flags a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  skos:altLabel "feature toggle"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/feature-flags.yml> ;
+  skos:prefLabel "기능 플래그"@ko , "Feature flags"@en .
+
+swfn:progress-reporting a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:runtime-and-operations ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/progress-reporting.yml> ;
+  skos:prefLabel "진행률 표시"@ko , "Progress reporting"@en .
+
+swfn:data-handling a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-function ;
+  skos:narrower swfn:database-access , swfn:database-management , swfn:database-migrations , swfn:connection-pooling , swfn:graph-data-storage , swfn:object-storage , swfn:caching , swfn:data-mapping , swfn:serialization , swfn:parsing , swfn:binary-data-handling , swfn:data-compression , swfn:data-structures , swfn:collection-processing , swfn:file-management , swfn:file-watching , swfn:dataset-loading , swfn:data-version-control , swfn:data-provenance , swfn:search ;
+  skos:prefLabel "데이터 처리 기능"@ko , "Data handling"@en .
+
+swfn:database-access a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  skos:altLabel "객체 관계 매핑"@ko , "ORM"@en , "object-relational mapping"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/database-access.yml> ;
+  skos:prefLabel "데이터베이스 접근"@ko , "Database access"@en .
+
+swfn:database-management a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/database-management.yml> ;
+  skos:prefLabel "데이터베이스 운영"@ko , "Database management"@en .
+
+swfn:database-migrations a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  skos:altLabel "스키마 마이그레이션"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/database-migrations.yml> ;
+  skos:prefLabel "데이터베이스 마이그레이션"@ko , "Database migrations"@en .
+
+swfn:connection-pooling a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  skos:altLabel "커넥션 풀"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/connection-pooling.yml> ;
+  skos:prefLabel "연결 풀링"@ko , "Connection pooling"@en .
+
+swfn:graph-data-storage a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/graph-database.yml> ;
+  skos:prefLabel "그래프 데이터 저장"@ko , "Graph data storage"@en .
+
+swfn:object-storage a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  skos:altLabel "객체 스토리지"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/object-storage.yml> ;
+  skos:prefLabel "오브젝트 저장"@ko , "Object storage"@en .
+
+swfn:caching a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/caching.yml> ;
+  skos:prefLabel "캐싱"@ko , "Caching"@en .
+
+swfn:data-mapping a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/data-mapping.yml> ;
+  skos:prefLabel "데이터 변환·매핑"@ko , "Data mapping"@en .
+
+swfn:serialization a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/serialization.yml> ;
+  skos:prefLabel "직렬화"@ko , "Serialization"@en .
+
+swfn:parsing a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  skos:altLabel "파싱"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/parsing.yml> ;
+  skos:prefLabel "구문 분석"@ko , "Parsing"@en .
+
+swfn:binary-data-handling a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/binary-data.yml> ;
+  skos:prefLabel "이진 데이터 처리"@ko , "Binary data handling"@en .
+
+swfn:data-compression a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/compression.yml> ;
+  skos:prefLabel "데이터 압축"@ko , "Data compression"@en .
+
+swfn:data-structures a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/data-structures.yml> ;
+  skos:prefLabel "자료구조 라이브러리"@ko , "Data structures"@en .
+
+swfn:collection-processing a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/collection-processing.yml> ;
+  skos:prefLabel "컬렉션 처리"@ko , "Collection processing"@en .
+
+swfn:file-management a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/file-management.yml> ;
+  skos:prefLabel "파일 관리"@ko , "File management"@en .
+
+swfn:file-watching a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/file-watching.yml> ;
+  skos:prefLabel "파일 변경 감시"@ko , "File watching"@en .
+
+swfn:dataset-loading a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/dataset-loading.yml> ;
+  skos:prefLabel "데이터셋 불러오기"@ko , "Dataset loading"@en .
+
+swfn:data-version-control a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/data-version-control.yml> ;
+  skos:prefLabel "데이터 버전 관리"@ko , "Data version control"@en .
+
+swfn:data-provenance a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  skos:altLabel "데이터 계보"@ko , "data lineage"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/data-provenance.yml> ;
+  skos:prefLabel "데이터 계보 추적"@ko , "Data provenance"@en .
+
+swfn:search a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:data-handling ;
+  skos:altLabel "full-text search"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/search.yml> ;
+  skos:prefLabel "전문 검색 기능"@ko , "Search"@en .
+
+swfn:analysis-and-computation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-function ;
+  skos:narrower swfn:data-analysis , swfn:statistical-modeling , swfn:time-series-analysis , swfn:numerical-computing , swfn:symbolic-computation , swfn:graph-algorithms , swfn:simulation , swfn:data-visualization , swfn:report-generation , swfn:model-training , swfn:model-inference , swfn:experiment-tracking , swfn:llm-orchestration , swfn:natural-language-text-analysis , swfn:image-manipulation ;
+  skos:prefLabel "분석·계산 기능"@ko , "Analysis and computation"@en .
+
+swfn:data-analysis a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/data-analysis.yml> ;
+  skos:prefLabel "데이터 분석"@ko , "Data analysis"@en .
+
+swfn:statistical-modeling a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/statistical-modeling.yml> ;
+  skos:prefLabel "통계 모델링"@ko , "Statistical modeling"@en .
+
+swfn:time-series-analysis a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/time-series-analysis.yml> ;
+  skos:prefLabel "시계열 분석"@ko , "Time series analysis"@en .
+
+swfn:numerical-computing a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/numerical-computing.yml> ;
+  skos:prefLabel "수치 계산"@ko , "Numerical computing"@en .
+
+swfn:symbolic-computation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/symbolic-computation.yml> ;
+  skos:prefLabel "기호 계산"@ko , "Symbolic computation"@en .
+
+swfn:graph-algorithms a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/graph-algorithms.yml> ;
+  skos:prefLabel "그래프 알고리즘"@ko , "Graph algorithms"@en .
+
+swfn:simulation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/simulation.yml> ;
+  skos:prefLabel "시뮬레이션 실행"@ko , "Simulation"@en .
+
+swfn:data-visualization a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/visualization.yml> ;
+  skos:prefLabel "데이터 시각화"@ko , "Data visualization"@en .
+
+swfn:report-generation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/report-generation.yml> ;
+  skos:prefLabel "보고서 생성"@ko , "Report generation"@en .
+
+swfn:model-training a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/model-training.yml> ;
+  skos:prefLabel "모델 학습"@ko , "Model training"@en .
+
+swfn:model-inference a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  skos:altLabel "모델 서빙"@ko , "model serving"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/model-inference.yml> ;
+  skos:prefLabel "모델 추론"@ko , "Model inference"@en .
+
+swfn:experiment-tracking a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/experiment-tracking.yml> ;
+  skos:prefLabel "실험 추적"@ko , "Experiment tracking"@en .
+
+swfn:llm-orchestration a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/llm-orchestration.yml> ;
+  skos:prefLabel "LLM 오케스트레이션"@ko , "LLM orchestration"@en .
+
+swfn:natural-language-text-analysis a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/natural-language-processing.yml> ;
+  skos:prefLabel "자연어 처리 기능"@ko , "Natural language text analysis"@en .
+
+swfn:image-manipulation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:analysis-and-computation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/image-processing.yml> ;
+  skos:prefLabel "이미지 처리 기능"@ko , "Image manipulation"@en .
+
+swfn:communication-and-integration a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-function ;
+  skos:narrower swfn:api-development , swfn:service-api-client , swfn:http-client , swfn:remote-procedure-call , swfn:request-routing , swfn:messaging , swfn:webhooks , swfn:websocket-communication , swfn:network-communication , swfn:email-sending , swfn:payments , swfn:web-scraping , swfn:browser-automation ;
+  skos:prefLabel "통신·연계 기능"@ko , "Communication and integration"@en .
+
+swfn:api-development a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/api-development.yml> ;
+  skos:prefLabel "API 개발"@ko , "API development"@en .
+
+swfn:service-api-client a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/service-api-client.yml> ;
+  skos:prefLabel "API 클라이언트"@ko , "Service API client"@en .
+
+swfn:http-client a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/http-client.yml> ;
+  skos:prefLabel "HTTP 클라이언트"@ko , "HTTP client"@en .
+
+swfn:remote-procedure-call a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  skos:altLabel "RPC"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/rpc.yml> ;
+  skos:prefLabel "원격 프로시저 호출"@ko , "Remote procedure call"@en .
+
+swfn:request-routing a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/routing.yml> ;
+  skos:prefLabel "요청 라우팅"@ko , "Request routing"@en .
+
+swfn:messaging a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  skos:altLabel "메시징"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/messaging.yml> ;
+  skos:prefLabel "메시지 전달"@ko , "Messaging"@en .
+
+swfn:webhooks a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/webhooks.yml> ;
+  skos:prefLabel "웹훅"@ko , "Webhooks"@en .
+
+swfn:websocket-communication a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/websocket.yml> ;
+  skos:prefLabel "실시간 양방향 통신"@ko , "WebSocket communication"@en .
+
+swfn:network-communication a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/networking.yml> ;
+  skos:prefLabel "네트워크 통신 기능"@ko , "Network communication"@en .
+
+swfn:email-sending a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/email.yml> ;
+  skos:prefLabel "전자우편 발송"@ko , "Email sending"@en .
+
+swfn:payments a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  skos:altLabel "payment processing"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/payments.yml> ;
+  skos:prefLabel "결제 처리"@ko , "Payments"@en .
+
+swfn:web-scraping a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  skos:altLabel "웹 스크래핑"@ko , "web crawling"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/scraping.yml> ;
+  skos:prefLabel "웹 수집"@ko , "Web scraping"@en .
+
+swfn:browser-automation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:communication-and-integration ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/browser-automation.yml> ;
+  skos:prefLabel "브라우저 자동화"@ko , "Browser automation"@en .
+
+swfn:security-function a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-function ;
+  skos:narrower swfn:authentication , swfn:encryption , swfn:cryptographic-hashing , swfn:message-authentication , swfn:key-management , swfn:key-derivation , swfn:key-establishment , swfn:signature-generation , swfn:signature-verification , swfn:software-signing , swfn:certificate-management , swfn:secrets-management , swfn:security-scanning , swfn:software-bill-of-materials , swfn:random-number-generation , swfn:identifier-generation ;
+  skos:prefLabel "보안 기능"@ko , "Security function"@en .
+
+swfn:authentication a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/authentication.yml> ;
+  skos:prefLabel "사용자 인증"@ko , "Authentication"@en .
+
+swfn:encryption a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/encryption.yml> ;
+  skos:prefLabel "암호화"@ko , "Encryption"@en .
+
+swfn:cryptographic-hashing a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  skos:altLabel "해싱"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/cryptographic-hashing.yml> ;
+  skos:prefLabel "암호학적 해시"@ko , "Cryptographic hashing"@en .
+
+swfn:message-authentication a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/message-authentication.yml> ;
+  skos:prefLabel "메시지 인증"@ko , "Message authentication"@en .
+
+swfn:key-management a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/key-management.yml> ;
+  skos:prefLabel "키 관리"@ko , "Key management"@en .
+
+swfn:key-derivation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/key-derivation.yml> ;
+  skos:prefLabel "키 유도"@ko , "Key derivation"@en .
+
+swfn:key-establishment a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  skos:altLabel "키 교환"@ko , "key exchange"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/key-establishment.yml> ;
+  skos:prefLabel "키 설정"@ko , "Key establishment"@en .
+
+swfn:signature-generation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/signature-generation.yml> ;
+  skos:prefLabel "서명 생성"@ko , "Signature generation"@en .
+
+swfn:signature-verification a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/signature-verification.yml> ;
+  skos:prefLabel "서명 검증"@ko , "Signature verification"@en .
+
+swfn:software-signing a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  skos:altLabel "코드 서명"@ko , "code signing"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/software-signing.yml> ;
+  skos:prefLabel "소프트웨어 서명"@ko , "Software signing"@en .
+
+swfn:certificate-management a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/certificate-management.yml> ;
+  skos:prefLabel "인증서 관리"@ko , "Certificate management"@en .
+
+swfn:secrets-management a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/secrets-management.yml> ;
+  skos:prefLabel "비밀 정보 관리"@ko , "Secrets management"@en .
+
+swfn:security-scanning a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  skos:altLabel "취약점 스캔"@ko , "vulnerability scanning"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/security-scanning.yml> ;
+  skos:prefLabel "보안 검사"@ko , "Security scanning"@en .
+
+swfn:software-bill-of-materials a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  skos:altLabel "SBOM"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/sbom.yml> ;
+  skos:prefLabel "소프트웨어 자재 명세"@ko , "Software bill of materials"@en .
+
+swfn:random-number-generation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/random-number-generation.yml> ;
+  skos:prefLabel "난수 생성"@ko , "Random number generation"@en .
+
+swfn:identifier-generation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:security-function ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/identifier-generation.yml> ;
+  skos:prefLabel "식별자 생성"@ko , "Identifier generation"@en .
+
+swfn:presentation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-function ;
+  skos:narrower swfn:gui-toolkit , swfn:text-user-interface , swfn:cli-building , swfn:terminal-styling , swfn:styling , swfn:templating , swfn:site-generation , swfn:typesetting , swfn:font-processing , swfn:map-rendering , swfn:text-processing , swfn:internationalization , swfn:date-and-time-handling ;
+  skos:prefLabel "화면·문서 표현 기능"@ko , "Presentation"@en .
+
+swfn:gui-toolkit a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/gui-toolkit.yml> ;
+  skos:prefLabel "GUI 도구 모음"@ko , "GUI toolkit"@en .
+
+swfn:text-user-interface a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  skos:altLabel "TUI"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/tui.yml> ;
+  skos:prefLabel "텍스트 사용자 인터페이스"@ko , "Text user interface"@en .
+
+swfn:cli-building a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/cli-building.yml> ;
+  skos:prefLabel "명령줄 도구 작성"@ko , "CLI building"@en .
+
+swfn:terminal-styling a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/terminal-styling.yml> ;
+  skos:prefLabel "터미널 꾸미기"@ko , "Terminal styling"@en .
+
+swfn:styling a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/styling.yml> ;
+  skos:prefLabel "화면 스타일링"@ko , "Styling"@en .
+
+swfn:templating a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  skos:altLabel "템플릿 엔진"@ko , "template engine"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/templating.yml> ;
+  skos:prefLabel "템플릿 처리"@ko , "Templating"@en .
+
+swfn:site-generation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  skos:altLabel "static site generation"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/site-generation.yml> ;
+  skos:prefLabel "정적 사이트 생성"@ko , "Site generation"@en .
+
+swfn:typesetting a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/typesetting.yml> ;
+  skos:prefLabel "조판"@ko , "Typesetting"@en .
+
+swfn:font-processing a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/font-processing.yml> ;
+  skos:prefLabel "글꼴 처리"@ko , "Font processing"@en .
+
+swfn:map-rendering a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/map-rendering.yml> ;
+  skos:prefLabel "지도 표시"@ko , "Map rendering"@en .
+
+swfn:text-processing a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/text-processing.yml> ;
+  skos:prefLabel "텍스트 처리"@ko , "Text processing"@en .
+
+swfn:internationalization a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  skos:altLabel "국제화"@ko , "i18n"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/internationalization.yml> ;
+  skos:prefLabel "다국어 지원"@ko , "Internationalization"@en .
+
+swfn:date-and-time-handling a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:presentation ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/function/date-time.yml> ;
+  skos:prefLabel "날짜·시간 처리"@ko , "Date and time handling"@en .
+
+swfn:software-role a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:topConceptOf swfn: ;
+  skos:narrower swfn:application-program , swfn:library-software , swfn:framework , swfn:plugin , swfn:software-development-kit , swfn:command-line-tool , swfn:server-software , swfn:online-service , swfn:database-system , swfn:operating-system-software , swfn:compiler , swfn:runtime , swfn:language-implementation , swfn:language-binding , swfn:native-extension , swfn:type-definitions , swfn:build-tool , swfn:package-manager , swfn:package-registry , swfn:testing-framework , swfn:debugger , swfn:editor , swfn:formatter , swfn:linter , swfn:emulator , swfn:orchestrator , swfn:protocol-implementation , swfn:reference-data , swfn:cryptographic-abstraction , swfn:cryptographic-implementation , swfn:cryptographic-provider ;
+  skos:altLabel "소프트웨어 유형"@ko ;
+  skos:scopeNote "소프트웨어가 어떤 모습으로 제공되는지"@ko ;
+  skos:prefLabel "소프트웨어 형태"@ko , "Software role"@en .
+
+swfn:application-program a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  skos:altLabel "애플리케이션"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/application.yml> ;
+  skos:prefLabel "응용 프로그램"@ko , "Application program"@en .
+
+swfn:library-software a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  skos:altLabel "software library"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/library.yml> ;
+  skos:prefLabel "라이브러리"@ko , "Library (software)"@en .
+
+swfn:framework a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  skos:altLabel "software framework"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/framework.yml> ;
+  skos:prefLabel "프레임워크"@ko , "Framework"@en .
+
+swfn:plugin a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  skos:altLabel "확장 기능"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/plugin.yml> ;
+  skos:prefLabel "플러그인"@ko , "Plugin"@en .
+
+swfn:software-development-kit a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  skos:altLabel "SDK"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/sdk.yml> ;
+  skos:prefLabel "소프트웨어 개발 키트"@ko , "Software development kit"@en .
+
+swfn:command-line-tool a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/cli-tool.yml> ;
+  skos:prefLabel "명령줄 도구"@ko , "Command-line tool"@en .
+
+swfn:server-software a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/server.yml> ;
+  skos:prefLabel "서버 소프트웨어"@ko , "Server software"@en .
+
+swfn:online-service a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/service.yml> ;
+  skos:prefLabel "온라인 서비스"@ko , "Online service"@en .
+
+swfn:database-system a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/database-system.yml> ;
+  skos:prefLabel "데이터베이스 시스템"@ko , "Database system"@en .
+
+swfn:operating-system-software a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/operating-system.yml> ;
+  skos:prefLabel "운영체제 소프트웨어"@ko , "Operating system software"@en .
+
+swfn:compiler a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/compiler.yml> ;
+  skos:prefLabel "컴파일러"@ko , "Compiler"@en .
+
+swfn:runtime a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  skos:altLabel "실행 환경"@ko , "runtime environment"@en ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/runtime.yml> ;
+  skos:prefLabel "런타임"@ko , "Runtime"@en .
+
+swfn:language-implementation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/language.yml> ;
+  skos:prefLabel "프로그래밍 언어 구현체"@ko , "Language implementation"@en .
+
+swfn:language-binding a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/language-binding.yml> ;
+  skos:prefLabel "언어 바인딩"@ko , "Language binding"@en .
+
+swfn:native-extension a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/native-extension.yml> ;
+  skos:prefLabel "네이티브 확장"@ko , "Native extension"@en .
+
+swfn:type-definitions a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/type-definitions.yml> ;
+  skos:prefLabel "타입 정의"@ko , "Type definitions"@en .
+
+swfn:build-tool a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/build-tool.yml> ;
+  skos:prefLabel "빌드 도구"@ko , "Build tool"@en .
+
+swfn:package-manager a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/package-manager.yml> ;
+  skos:prefLabel "패키지 관리자"@ko , "Package manager"@en .
+
+swfn:package-registry a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  skos:altLabel "패키지 레지스트리"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/registry.yml> ;
+  skos:prefLabel "패키지 저장소"@ko , "Package registry"@en .
+
+swfn:testing-framework a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  skos:altLabel "테스트 프레임워크"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/testing-framework.yml> ;
+  skos:prefLabel "시험 프레임워크"@ko , "Testing framework"@en .
+
+swfn:debugger a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/debugger.yml> ;
+  skos:prefLabel "디버거"@ko , "Debugger"@en .
+
+swfn:editor a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  skos:altLabel "에디터"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/editor.yml> ;
+  skos:prefLabel "편집기"@ko , "Editor"@en .
+
+swfn:formatter a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  skos:altLabel "포매터"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/formatter.yml> ;
+  skos:prefLabel "코드 정리 도구"@ko , "Formatter"@en .
+
+swfn:linter a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/linter.yml> ;
+  skos:prefLabel "린터"@ko , "Linter"@en .
+
+swfn:emulator a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/emulator.yml> ;
+  skos:prefLabel "에뮬레이터"@ko , "Emulator"@en .
+
+swfn:orchestrator a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/orchestrator.yml> ;
+  skos:prefLabel "오케스트레이터"@ko , "Orchestrator"@en .
+
+swfn:protocol-implementation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/protocol-implementation.yml> ;
+  skos:prefLabel "프로토콜 구현체"@ko , "Protocol implementation"@en .
+
+swfn:reference-data a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/reference-data.yml> ;
+  skos:prefLabel "기준 데이터"@ko , "Reference data"@en .
+
+swfn:cryptographic-abstraction a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/cryptographic-abstraction.yml> ;
+  skos:prefLabel "암호 추상화 계층"@ko , "Cryptographic abstraction"@en .
+
+swfn:cryptographic-implementation a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/cryptographic-implementation.yml> ;
+  skos:prefLabel "암호 구현체"@ko , "Cryptographic implementation"@en .
+
+swfn:cryptographic-provider a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-role ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/role/cryptographic-provider.yml> ;
+  skos:prefLabel "암호 제공자"@ko , "Cryptographic provider"@en .
+
+swfn:software-layer a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:topConceptOf swfn: ;
+  skos:narrower swfn:frontend , swfn:backend , swfn:full-stack , swfn:application-layer , swfn:middleware , swfn:data-layer , swfn:platform-layer , swfn:network-layer , swfn:operating-system-layer , swfn:infrastructure-layer , swfn:edge-layer , swfn:hardware-layer ;
+  skos:scopeNote "시스템 구조에서 소프트웨어가 놓이는 위치"@ko ;
+  skos:prefLabel "소프트웨어 계층"@ko , "Software layer"@en .
+
+swfn:frontend a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  skos:altLabel "프론트엔드"@ko ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/frontend.yml> ;
+  skos:prefLabel "프런트엔드"@ko , "Frontend"@en .
+
+swfn:backend a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/backend.yml> ;
+  skos:prefLabel "백엔드"@ko , "Backend"@en .
+
+swfn:full-stack a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/full-stack.yml> ;
+  skos:prefLabel "풀스택"@ko , "Full stack"@en .
+
+swfn:application-layer a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/application-layer.yml> ;
+  skos:prefLabel "응용 계층"@ko , "Application layer"@en .
+
+swfn:middleware a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/middleware.yml> ;
+  skos:prefLabel "미들웨어"@ko , "Middleware"@en .
+
+swfn:data-layer a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/data-layer.yml> ;
+  skos:prefLabel "데이터 계층"@ko , "Data layer"@en .
+
+swfn:platform-layer a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/platform.yml> ;
+  skos:prefLabel "플랫폼 계층"@ko , "Platform layer"@en .
+
+swfn:network-layer a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/network-layer.yml> ;
+  skos:prefLabel "네트워크 계층"@ko , "Network layer"@en .
+
+swfn:operating-system-layer a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/operating-system.yml> ;
+  skos:prefLabel "운영체제 계층"@ko , "Operating system layer"@en .
+
+swfn:infrastructure-layer a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/infrastructure.yml> ;
+  skos:prefLabel "인프라 계층"@ko , "Infrastructure layer"@en .
+
+swfn:edge-layer a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/edge.yml> ;
+  skos:prefLabel "엣지 계층"@ko , "Edge layer"@en .
+
+swfn:hardware-layer a skos:Concept ;
+  skos:inScheme swfn: ;
+  skos:broader swfn:software-layer ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy/blob/main/oss-taxonomy/layer/hardware.yml> ;
+  skos:prefLabel "하드웨어 계층"@ko , "Hardware layer"@en .

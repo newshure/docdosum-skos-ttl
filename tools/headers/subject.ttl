@@ -1,0 +1,18 @@
+# 학문·주제 분류 (Subjects) — SKOS ConceptScheme
+# 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/subject.txt 를 고친다)
+# 네임스페이스를 바꾸려면 아래 subject: 한 줄만 바꾼다.
+@prefix subject: <https://vocab.theknowledges.net/skos/subject/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+subject: a skos:ConceptScheme ;
+  skos:prefLabel "학문·주제 분류"@ko , "Subjects"@en ;
+  dct:title "학문·주제 분류"@ko , "Subjects"@en ;
+  dct:description "OpenAlex 의 영역·분야·하위분야(CC0)를 참고한 일반 주제 체계. 이름이 General 로 시작하는 총괄 하위분야 11개는 상위 분야와 같아 뺐고, 겹치는 하위분야 2쌍은 하나로 합쳤다. 한국어 이름은 새로 썼다. notation 은 OpenAlex 번호."@ko , "General subjects with reference to OpenAlex domains, fields and subfields (CC0). Eleven catch-all subfields named General are left out and two duplicate pairs are merged. Korean labels are new. Notations are OpenAlex numbers."@en ;
+  dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+  dct:created "__DATE__"^^xsd:date ;
+  owl:versionInfo "__VERSION__" ;
+  dct:source <https://openalex.org/> ;
+  dct:source <https://docs.openalex.org/api-entities/topics> .

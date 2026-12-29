@@ -1,0 +1,1714 @@
+# 산업 분류 (Industries) — SKOS ConceptScheme
+# 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/industry.txt 를 고친다)
+# 네임스페이스를 바꾸려면 아래 industry: 한 줄만 바꾼다.
+@prefix industry: <https://vocab.theknowledges.net/skos/industry/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+industry: a skos:ConceptScheme ;
+  skos:prefLabel "산업 분류"@ko , "Industries"@en ;
+  dct:title "산업 분류"@ko , "Industries"@en ;
+  dct:description "NACE Rev. 2.1 의 대분류(A~V)와 중분류 전체, 제조업의 소분류, 금융·보험업의 소분류·세분류. 출처: © European Union, Eurostat. 한국어 이름은 비공식 번역이고, 영어 이름은 대소문자를 고쳤으며 상위와 이름이 같은 항목은 뺐다. 번역과 수정의 책임은 만든 이에게 있고 유럽연합은 책임지지 않는다. notation 은 NACE 코드."@ko , "Sections and divisions of NACE Rev. 2.1, plus groups of manufacturing and groups and classes of finance and insurance. Source: © European Union, Eurostat. Korean labels are unofficial translations; the letter case of English section labels was changed and items identical to their parent were left out. Responsibility for the translation and the changes lies with the author of this file, not with the European Union. Notations are NACE codes."@en ;
+  dct:license <https://ec.europa.eu/eurostat/help/copyright-notice> ;
+  dct:created "2026-12-29"^^xsd:date ;
+  owl:versionInfo "0.1.0" ;
+  dct:source <http://data.europa.eu/ux2/nace2.1/nace2.1> ;
+  dct:source <https://ec.europa.eu/eurostat/web/nace> .
+
+industry: skos:hasTopConcept industry:na , industry:nb , industry:nc , industry:nd , industry:ne , industry:nf , industry:ng , industry:nh , industry:ni , industry:nj , industry:nk , industry:nl , industry:nm , industry:nn , industry:no , industry:np , industry:nq , industry:nr , industry:ns , industry:nt , industry:nu , industry:nv .
+
+industry:na a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n01 , industry:n02 , industry:n03 ;
+  skos:notation "A" ;
+  skos:altLabel "농림어업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/A> ;
+  skos:prefLabel "농업·임업·어업"@ko , "Agriculture, forestry and fishing"@en .
+
+industry:n01 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:na ;
+  skos:notation "01" ;
+  skos:altLabel "농업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/01> ;
+  skos:prefLabel "작물 재배·축산·수렵업"@ko , "Crop and animal production, hunting and related service activities"@en .
+
+industry:n02 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:na ;
+  skos:notation "02" ;
+  skos:altLabel "임업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/02> ;
+  skos:prefLabel "임업·벌목업"@ko , "Forestry and logging"@en .
+
+industry:n03 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:na ;
+  skos:notation "03" ;
+  skos:altLabel "수산업"@ko , "어업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/03> ;
+  skos:prefLabel "어업·양식업"@ko , "Fishing and aquaculture"@en .
+
+industry:nb a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n05 , industry:n06 , industry:n07 , industry:n08 , industry:n09 ;
+  skos:notation "B" ;
+  skos:altLabel "광업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/B> ;
+  skos:prefLabel "광업·채석업"@ko , "Mining and quarrying"@en .
+
+industry:n05 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nb ;
+  skos:notation "05" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/05> ;
+  skos:prefLabel "석탄 광업"@ko , "Mining of coal and lignite"@en .
+
+industry:n06 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nb ;
+  skos:notation "06" ;
+  skos:altLabel "석유 채굴업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/06> ;
+  skos:prefLabel "원유·천연가스 채굴업"@ko , "Extraction of crude petroleum and natural gas"@en .
+
+industry:n07 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nb ;
+  skos:notation "07" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/07> ;
+  skos:prefLabel "금속 광석 광업"@ko , "Mining of metal ores"@en .
+
+industry:n08 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nb ;
+  skos:notation "08" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/08> ;
+  skos:prefLabel "기타 광업·채석업"@ko , "Other mining and quarrying"@en .
+
+industry:n09 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nb ;
+  skos:notation "09" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/09> ;
+  skos:prefLabel "광업 지원 서비스업"@ko , "Mining support service activities"@en .
+
+industry:nc a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n10 , industry:n11 , industry:n12 , industry:n13 , industry:n14 , industry:n15 , industry:n16 , industry:n17 , industry:n18 , industry:n19 , industry:n20 , industry:n21 , industry:n22 , industry:n23 , industry:n24 , industry:n25 , industry:n26 , industry:n27 , industry:n28 , industry:n29 , industry:n30 , industry:n31 , industry:n32 , industry:n33 ;
+  skos:notation "C" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/C> ;
+  skos:prefLabel "제조업"@ko , "Manufacturing"@en .
+
+industry:n10 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n10-1 , industry:n10-2 , industry:n10-3 , industry:n10-4 , industry:n10-5 , industry:n10-6 , industry:n10-7 , industry:n10-8 , industry:n10-9 ;
+  skos:notation "10" ;
+  skos:altLabel "식품 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/10> ;
+  skos:prefLabel "식품 제조업"@ko , "Manufacture of food products"@en .
+
+industry:n10-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n10 ;
+  skos:notation "10.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/101> ;
+  skos:prefLabel "육류 가공업"@ko , "Processing and preserving of meat and production of meat products"@en .
+
+industry:n10-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n10 ;
+  skos:notation "10.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/102> ;
+  skos:prefLabel "수산물 가공업"@ko , "Processing and preserving of fish, crustaceans and molluscs"@en .
+
+industry:n10-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n10 ;
+  skos:notation "10.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/103> ;
+  skos:prefLabel "과일·채소 가공업"@ko , "Processing and preserving of fruit and vegetables"@en .
+
+industry:n10-4 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n10 ;
+  skos:notation "10.4" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/104> ;
+  skos:prefLabel "동식물성 유지 제조업"@ko , "Manufacture of vegetable and animal oils and fats"@en .
+
+industry:n10-5 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n10 ;
+  skos:notation "10.5" ;
+  skos:altLabel "유가공업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/105> ;
+  skos:prefLabel "유제품·식용 얼음 제조업"@ko , "Manufacture of dairy products and edible ice"@en .
+
+industry:n10-6 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n10 ;
+  skos:notation "10.6" ;
+  skos:altLabel "제분업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/106> ;
+  skos:prefLabel "곡물 가공품·전분 제조업"@ko , "Manufacture of grain mill products, starches and starch products"@en .
+
+industry:n10-7 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n10 ;
+  skos:notation "10.7" ;
+  skos:altLabel "제빵업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/107> ;
+  skos:prefLabel "빵·면류 제조업"@ko , "Manufacture of bakery and farinaceous products"@en .
+
+industry:n10-8 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n10 ;
+  skos:notation "10.8" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/108> ;
+  skos:prefLabel "그 밖의 식품 제조업"@ko , "Manufacture of other food products"@en .
+
+industry:n10-9 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n10 ;
+  skos:notation "10.9" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/109> ;
+  skos:prefLabel "동물 사료 제조업"@ko , "Manufacture of prepared animal feeds"@en .
+
+industry:n11 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:notation "11" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/11> ;
+  skos:prefLabel "음료 제조업"@ko , "Manufacture of beverages"@en .
+
+industry:n12 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:notation "12" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/12> ;
+  skos:prefLabel "담배 제조업"@ko , "Manufacture of tobacco products"@en .
+
+industry:n13 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n13-1 , industry:n13-2 , industry:n13-3 , industry:n13-9 ;
+  skos:notation "13" ;
+  skos:altLabel "섬유 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/13> ;
+  skos:prefLabel "섬유 제조업"@ko , "Manufacture of textiles"@en .
+
+industry:n13-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n13 ;
+  skos:notation "13.1" ;
+  skos:altLabel "방적업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/131> ;
+  skos:prefLabel "섬유 방적업"@ko , "Preparation and spinning of textile fibres"@en .
+
+industry:n13-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n13 ;
+  skos:notation "13.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/132> ;
+  skos:prefLabel "직물 직조업"@ko , "Weaving of textiles"@en .
+
+industry:n13-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n13 ;
+  skos:notation "13.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/133> ;
+  skos:prefLabel "섬유 염색·가공업"@ko , "Finishing of textiles"@en .
+
+industry:n13-9 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n13 ;
+  skos:notation "13.9" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/139> ;
+  skos:prefLabel "기타 섬유제품 제조업"@ko , "Manufacture of other textiles"@en .
+
+industry:n14 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n14-1 , industry:n14-2 ;
+  skos:notation "14" ;
+  skos:altLabel "의류 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/14> ;
+  skos:prefLabel "의류 제조업"@ko , "Manufacture of wearing apparel"@en .
+
+industry:n14-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n14 ;
+  skos:notation "14.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/141> ;
+  skos:prefLabel "편직 의류 제조업"@ko , "Manufacture of knitted and crocheted apparel"@en .
+
+industry:n14-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n14 ;
+  skos:notation "14.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/142> ;
+  skos:prefLabel "기타 의류·장신구 제조업"@ko , "Manufacture of other wearing apparel and accessories"@en .
+
+industry:n15 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n15-1 , industry:n15-2 ;
+  skos:notation "15" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/15> ;
+  skos:prefLabel "가죽·신발 제조업"@ko , "Manufacture of leather and related products of other materials"@en .
+
+industry:n15-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n15 ;
+  skos:notation "15.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/151> ;
+  skos:prefLabel "가죽 가공·가방 제조업"@ko , "Tanning, dyeing, dressing of leather and fur; manufacture of luggage, handbags, saddlery and harness"@en .
+
+industry:n15-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n15 ;
+  skos:notation "15.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/152> ;
+  skos:prefLabel "신발 제조업"@ko , "Manufacture of footwear"@en .
+
+industry:n16 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n16-1 , industry:n16-2 ;
+  skos:notation "16" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/16> ;
+  skos:prefLabel "목재·목제품 제조업"@ko , "Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials"@en .
+
+industry:n16-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n16 ;
+  skos:notation "16.1" ;
+  skos:altLabel "제재업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/161> ;
+  skos:prefLabel "제재업·목재 가공업"@ko , "Sawmilling and planing of wood; processing and finishing of wood"@en .
+
+industry:n16-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n16 ;
+  skos:notation "16.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/162> ;
+  skos:prefLabel "목재·코르크 제품 제조업"@ko , "Manufacture of products of wood, cork, straw and plaiting materials"@en .
+
+industry:n17 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n17-1 , industry:n17-2 ;
+  skos:notation "17" ;
+  skos:altLabel "제지업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/17> ;
+  skos:prefLabel "종이·종이제품 제조업"@ko , "Manufacture of paper and paper products"@en .
+
+industry:n17-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n17 ;
+  skos:notation "17.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/171> ;
+  skos:prefLabel "펄프·종이·판지 제조업"@ko , "Manufacture of pulp, paper and paperboard"@en .
+
+industry:n17-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n17 ;
+  skos:notation "17.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/172> ;
+  skos:prefLabel "종이 가공품 제조업"@ko , "Manufacture of articles of paper and paperboard"@en .
+
+industry:n18 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n18-1 , industry:n18-2 ;
+  skos:notation "18" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/18> ;
+  skos:prefLabel "인쇄·기록매체 복제업"@ko , "Printing and reproduction of recorded media"@en .
+
+industry:n18-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n18 ;
+  skos:notation "18.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/181> ;
+  skos:prefLabel "인쇄업"@ko , "Printing and service activities related to printing"@en .
+
+industry:n18-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n18 ;
+  skos:notation "18.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/182> ;
+  skos:prefLabel "기록매체 복제업"@ko , "Reproduction of recorded media"@en .
+
+industry:n19 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n19-1 , industry:n19-2 ;
+  skos:notation "19" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/19> ;
+  skos:prefLabel "코크스·석유정제품 제조업"@ko , "Manufacture of coke and refined petroleum products"@en .
+
+industry:n19-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n19 ;
+  skos:notation "19.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/191> ;
+  skos:prefLabel "코크스 제조업"@ko , "Manufacture of coke oven products"@en .
+
+industry:n19-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n19 ;
+  skos:notation "19.2" ;
+  skos:altLabel "정유업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/192> ;
+  skos:prefLabel "석유 정제업"@ko , "Manufacture of refined petroleum products and fossil fuel products"@en .
+
+industry:n20 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n20-1 , industry:n20-2 , industry:n20-3 , industry:n20-4 , industry:n20-5 , industry:n20-6 ;
+  skos:notation "20" ;
+  skos:altLabel "화학 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/20> ;
+  skos:prefLabel "화학물질·화학제품 제조업"@ko , "Manufacture of chemicals and chemical products"@en .
+
+industry:n20-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n20 ;
+  skos:notation "20.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/201> ;
+  skos:prefLabel "기초 화학물질 제조업"@ko , "Manufacture of basic chemicals, fertilisers and nitrogen compounds, plastics and synthetic rubber in primary forms"@en .
+
+industry:n20-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n20 ;
+  skos:notation "20.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/202> ;
+  skos:prefLabel "농약·살균제 제조업"@ko , "Manufacture of pesticides, disinfectants and other agrochemical products"@en .
+
+industry:n20-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n20 ;
+  skos:notation "20.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/203> ;
+  skos:prefLabel "도료·인쇄잉크 제조업"@ko , "Manufacture of paints, varnishes and similar coatings, printing ink and mastics"@en .
+
+industry:n20-4 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n20 ;
+  skos:notation "20.4" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/204> ;
+  skos:prefLabel "세제·세정제 제조업"@ko , "Manufacture of washing, cleaning and polishing preparations"@en .
+
+industry:n20-5 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n20 ;
+  skos:notation "20.5" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/205> ;
+  skos:prefLabel "기타 화학제품 제조업"@ko , "Manufacture of other chemical products"@en .
+
+industry:n20-6 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n20 ;
+  skos:notation "20.6" ;
+  skos:altLabel "화학섬유 제조업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/206> ;
+  skos:prefLabel "인조섬유 제조업"@ko , "Manufacture of man-made fibres"@en .
+
+industry:n21 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n21-1 , industry:n21-2 ;
+  skos:notation "21" ;
+  skos:altLabel "제약 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/21> ;
+  skos:prefLabel "의약품 제조업"@ko , "Manufacture of basic pharmaceutical products and pharmaceutical preparations"@en .
+
+industry:n21-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n21 ;
+  skos:notation "21.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/211> ;
+  skos:prefLabel "원료의약품 제조업"@ko , "Manufacture of basic pharmaceutical products"@en .
+
+industry:n21-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n21 ;
+  skos:notation "21.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/212> ;
+  skos:prefLabel "완제의약품 제조업"@ko , "Manufacture of pharmaceutical preparations"@en .
+
+industry:n22 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n22-1 , industry:n22-2 ;
+  skos:notation "22" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/22> ;
+  skos:prefLabel "고무·플라스틱제품 제조업"@ko , "Manufacture of rubber and plastic products"@en .
+
+industry:n22-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n22 ;
+  skos:notation "22.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/221> ;
+  skos:prefLabel "고무제품 제조업"@ko , "Manufacture of rubber products"@en .
+
+industry:n22-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n22 ;
+  skos:notation "22.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/222> ;
+  skos:prefLabel "플라스틱제품 제조업"@ko , "Manufacture of plastic products"@en .
+
+industry:n23 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n23-1 , industry:n23-2 , industry:n23-3 , industry:n23-4 , industry:n23-5 , industry:n23-6 , industry:n23-7 , industry:n23-9 ;
+  skos:notation "23" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/23> ;
+  skos:prefLabel "비금속 광물제품 제조업"@ko , "Manufacture of other non-metallic mineral products"@en .
+
+industry:n23-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n23 ;
+  skos:notation "23.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/231> ;
+  skos:prefLabel "유리·유리제품 제조업"@ko , "Manufacture of glass and glass products"@en .
+
+industry:n23-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n23 ;
+  skos:notation "23.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/232> ;
+  skos:prefLabel "내화물 제조업"@ko , "Manufacture of refractory products"@en .
+
+industry:n23-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n23 ;
+  skos:notation "23.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/233> ;
+  skos:prefLabel "점토 건축자재 제조업"@ko , "Manufacture of clay building materials"@en .
+
+industry:n23-4 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n23 ;
+  skos:notation "23.4" ;
+  skos:altLabel "도자기 제조업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/234> ;
+  skos:prefLabel "도자기·세라믹 제조업"@ko , "Manufacture of other porcelain and ceramic products"@en .
+
+industry:n23-5 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n23 ;
+  skos:notation "23.5" ;
+  skos:altLabel "시멘트 제조업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/235> ;
+  skos:prefLabel "시멘트·석회·석고 제조업"@ko , "Manufacture of cement, lime and plaster"@en .
+
+industry:n23-6 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n23 ;
+  skos:notation "23.6" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/236> ;
+  skos:prefLabel "콘크리트·시멘트 제품 제조업"@ko , "Manufacture of articles of concrete, cement and plaster"@en .
+
+industry:n23-7 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n23 ;
+  skos:notation "23.7" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/237> ;
+  skos:prefLabel "석재 가공업"@ko , "Cutting, shaping and finishing of stone"@en .
+
+industry:n23-9 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n23 ;
+  skos:notation "23.9" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/239> ;
+  skos:prefLabel "연마재·기타 비금속 광물제품 제조업"@ko , "Manufacture of abrasive products and non-metallic mineral products n.e.c."@en .
+
+industry:n24 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n24-1 , industry:n24-2 , industry:n24-3 , industry:n24-4 , industry:n24-5 ;
+  skos:notation "24" ;
+  skos:altLabel "금속 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/24> ;
+  skos:prefLabel "1차 금속 제조업"@ko , "Manufacture of basic metals"@en .
+
+industry:n24-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n24 ;
+  skos:notation "24.1" ;
+  skos:altLabel "제철업"@ko , "철강 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/241> ;
+  skos:prefLabel "철강 제조업"@ko , "Manufacture of basic iron and steel and of ferro-alloys"@en .
+
+industry:n24-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n24 ;
+  skos:notation "24.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/242> ;
+  skos:prefLabel "강관 제조업"@ko , "Manufacture of tubes, pipes, hollow profiles and related fittings, of steel"@en .
+
+industry:n24-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n24 ;
+  skos:notation "24.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/243> ;
+  skos:prefLabel "철강 1차 가공제품 제조업"@ko , "Manufacture of other products of first processing of steel"@en .
+
+industry:n24-4 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n24 ;
+  skos:notation "24.4" ;
+  skos:altLabel "비철금속 제조업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/244> ;
+  skos:prefLabel "귀금속·비철금속 제조업"@ko , "Manufacture of basic precious and other non-ferrous metals"@en .
+
+industry:n24-5 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n24 ;
+  skos:notation "24.5" ;
+  skos:altLabel "주조업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/245> ;
+  skos:prefLabel "금속 주조업"@ko , "Casting of metals"@en .
+
+industry:n25 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n25-1 , industry:n25-2 , industry:n25-3 , industry:n25-4 , industry:n25-5 , industry:n25-6 , industry:n25-9 ;
+  skos:notation "25" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/25> ;
+  skos:prefLabel "금속가공제품 제조업"@ko , "Manufacture of fabricated metal products, except machinery and equipment"@en .
+
+industry:n25-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n25 ;
+  skos:notation "25.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/251> ;
+  skos:prefLabel "구조용 금속제품 제조업"@ko , "Manufacture of structural metal products"@en .
+
+industry:n25-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n25 ;
+  skos:notation "25.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/252> ;
+  skos:prefLabel "금속 탱크·용기 제조업"@ko , "Manufacture of tanks, reservoirs and containers of metal"@en .
+
+industry:n25-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n25 ;
+  skos:notation "25.3" ;
+  skos:altLabel "방위산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/253> ;
+  skos:prefLabel "무기·탄약 제조업"@ko , "Manufacture of weapons and ammunition"@en .
+
+industry:n25-4 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n25 ;
+  skos:notation "25.4" ;
+  skos:altLabel "단조업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/254> ;
+  skos:prefLabel "금속 단조·분말야금업"@ko , "Forging and shaping metal and powder metallurgy"@en .
+
+industry:n25-5 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n25 ;
+  skos:notation "25.5" ;
+  skos:altLabel "도금업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/255> ;
+  skos:prefLabel "금속 처리·절삭가공업"@ko , "Treatment and coating of metals; machining"@en .
+
+industry:n25-6 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n25 ;
+  skos:notation "25.6" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/256> ;
+  skos:prefLabel "날붙이·공구·철물 제조업"@ko , "Manufacture of cutlery, tools and general hardware"@en .
+
+industry:n25-9 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n25 ;
+  skos:notation "25.9" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/259> ;
+  skos:prefLabel "기타 금속가공제품 제조업"@ko , "Manufacture of other fabricated metal products"@en .
+
+industry:n26 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n26-1 , industry:n26-2 , industry:n26-3 , industry:n26-4 , industry:n26-5 , industry:n26-6 , industry:n26-7 ;
+  skos:notation "26" ;
+  skos:altLabel "전자 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/26> ;
+  skos:prefLabel "컴퓨터·전자·광학제품 제조업"@ko , "Manufacture of computer, electronic and optical products"@en .
+
+industry:n26-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n26 ;
+  skos:notation "26.1" ;
+  skos:altLabel "반도체 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/261> ;
+  skos:prefLabel "전자부품·기판 제조업"@ko , "Manufacture of electronic components and boards"@en .
+
+industry:n26-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n26 ;
+  skos:notation "26.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/262> ;
+  skos:prefLabel "컴퓨터·주변장치 제조업"@ko , "Manufacture of computers and peripheral equipment"@en .
+
+industry:n26-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n26 ;
+  skos:notation "26.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/263> ;
+  skos:prefLabel "통신장비 제조업"@ko , "Manufacture of communication equipment"@en .
+
+industry:n26-4 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n26 ;
+  skos:notation "26.4" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/264> ;
+  skos:prefLabel "가전 전자제품 제조업"@ko , "Manufacture of consumer electronics"@en .
+
+industry:n26-5 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n26 ;
+  skos:notation "26.5" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/265> ;
+  skos:prefLabel "측정·시험기기·시계 제조업"@ko , "Manufacture of measuring testing instruments, clocks and watches"@en .
+
+industry:n26-6 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n26 ;
+  skos:notation "26.6" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/266> ;
+  skos:prefLabel "방사선·전기식 의료기기 제조업"@ko , "Manufacture of irradiation, electromedical and electrotherapeutic equipment"@en .
+
+industry:n26-7 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n26 ;
+  skos:notation "26.7" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/267> ;
+  skos:prefLabel "광학기기·기록매체 제조업"@ko , "Manufacture of optical instruments, magnetic and optical media and photographic equipment"@en .
+
+industry:n27 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n27-1 , industry:n27-2 , industry:n27-3 , industry:n27-4 , industry:n27-5 , industry:n27-9 ;
+  skos:notation "27" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/27> ;
+  skos:prefLabel "전기장비 제조업"@ko , "Manufacture of electrical equipment"@en .
+
+industry:n27-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n27 ;
+  skos:notation "27.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/271> ;
+  skos:prefLabel "전동기·발전기·변압기 제조업"@ko , "Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus"@en .
+
+industry:n27-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n27 ;
+  skos:notation "27.2" ;
+  skos:altLabel "배터리 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/272> ;
+  skos:prefLabel "전지 제조업"@ko , "Manufacture of batteries and accumulators"@en .
+
+industry:n27-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n27 ;
+  skos:notation "27.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/273> ;
+  skos:prefLabel "전선·배선기구 제조업"@ko , "Manufacture of wiring and wiring devices"@en .
+
+industry:n27-4 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n27 ;
+  skos:notation "27.4" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/274> ;
+  skos:prefLabel "조명기구 제조업"@ko , "Manufacture of lighting equipment"@en .
+
+industry:n27-5 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n27 ;
+  skos:notation "27.5" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/275> ;
+  skos:prefLabel "가정용 전기기기 제조업"@ko , "Manufacture of domestic appliances"@en .
+
+industry:n27-9 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n27 ;
+  skos:notation "27.9" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/279> ;
+  skos:prefLabel "기타 전기장비 제조업"@ko , "Manufacture of other electrical equipment"@en .
+
+industry:n28 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n28-1 , industry:n28-2 , industry:n28-3 , industry:n28-4 , industry:n28-9 ;
+  skos:notation "28" ;
+  skos:altLabel "기계 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/28> ;
+  skos:prefLabel "기계·장비 제조업"@ko , "Manufacture of machinery and equipment n.e.c."@en .
+
+industry:n28-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n28 ;
+  skos:notation "28.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/281> ;
+  skos:prefLabel "일반 목적용 기계 제조업"@ko , "Manufacture of general-purpose machinery"@en .
+
+industry:n28-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n28 ;
+  skos:notation "28.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/282> ;
+  skos:prefLabel "기타 일반 목적용 기계 제조업"@ko , "Manufacture of other general-purpose machinery"@en .
+
+industry:n28-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n28 ;
+  skos:notation "28.3" ;
+  skos:altLabel "농기계 제조업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/283> ;
+  skos:prefLabel "농업·임업용 기계 제조업"@ko , "Manufacture of agricultural and forestry machinery"@en .
+
+industry:n28-4 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n28 ;
+  skos:notation "28.4" ;
+  skos:altLabel "공작기계 제조업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/284> ;
+  skos:prefLabel "금속 성형기계·공작기계 제조업"@ko , "Manufacture of metal forming machinery and machine tools"@en .
+
+industry:n28-9 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n28 ;
+  skos:notation "28.9" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/289> ;
+  skos:prefLabel "기타 특수 목적용 기계 제조업"@ko , "Manufacture of other special-purpose machinery"@en .
+
+industry:n29 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n29-1 , industry:n29-2 , industry:n29-3 ;
+  skos:notation "29" ;
+  skos:altLabel "자동차 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/29> ;
+  skos:prefLabel "자동차·트레일러 제조업"@ko , "Manufacture of motor vehicles, trailers and semi-trailers"@en .
+
+industry:n29-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n29 ;
+  skos:notation "29.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/291> ;
+  skos:prefLabel "자동차 완성차 제조업"@ko , "Manufacture of motor vehicles"@en .
+
+industry:n29-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n29 ;
+  skos:notation "29.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/292> ;
+  skos:prefLabel "차체·트레일러 제조업"@ko , "Manufacture of bodies and coachwork for motor vehicles; manufacture of trailers and semi-trailers"@en .
+
+industry:n29-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n29 ;
+  skos:notation "29.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/293> ;
+  skos:prefLabel "자동차 부품 제조업"@ko , "Manufacture of motor vehicle parts and accessories"@en .
+
+industry:n30 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n30-1 , industry:n30-2 , industry:n30-3 , industry:n30-4 , industry:n30-9 ;
+  skos:notation "30" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/30> ;
+  skos:prefLabel "기타 운송장비 제조업"@ko , "Manufacture of other transport equipment"@en .
+
+industry:n30-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n30 ;
+  skos:notation "30.1" ;
+  skos:altLabel "조선업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/301> ;
+  skos:prefLabel "선박 건조업"@ko , "Building of ships and boats"@en .
+
+industry:n30-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n30 ;
+  skos:notation "30.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/302> ;
+  skos:prefLabel "철도차량 제조업"@ko , "Manufacture of railway locomotives and rolling stock"@en .
+
+industry:n30-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n30 ;
+  skos:notation "30.3" ;
+  skos:altLabel "항공우주 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/303> ;
+  skos:prefLabel "항공기·우주선 제조업"@ko , "Manufacture of air and spacecraft and related machinery"@en .
+
+industry:n30-4 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n30 ;
+  skos:notation "30.4" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/304> ;
+  skos:prefLabel "군용 전투차량 제조업"@ko , "Manufacture of military fighting vehicles"@en .
+
+industry:n30-9 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n30 ;
+  skos:notation "30.9" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/309> ;
+  skos:prefLabel "그 밖의 운송장비 제조업"@ko , "Manufacture of transport equipment n.e.c."@en .
+
+industry:n31 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:notation "31" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/31> ;
+  skos:prefLabel "가구 제조업"@ko , "Manufacture of furniture"@en .
+
+industry:n32 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n32-1 , industry:n32-2 , industry:n32-3 , industry:n32-4 , industry:n32-5 , industry:n32-9 ;
+  skos:notation "32" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/32> ;
+  skos:prefLabel "기타 제조업"@ko , "Other manufacturing"@en .
+
+industry:n32-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n32 ;
+  skos:notation "32.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/321> ;
+  skos:prefLabel "귀금속 장신구 제조업"@ko , "Manufacture of jewellery, bijouterie and related articles"@en .
+
+industry:n32-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n32 ;
+  skos:notation "32.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/322> ;
+  skos:prefLabel "악기 제조업"@ko , "Manufacture of musical instruments"@en .
+
+industry:n32-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n32 ;
+  skos:notation "32.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/323> ;
+  skos:prefLabel "운동용품 제조업"@ko , "Manufacture of sports goods"@en .
+
+industry:n32-4 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n32 ;
+  skos:notation "32.4" ;
+  skos:altLabel "완구 제조업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/324> ;
+  skos:prefLabel "게임용품·완구 제조업"@ko , "Manufacture of games and toys"@en .
+
+industry:n32-5 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n32 ;
+  skos:notation "32.5" ;
+  skos:altLabel "의료기기 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/325> ;
+  skos:prefLabel "의료·치과용 기구 제조업"@ko , "Manufacture of medical and dental instruments and supplies"@en .
+
+industry:n32-9 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n32 ;
+  skos:notation "32.9" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/329> ;
+  skos:prefLabel "그 밖의 제조업"@ko , "Manufacturing n.e.c."@en .
+
+industry:n33 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nc ;
+  skos:narrower industry:n33-1 , industry:n33-2 ;
+  skos:notation "33" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/33> ;
+  skos:prefLabel "산업용 기계·장비 수리·설치업"@ko , "Repair, maintenance and installation of machinery and equipment"@en .
+
+industry:n33-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n33 ;
+  skos:notation "33.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/331> ;
+  skos:prefLabel "산업용 기계·장비 수리업"@ko , "Repair and maintenance of fabricated metal products, machinery and equipment"@en .
+
+industry:n33-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n33 ;
+  skos:notation "33.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/332> ;
+  skos:prefLabel "산업용 기계·장비 설치업"@ko , "Installation of industrial machinery and equipment"@en .
+
+industry:nd a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n35 ;
+  skos:notation "D" ;
+  skos:altLabel "에너지 공급업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/D> ;
+  skos:prefLabel "전기·가스·증기 공급업"@ko , "Electricity, gas, steam and air conditioning supply"@en .
+
+industry:n35 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nd ;
+  skos:notation "35" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/35> ;
+  skos:prefLabel "전기·가스·증기·냉난방 공급업"@ko , "Electricity, gas, steam and air conditioning supply"@en .
+
+industry:ne a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n36 , industry:n37 , industry:n38 , industry:n39 ;
+  skos:notation "E" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/E> ;
+  skos:prefLabel "수도·하수·폐기물 처리업"@ko , "Water supply; sewerage, waste management and remediation activities"@en .
+
+industry:n36 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ne ;
+  skos:notation "36" ;
+  skos:altLabel "상수도업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/36> ;
+  skos:prefLabel "수도업"@ko , "Water collection, treatment and supply"@en .
+
+industry:n37 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ne ;
+  skos:notation "37" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/37> ;
+  skos:prefLabel "하수 처리업"@ko , "Sewerage"@en .
+
+industry:n38 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ne ;
+  skos:notation "38" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/38> ;
+  skos:prefLabel "폐기물 수거·처리업"@ko , "Waste collection, recovery and disposal activities"@en .
+
+industry:n39 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ne ;
+  skos:notation "39" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/39> ;
+  skos:prefLabel "환경 복원업"@ko , "Remediation activities and other waste management service activities"@en .
+
+industry:nf a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n41 , industry:n42 , industry:n43 ;
+  skos:notation "F" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/F> ;
+  skos:prefLabel "건설업"@ko , "Construction"@en .
+
+industry:n41 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nf ;
+  skos:notation "41" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/41> ;
+  skos:prefLabel "건물 건설업"@ko , "Construction of residential and non-residential buildings"@en .
+
+industry:n42 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nf ;
+  skos:notation "42" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/42> ;
+  skos:prefLabel "토목 건설업"@ko , "Civil engineering"@en .
+
+industry:n43 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nf ;
+  skos:notation "43" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/43> ;
+  skos:prefLabel "전문 건설업"@ko , "Specialised construction activities"@en .
+
+industry:ng a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n46 , industry:n47 ;
+  skos:notation "G" ;
+  skos:altLabel "유통업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/G> ;
+  skos:prefLabel "도매·소매업"@ko , "Wholesale and retail trade"@en .
+
+industry:n46 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ng ;
+  skos:notation "46" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/46> ;
+  skos:prefLabel "도매업"@ko , "Wholesale trade"@en .
+
+industry:n47 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ng ;
+  skos:notation "47" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/47> ;
+  skos:prefLabel "소매업"@ko , "Retail trade"@en .
+
+industry:nh a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n49 , industry:n50 , industry:n51 , industry:n52 , industry:n53 ;
+  skos:notation "H" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/H> ;
+  skos:prefLabel "운송·보관업"@ko , "Transportation and storage"@en .
+
+industry:n49 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nh ;
+  skos:notation "49" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/49> ;
+  skos:prefLabel "육상·파이프라인 운송업"@ko , "Land transport and transport via pipelines"@en .
+
+industry:n50 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nh ;
+  skos:notation "50" ;
+  skos:altLabel "해운업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/50> ;
+  skos:prefLabel "수상 운송업"@ko , "Water transport"@en .
+
+industry:n51 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nh ;
+  skos:notation "51" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/51> ;
+  skos:prefLabel "항공 운송업"@ko , "Air transport"@en .
+
+industry:n52 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nh ;
+  skos:notation "52" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/52> ;
+  skos:prefLabel "창고·운송 지원업"@ko , "Warehousing, storage and support activities for transportation"@en .
+
+industry:n53 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nh ;
+  skos:notation "53" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/53> ;
+  skos:prefLabel "우편·택배업"@ko , "Postal and courier activities"@en .
+
+industry:ni a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n55 , industry:n56 ;
+  skos:notation "I" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/I> ;
+  skos:prefLabel "숙박·음식점업"@ko , "Accommodation and food service activities"@en .
+
+industry:n55 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ni ;
+  skos:notation "55" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/55> ;
+  skos:prefLabel "숙박업"@ko , "Accommodation"@en .
+
+industry:n56 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ni ;
+  skos:notation "56" ;
+  skos:altLabel "외식업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/56> ;
+  skos:prefLabel "음식점·주점업"@ko , "Food and beverage service activities"@en .
+
+industry:nj a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n58 , industry:n59 , industry:n60 ;
+  skos:notation "J" ;
+  skos:altLabel "콘텐츠 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/J> ;
+  skos:prefLabel "출판·방송·콘텐츠업"@ko , "Publishing, broadcasting, and content production and distribution activities"@en .
+
+industry:n58 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nj ;
+  skos:notation "58" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/58> ;
+  skos:prefLabel "출판업"@ko , "Publishing activities"@en .
+
+industry:n59 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nj ;
+  skos:notation "59" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/59> ;
+  skos:prefLabel "영상·음악 제작업"@ko , "Motion picture, video and television programme production, sound recording and music publishing activities"@en .
+
+industry:n60 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nj ;
+  skos:notation "60" ;
+  skos:altLabel "방송업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/60> ;
+  skos:prefLabel "방송·뉴스 제공업"@ko , "Programming, broadcasting, news agency and other content distribution activities"@en .
+
+industry:nk a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n61 , industry:n62 , industry:n63 ;
+  skos:notation "K" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/K> ;
+  skos:prefLabel "통신·정보기술 서비스업"@ko , "Telecommunication, computer programming, consulting, computing infrastructure and other information service activities"@en .
+
+industry:n61 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nk ;
+  skos:notation "61" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/61> ;
+  skos:prefLabel "통신업"@ko , "Telecommunication"@en .
+
+industry:n62 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nk ;
+  skos:notation "62" ;
+  skos:altLabel "IT 서비스업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/62> ;
+  skos:prefLabel "컴퓨터 프로그래밍·자문업"@ko , "Computer programming, consultancy and related activities"@en .
+
+industry:n63 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nk ;
+  skos:notation "63" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/63> ;
+  skos:prefLabel "컴퓨팅 인프라·정보 서비스업"@ko , "Computing infrastructure, data processing, hosting and other information service activities"@en .
+
+industry:nl a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n64 , industry:n65 , industry:n66 ;
+  skos:notation "L" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/L> ;
+  skos:prefLabel "금융·보험업"@ko , "Financial and insurance activities"@en .
+
+industry:n64 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nl ;
+  skos:narrower industry:n64-1 , industry:n64-2 , industry:n64-3 , industry:n64-9 ;
+  skos:notation "64" ;
+  skos:altLabel "금융업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/64> ;
+  skos:prefLabel "금융 서비스업"@ko , "Financial service activities, except insurance and pension funding"@en .
+
+industry:n64-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64 ;
+  skos:narrower industry:n64-11 , industry:n64-19 ;
+  skos:notation "64.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/641> ;
+  skos:prefLabel "통화 중개업"@ko , "Monetary intermediation"@en .
+
+industry:n64-11 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64-1 ;
+  skos:notation "64.11" ;
+  skos:altLabel "중앙은행"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6411> ;
+  skos:prefLabel "중앙은행업"@ko , "Central banking"@en .
+
+industry:n64-19 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64-1 ;
+  skos:notation "64.19" ;
+  skos:altLabel "예금 취급 기관"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6419> ;
+  skos:prefLabel "은행업"@ko , "Other monetary intermediation"@en .
+
+industry:n64-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64 ;
+  skos:narrower industry:n64-21 , industry:n64-22 ;
+  skos:notation "64.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/642> ;
+  skos:prefLabel "지주회사·자금조달 기구"@ko , "Activities of holding companies and financing conduits"@en .
+
+industry:n64-21 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64-2 ;
+  skos:notation "64.21" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6421> ;
+  skos:prefLabel "금융 지주회사업"@ko , "Activities of holding companies"@en .
+
+industry:n64-22 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64-2 ;
+  skos:notation "64.22" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6422> ;
+  skos:prefLabel "자금조달 기구업"@ko , "Activities of financing conduits"@en .
+
+industry:n64-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64 ;
+  skos:narrower industry:n64-31 , industry:n64-32 ;
+  skos:notation "64.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/643> ;
+  skos:prefLabel "신탁·펀드업"@ko , "Activities of trusts, funds and similar financial entities"@en .
+
+industry:n64-31 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64-3 ;
+  skos:notation "64.31" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6431> ;
+  skos:prefLabel "투자펀드업"@ko , "Activities of money market and non-money market investments funds"@en .
+
+industry:n64-32 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64-3 ;
+  skos:notation "64.32" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6432> ;
+  skos:prefLabel "신탁·재산 관리 계정업"@ko , "Activities of trust, estate and agency accounts"@en .
+
+industry:n64-9 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64 ;
+  skos:narrower industry:n64-91 , industry:n64-92 , industry:n64-99 ;
+  skos:notation "64.9" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/649> ;
+  skos:prefLabel "기타 금융 서비스업"@ko , "Other financial service activities, except insurance and pension funding"@en .
+
+industry:n64-91 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64-9 ;
+  skos:notation "64.91" ;
+  skos:altLabel "리스 금융"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6491> ;
+  skos:prefLabel "금융 리스업"@ko , "Financial leasing"@en .
+
+industry:n64-92 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64-9 ;
+  skos:notation "64.92" ;
+  skos:altLabel "여신전문금융업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6492> ;
+  skos:prefLabel "기타 여신업"@ko , "Other credit granting"@en .
+
+industry:n64-99 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n64-9 ;
+  skos:notation "64.99" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6499> ;
+  skos:prefLabel "그 밖의 금융 서비스업"@ko , "Other financial service activities, except insurance and pension funding n.e.c."@en .
+
+industry:n65 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nl ;
+  skos:narrower industry:n65-1 , industry:n65-2 , industry:n65-3 ;
+  skos:notation "65" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/65> ;
+  skos:prefLabel "보험·연금업"@ko , "Insurance, reinsurance and pension funding, except compulsory social security"@en .
+
+industry:n65-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n65 ;
+  skos:narrower industry:n65-11 , industry:n65-12 ;
+  skos:notation "65.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/651> ;
+  skos:prefLabel "보험업"@ko , "Insurance"@en .
+
+industry:n65-11 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n65-1 ;
+  skos:notation "65.11" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6511> ;
+  skos:prefLabel "생명보험업"@ko , "Life insurance"@en .
+
+industry:n65-12 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n65-1 ;
+  skos:notation "65.12" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6512> ;
+  skos:prefLabel "손해보험업"@ko , "Non-life insurance"@en .
+
+industry:n65-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n65 ;
+  skos:notation "65.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/652> ;
+  skos:prefLabel "재보험업"@ko , "Reinsurance"@en .
+
+industry:n65-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n65 ;
+  skos:notation "65.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/653> ;
+  skos:prefLabel "연금 운용업"@ko , "Pension funding"@en .
+
+industry:n66 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nl ;
+  skos:narrower industry:n66-1 , industry:n66-2 , industry:n66-3 ;
+  skos:notation "66" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/66> ;
+  skos:prefLabel "금융·보험 보조 서비스업"@ko , "Activities auxiliary to financial services and insurance activities"@en .
+
+industry:n66-1 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n66 ;
+  skos:narrower industry:n66-11 , industry:n66-12 , industry:n66-19 ;
+  skos:notation "66.1" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/661> ;
+  skos:prefLabel "금융 보조 서비스업"@ko , "Activities auxiliary to financial services, except insurance and pension funding"@en .
+
+industry:n66-11 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n66-1 ;
+  skos:notation "66.11" ;
+  skos:altLabel "증권거래소"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6611> ;
+  skos:prefLabel "금융시장 운영업"@ko , "Administration of financial markets"@en .
+
+industry:n66-12 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n66-1 ;
+  skos:notation "66.12" ;
+  skos:altLabel "증권업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6612> ;
+  skos:prefLabel "증권·상품 중개업"@ko , "Security and commodity contracts brokerage"@en .
+
+industry:n66-19 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n66-1 ;
+  skos:notation "66.19" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6619> ;
+  skos:prefLabel "기타 금융 보조 서비스업"@ko , "Other activities auxiliary to financial services, except insurance and pension funding"@en .
+
+industry:n66-2 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n66 ;
+  skos:narrower industry:n66-21 , industry:n66-22 , industry:n66-29 ;
+  skos:notation "66.2" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/662> ;
+  skos:prefLabel "보험·연금 보조 서비스업"@ko , "Activities auxiliary to insurance and pension funding"@en .
+
+industry:n66-21 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n66-2 ;
+  skos:notation "66.21" ;
+  skos:altLabel "손해사정업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6621> ;
+  skos:prefLabel "위험·손해 평가업"@ko , "Risk and damage evaluation"@en .
+
+industry:n66-22 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n66-2 ;
+  skos:notation "66.22" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6622> ;
+  skos:prefLabel "보험 대리·중개업"@ko , "Activities of insurance agents and brokers"@en .
+
+industry:n66-29 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n66-2 ;
+  skos:notation "66.29" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/6629> ;
+  skos:prefLabel "기타 보험·연금 보조 서비스업"@ko , "Activities auxiliary to insurance and pension funding n.e.c."@en .
+
+industry:n66-3 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:n66 ;
+  skos:notation "66.3" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/663> ;
+  skos:prefLabel "자산운용업"@ko , "Fund management activities"@en .
+
+industry:nm a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n68 ;
+  skos:notation "M" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/M> ;
+  skos:prefLabel "부동산업"@ko , "Real estate activities"@en .
+
+industry:n68 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nm ;
+  skos:notation "68" ;
+  skos:altLabel "부동산 임대·중개업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/68> ;
+  skos:prefLabel "부동산 활동"@ko , "Real estate activities"@en .
+
+industry:nn a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n69 , industry:n70 , industry:n71 , industry:n72 , industry:n73 , industry:n74 , industry:n75 ;
+  skos:notation "N" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/N> ;
+  skos:prefLabel "전문·과학·기술 서비스업"@ko , "Professional, scientific and technical activities"@en .
+
+industry:n69 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nn ;
+  skos:notation "69" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/69> ;
+  skos:prefLabel "법률·회계 서비스업"@ko , "Legal and accounting activities"@en .
+
+industry:n70 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nn ;
+  skos:notation "70" ;
+  skos:altLabel "경영 컨설팅업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/70> ;
+  skos:prefLabel "본사·경영 컨설팅업"@ko , "Activities of head offices and management consultancy"@en .
+
+industry:n71 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nn ;
+  skos:notation "71" ;
+  skos:altLabel "엔지니어링업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/71> ;
+  skos:prefLabel "건축·엔지니어링·기술 시험업"@ko , "Architectural and engineering activities; technical testing and analysis"@en .
+
+industry:n72 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nn ;
+  skos:notation "72" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/72> ;
+  skos:prefLabel "연구개발업"@ko , "Scientific research and development"@en .
+
+industry:n73 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nn ;
+  skos:notation "73" ;
+  skos:altLabel "광고업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/73> ;
+  skos:prefLabel "광고·시장조사·홍보업"@ko , "Activities of advertising, market research and public relations"@en .
+
+industry:n74 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nn ;
+  skos:notation "74" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/74> ;
+  skos:prefLabel "기타 전문·과학·기술업"@ko , "Other professional, scientific and technical activities"@en .
+
+industry:n75 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nn ;
+  skos:notation "75" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/75> ;
+  skos:prefLabel "수의업"@ko , "Veterinary activities"@en .
+
+industry:no a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n77 , industry:n78 , industry:n79 , industry:n80 , industry:n81 , industry:n82 ;
+  skos:notation "O" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/O> ;
+  skos:prefLabel "사업 지원 서비스업"@ko , "Administrative and support service activities"@en .
+
+industry:n77 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:no ;
+  skos:notation "77" ;
+  skos:altLabel "렌털업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/77> ;
+  skos:prefLabel "임대업"@ko , "Rental and leasing activities"@en .
+
+industry:n78 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:no ;
+  skos:notation "78" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/78> ;
+  skos:prefLabel "고용 알선·인력 공급업"@ko , "Employment activities"@en .
+
+industry:n79 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:no ;
+  skos:notation "79" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/79> ;
+  skos:prefLabel "여행업"@ko , "Travel agency, tour operator and other reservation service and related activities"@en .
+
+industry:n80 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:no ;
+  skos:notation "80" ;
+  skos:altLabel "경비업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/80> ;
+  skos:prefLabel "조사·보안 서비스업"@ko , "Investigation and security activities"@en .
+
+industry:n81 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:no ;
+  skos:notation "81" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/81> ;
+  skos:prefLabel "건물 관리·조경업"@ko , "Services to buildings and landscape activities"@en .
+
+industry:n82 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:no ;
+  skos:notation "82" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/82> ;
+  skos:prefLabel "사무 지원 서비스업"@ko , "Office administrative, office support and other business support activities"@en .
+
+industry:np a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n84 ;
+  skos:notation "P" ;
+  skos:altLabel "공공 부문"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/P> ;
+  skos:prefLabel "공공행정·국방·사회보장"@ko , "Public administration and defence; compulsory social security"@en .
+
+industry:n84 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:np ;
+  skos:notation "84" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/84> ;
+  skos:prefLabel "공공행정·국방·의무 사회보장"@ko , "Public administration and defence; compulsory social security"@en .
+
+industry:nq a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n85 ;
+  skos:notation "Q" ;
+  skos:altLabel "교육 산업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/Q> ;
+  skos:prefLabel "교육 서비스업"@ko , "Education"@en .
+
+industry:n85 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nq ;
+  skos:notation "85" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/85> ;
+  skos:prefLabel "교육기관 운영업"@ko , "Education"@en .
+
+industry:nr a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n86 , industry:n87 , industry:n88 ;
+  skos:notation "R" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/R> ;
+  skos:prefLabel "보건·사회복지업"@ko , "Human health and social work activities"@en .
+
+industry:n86 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nr ;
+  skos:notation "86" ;
+  skos:altLabel "의료 서비스업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/86> ;
+  skos:prefLabel "보건업"@ko , "Human health activities"@en .
+
+industry:n87 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nr ;
+  skos:notation "87" ;
+  skos:altLabel "요양 시설업"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/87> ;
+  skos:prefLabel "거주 돌봄 서비스업"@ko , "Residential care activities"@en .
+
+industry:n88 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nr ;
+  skos:notation "88" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/88> ;
+  skos:prefLabel "비거주 사회복지 서비스업"@ko , "Social work activities without accommodation"@en .
+
+industry:ns a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n90 , industry:n91 , industry:n92 , industry:n93 ;
+  skos:notation "S" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/S> ;
+  skos:prefLabel "예술·스포츠·여가업"@ko , "Arts, sports and recreation"@en .
+
+industry:n90 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ns ;
+  skos:notation "90" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/90> ;
+  skos:prefLabel "예술 창작·공연업"@ko , "Arts creation and performing arts activities"@en .
+
+industry:n91 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ns ;
+  skos:notation "91" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/91> ;
+  skos:prefLabel "도서관·박물관·문화시설업"@ko , "Libraries, archives, museums and other cultural activities"@en .
+
+industry:n92 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ns ;
+  skos:notation "92" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/92> ;
+  skos:prefLabel "도박·베팅업"@ko , "Gambling and betting activities"@en .
+
+industry:n93 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:ns ;
+  skos:notation "93" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/93> ;
+  skos:prefLabel "스포츠·오락업"@ko , "Sports activities and amusement and recreation activities"@en .
+
+industry:nt a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n94 , industry:n95 , industry:n96 ;
+  skos:notation "T" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/T> ;
+  skos:prefLabel "기타 서비스업"@ko , "Other service activities"@en .
+
+industry:n94 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nt ;
+  skos:notation "94" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/94> ;
+  skos:prefLabel "회원 단체 활동"@ko , "Activities of membership organisations"@en .
+
+industry:n95 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nt ;
+  skos:notation "95" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/95> ;
+  skos:prefLabel "컴퓨터·생활용품·자동차 수리업"@ko , "Repair and maintenance of computers, personal and household goods, and motor vehicles and motorcycles"@en .
+
+industry:n96 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nt ;
+  skos:notation "96" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/96> ;
+  skos:prefLabel "개인 서비스업"@ko , "Personal service activities"@en .
+
+industry:nu a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n97 , industry:n98 ;
+  skos:notation "U" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/U> ;
+  skos:prefLabel "가구 내 고용·자가 생산 활동"@ko , "Activities of households as employers and undifferentiated goods- and service-producing activities of households for own use"@en .
+
+industry:n97 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nu ;
+  skos:notation "97" ;
+  skos:altLabel "가사 도우미 고용"@ko ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/97> ;
+  skos:prefLabel "가구 내 고용 활동"@ko , "Activities of households as employers of domestic personnel"@en .
+
+industry:n98 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nu ;
+  skos:notation "98" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/98> ;
+  skos:prefLabel "가구의 자가 소비 생산 활동"@ko , "Undifferentiated goods- and service-producing activities of private households for own use"@en .
+
+industry:nv a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:topConceptOf industry: ;
+  skos:narrower industry:n99 ;
+  skos:notation "V" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/V> ;
+  skos:prefLabel "국제기구 활동"@ko , "Activities of extraterritorial organisations and bodies"@en .
+
+industry:n99 a skos:Concept ;
+  skos:inScheme industry: ;
+  skos:broader industry:nv ;
+  skos:notation "99" ;
+  skos:exactMatch <http://data.europa.eu/ux2/nace2.1/99> ;
+  skos:prefLabel "국제기구·외국기관 활동"@ko , "Activities of extraterritorial organisations and bodies"@en .

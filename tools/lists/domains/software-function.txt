@@ -1,0 +1,183 @@
+# 들여쓰기 2칸 = 하위. 칸: 한국어 | 영어 | 연결 | 별칭(;) | 쓰는 때
+# 연결: oss:<패싯>/<이름> = OSS Taxonomy 0.1.0 의 용어 (개념 IRI 가 없어 dct:source 로 적는다)
+소프트웨어 기능 | Software function | | | 소프트웨어가 하는 일. 하위 기능을 고른다
+  개발 지원 기능 | Development support
+    코드 편집 | Code editing | oss:function/code-editing
+    코드 서식 정리 | Code formatting | oss:function/code-formatting | 코드 포맷팅
+    코드 생성 | Code generation | oss:function/code-generation
+    정적 분석 | Static analysis | oss:function/static-analysis | 정적 코드 분석
+    타입 검사 | Type checking | oss:function/type-checking
+    언어 서버 | Language server | oss:function/language-server
+    구문 강조 | Syntax highlighting | oss:function/syntax-highlighting
+    의존성 주입 | Dependency injection | oss:function/dependency-injection
+    외부 함수 인터페이스 | Foreign function interface | oss:function/ffi | FFI
+    모듈 해석 | Module resolution | oss:function/module-resolution
+    소스 맵 | Source maps | oss:function/source-maps
+    프로그래밍 언어 감지 | Programming language detection | oss:function/programming-language-detection
+    문학적 프로그래밍 | Literate programming | oss:function/literate-programming
+    대화형 컴퓨팅 | Interactive computing | oss:function/interactive-computing | 노트북 환경
+    소프트웨어 문서화 | Software documentation | oss:function/documentation
+    호환성 지원 | Compatibility | oss:function/compatibility
+  빌드·배포 기능 | Build and delivery
+    번들링 | Bundling | oss:function/bundling | 모듈 번들링
+    코드 최소화 | Minification | oss:function/minification
+    패키지 관리 | Package management | oss:function/package-management | 의존성 관리;dependency management
+    모노레포 관리 | Monorepo management | oss:function/monorepo-management
+    버전 관리 | Version control | oss:function/version-control | 형상 관리
+    릴리스 관리 | Release management | oss:function/release-management
+    지속적 통합·배포 | CI/CD | oss:function/ci-cd | 지속적 통합;continuous integration
+    배포 자동화 | Deployment | oss:function/deployment
+    컨테이너화 | Containerization | oss:function/containerization
+    런타임 버전 관리 | Runtime management | oss:function/runtime-management
+  시험·품질 기능 | Testing and quality
+    소프트웨어 시험 | Software testing | oss:function/testing | 소프트웨어 테스트
+    테스트 대역 | Mocking | oss:function/mocking | 모킹
+    테스트 커버리지 | Test coverage | oss:function/coverage | code coverage
+    성능 측정 | Benchmarking | oss:function/benchmarking | 벤치마킹
+    프로토콜 적합성 시험 | Protocol conformance | oss:function/protocol-conformance
+    합성 데이터 생성 | Synthetic data generation | oss:function/synthetic-data-generation
+    유효성 검증 | Validation | oss:function/validation | 입력값 검증
+  실행·운영 기능 | Runtime and operations
+    비동기 런타임 | Async runtime | oss:function/async-runtime
+    병렬 처리 기능 | Parallel execution | oss:function/parallel-computing
+    메모리 관리 | Memory management | oss:function/memory-management
+    프로세스 실행 | Process execution | oss:function/process-execution
+    백그라운드 작업 | Background jobs | oss:function/background-jobs | 작업 큐;job queue
+    작업 예약 | Scheduling | oss:function/scheduling | 스케줄링
+    작업 자동화 | Automation | oss:function/automation
+    작업 흐름 조율 | Workflow orchestration | oss:function/workflow-orchestration | 워크플로 오케스트레이션
+    이벤트 처리 | Event handling | oss:function/event-handling
+    오류 처리 | Error handling | oss:function/error-handling | 예외 처리
+    재시도 | Retry | oss:function/retry
+    로그 기록 | Logging | oss:function/logging | 로깅
+    시스템 관측 | Monitoring | oss:function/monitoring | 모니터링
+    설정 관리 | Configuration | oss:function/configuration | 구성 관리;configuration management
+    기능 플래그 | Feature flags | oss:function/feature-flags | feature toggle
+    진행률 표시 | Progress reporting | oss:function/progress-reporting
+  데이터 처리 기능 | Data handling
+    데이터베이스 접근 | Database access | oss:function/database-access | 객체 관계 매핑;ORM;object-relational mapping
+    데이터베이스 운영 | Database management | oss:function/database-management
+    데이터베이스 마이그레이션 | Database migrations | oss:function/database-migrations | 스키마 마이그레이션
+    연결 풀링 | Connection pooling | oss:function/connection-pooling | 커넥션 풀
+    그래프 데이터 저장 | Graph data storage | oss:function/graph-database
+    오브젝트 저장 | Object storage | oss:function/object-storage | 객체 스토리지
+    캐싱 | Caching | oss:function/caching
+    데이터 변환·매핑 | Data mapping | oss:function/data-mapping
+    직렬화 | Serialization | oss:function/serialization
+    구문 분석 | Parsing | oss:function/parsing | 파싱
+    이진 데이터 처리 | Binary data handling | oss:function/binary-data
+    데이터 압축 | Data compression | oss:function/compression
+    자료구조 라이브러리 | Data structures | oss:function/data-structures
+    컬렉션 처리 | Collection processing | oss:function/collection-processing
+    파일 관리 | File management | oss:function/file-management
+    파일 변경 감시 | File watching | oss:function/file-watching
+    데이터셋 불러오기 | Dataset loading | oss:function/dataset-loading
+    데이터 버전 관리 | Data version control | oss:function/data-version-control
+    데이터 계보 추적 | Data provenance | oss:function/data-provenance | 데이터 계보;data lineage
+    전문 검색 기능 | Search | oss:function/search | full-text search
+  분석·계산 기능 | Analysis and computation
+    데이터 분석 | Data analysis | oss:function/data-analysis
+    통계 모델링 | Statistical modeling | oss:function/statistical-modeling
+    시계열 분석 | Time series analysis | oss:function/time-series-analysis
+    수치 계산 | Numerical computing | oss:function/numerical-computing
+    기호 계산 | Symbolic computation | oss:function/symbolic-computation
+    그래프 알고리즘 | Graph algorithms | oss:function/graph-algorithms
+    시뮬레이션 실행 | Simulation | oss:function/simulation
+    데이터 시각화 | Data visualization | oss:function/visualization
+    보고서 생성 | Report generation | oss:function/report-generation
+    모델 학습 | Model training | oss:function/model-training
+    모델 추론 | Model inference | oss:function/model-inference | 모델 서빙;model serving
+    실험 추적 | Experiment tracking | oss:function/experiment-tracking
+    LLM 오케스트레이션 | LLM orchestration | oss:function/llm-orchestration
+    자연어 처리 기능 | Natural language text analysis | oss:function/natural-language-processing
+    이미지 처리 기능 | Image manipulation | oss:function/image-processing
+  통신·연계 기능 | Communication and integration
+    API 개발 | API development | oss:function/api-development
+    API 클라이언트 | Service API client | oss:function/service-api-client
+    HTTP 클라이언트 | HTTP client | oss:function/http-client
+    원격 프로시저 호출 | Remote procedure call | oss:function/rpc | RPC
+    요청 라우팅 | Request routing | oss:function/routing
+    메시지 전달 | Messaging | oss:function/messaging | 메시징
+    웹훅 | Webhooks | oss:function/webhooks
+    실시간 양방향 통신 | WebSocket communication | oss:function/websocket
+    네트워크 통신 기능 | Network communication | oss:function/networking
+    전자우편 발송 | Email sending | oss:function/email
+    결제 처리 | Payments | oss:function/payments | payment processing
+    웹 수집 | Web scraping | oss:function/scraping | 웹 스크래핑;web crawling
+    브라우저 자동화 | Browser automation | oss:function/browser-automation
+  보안 기능 | Security function
+    사용자 인증 | Authentication | oss:function/authentication
+    암호화 | Encryption | oss:function/encryption
+    암호학적 해시 | Cryptographic hashing | oss:function/cryptographic-hashing | 해싱
+    메시지 인증 | Message authentication | oss:function/message-authentication
+    키 관리 | Key management | oss:function/key-management
+    키 유도 | Key derivation | oss:function/key-derivation
+    키 설정 | Key establishment | oss:function/key-establishment | 키 교환;key exchange
+    서명 생성 | Signature generation | oss:function/signature-generation
+    서명 검증 | Signature verification | oss:function/signature-verification
+    소프트웨어 서명 | Software signing | oss:function/software-signing | 코드 서명;code signing
+    인증서 관리 | Certificate management | oss:function/certificate-management
+    비밀 정보 관리 | Secrets management | oss:function/secrets-management
+    보안 검사 | Security scanning | oss:function/security-scanning | 취약점 스캔;vulnerability scanning
+    소프트웨어 자재 명세 | Software bill of materials | oss:function/sbom | SBOM
+    난수 생성 | Random number generation | oss:function/random-number-generation
+    식별자 생성 | Identifier generation | oss:function/identifier-generation
+  화면·문서 표현 기능 | Presentation
+    GUI 도구 모음 | GUI toolkit | oss:function/gui-toolkit
+    텍스트 사용자 인터페이스 | Text user interface | oss:function/tui | TUI
+    명령줄 도구 작성 | CLI building | oss:function/cli-building
+    터미널 꾸미기 | Terminal styling | oss:function/terminal-styling
+    화면 스타일링 | Styling | oss:function/styling
+    템플릿 처리 | Templating | oss:function/templating | 템플릿 엔진;template engine
+    정적 사이트 생성 | Site generation | oss:function/site-generation | static site generation
+    조판 | Typesetting | oss:function/typesetting
+    글꼴 처리 | Font processing | oss:function/font-processing
+    지도 표시 | Map rendering | oss:function/map-rendering
+    텍스트 처리 | Text processing | oss:function/text-processing
+    다국어 지원 | Internationalization | oss:function/internationalization | 국제화;i18n
+    날짜·시간 처리 | Date and time handling | oss:function/date-time
+소프트웨어 형태 | Software role | | 소프트웨어 유형 | 소프트웨어가 어떤 모습으로 제공되는지
+  응용 프로그램 | Application program | oss:role/application | 애플리케이션
+  라이브러리 | Library (software) | oss:role/library | software library
+  프레임워크 | Framework | oss:role/framework | software framework
+  플러그인 | Plugin | oss:role/plugin | 확장 기능
+  소프트웨어 개발 키트 | Software development kit | oss:role/sdk | SDK
+  명령줄 도구 | Command-line tool | oss:role/cli-tool
+  서버 소프트웨어 | Server software | oss:role/server
+  온라인 서비스 | Online service | oss:role/service
+  데이터베이스 시스템 | Database system | oss:role/database-system
+  운영체제 소프트웨어 | Operating system software | oss:role/operating-system
+  컴파일러 | Compiler | oss:role/compiler
+  런타임 | Runtime | oss:role/runtime | 실행 환경;runtime environment
+  프로그래밍 언어 구현체 | Language implementation | oss:role/language
+  언어 바인딩 | Language binding | oss:role/language-binding
+  네이티브 확장 | Native extension | oss:role/native-extension
+  타입 정의 | Type definitions | oss:role/type-definitions
+  빌드 도구 | Build tool | oss:role/build-tool
+  패키지 관리자 | Package manager | oss:role/package-manager
+  패키지 저장소 | Package registry | oss:role/registry | 패키지 레지스트리
+  시험 프레임워크 | Testing framework | oss:role/testing-framework | 테스트 프레임워크
+  디버거 | Debugger | oss:role/debugger
+  편집기 | Editor | oss:role/editor | 에디터
+  코드 정리 도구 | Formatter | oss:role/formatter | 포매터
+  린터 | Linter | oss:role/linter
+  에뮬레이터 | Emulator | oss:role/emulator
+  오케스트레이터 | Orchestrator | oss:role/orchestrator
+  프로토콜 구현체 | Protocol implementation | oss:role/protocol-implementation
+  기준 데이터 | Reference data | oss:role/reference-data
+  암호 추상화 계층 | Cryptographic abstraction | oss:role/cryptographic-abstraction
+  암호 구현체 | Cryptographic implementation | oss:role/cryptographic-implementation
+  암호 제공자 | Cryptographic provider | oss:role/cryptographic-provider
+소프트웨어 계층 | Software layer | | | 시스템 구조에서 소프트웨어가 놓이는 위치
+  프런트엔드 | Frontend | oss:layer/frontend | 프론트엔드
+  백엔드 | Backend | oss:layer/backend
+  풀스택 | Full stack | oss:layer/full-stack
+  응용 계층 | Application layer | oss:layer/application-layer
+  미들웨어 | Middleware | oss:layer/middleware
+  데이터 계층 | Data layer | oss:layer/data-layer
+  플랫폼 계층 | Platform layer | oss:layer/platform
+  네트워크 계층 | Network layer | oss:layer/network-layer
+  운영체제 계층 | Operating system layer | oss:layer/operating-system
+  인프라 계층 | Infrastructure layer | oss:layer/infrastructure
+  엣지 계층 | Edge layer | oss:layer/edge
+  하드웨어 계층 | Hardware layer | oss:layer/hardware

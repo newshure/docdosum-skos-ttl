@@ -1,0 +1,679 @@
+# 들여쓰기 2칸 = 하위. 칸: 한국어(= 는 영어와 같음) | 영어 | 연결 | 별칭(;) | 쓰는 때
+# 연결: w = 영어 위키백과 제목이 영어 이름과 같은 Wikidata 항목(제품), w:<제목> = 제목 지정
+#       cso:<주제> = CSO 3.5 주제 지정, 빈칸 = 영어 이름과 같은 CSO 주제가 있으면 자동 연결, - = 연결 안 함
+인공지능 | Artificial intelligence | | AI | 인공지능 기술과 제품
+  기계학습 | Machine learning | | 머신러닝
+    지도 학습 | Supervised learning
+    비지도 학습 | Unsupervised learning
+    강화 학습 | Reinforcement learning
+    연합 학습 | Federated learning
+    딥러닝 | Deep learning | | 심층 학습
+      합성곱 신경망 | Convolutional neural networks | cso:convolutional_neural_networks
+      순환 신경망 | Recurrent neural networks | cso:recurrent_neural_networks
+      그래프 신경망 | Graph neural networks | cso:graph_neural_networks
+      트랜스포머 모델 | Transformer models | -
+      딥러닝 프레임워크 | Deep learning frameworks | -
+        = | PyTorch | w | 파이토치
+        = | TensorFlow | w | 텐서플로
+        = | Keras | w | 케라스
+        = | JAX | w:JAX (software)
+    기계학습 라이브러리 | Machine learning libraries | -
+      = | scikit-learn | w | 사이킷런
+      = | XGBoost | w
+      = | LightGBM | w
+    기계학습 운영 | MLOps | - | 엠엘옵스
+      = | MLflow | -
+      = | Kubeflow | w
+  생성형 AI | Generative AI | cso:generative_ai | 생성형 인공지능;generative artificial intelligence
+    대규모 언어 모델 | Large language models | cso:large_language_models | LLM;거대 언어 모델
+      = | ChatGPT | w | 챗GPT
+      = | Claude | w:Claude (language model) | 클로드
+      = | Gemini | w:Gemini (language model) | 제미나이
+      = | Llama | w:Llama (language model) | 라마 언어 모델
+      = | Mistral AI | ~w | 미스트랄
+      = | DeepSeek | ~w | 딥시크
+      = | Qwen | w | 큐원
+    거대 언어 모델 실행 도구 | LLM serving tools | -
+      = | Ollama | w | 올라마
+      = | llama.cpp | w
+      = | vLLM | -
+    검색 증강 생성 | Retrieval-augmented generation | cso:retrieval-augmented_generation | RAG
+      = | LangChain | w | 랭체인
+      = | LlamaIndex | ~w
+    프롬프트 엔지니어링 | Prompt engineering | | 프롬프트 설계
+    AI 에이전트 | AI agents | - | 인공지능 에이전트
+    이미지 생성 모델 | Image generation models | - | text-to-image model
+      = | Stable Diffusion | w | 스테이블 디퓨전
+      = | Midjourney | w | 미드저니
+      = | DALL-E | w
+  자연어 처리 | Natural language processing | cso:natural_language_processing | NLP
+    기계 번역 | Machine translation
+    감성 분석 | Sentiment analysis
+    개체명 인식 | Named entity recognition
+    문서 요약 | Text summarization
+    질의응답 시스템 | Question answering
+    자연어 처리 도구 | NLP toolkits | -
+      = | spaCy | w
+      = | Natural Language Toolkit | w | NLTK
+      = | Hugging Face | ~w | 허깅 페이스
+  음성 기술 | Speech technology | -
+    음성 인식 | Speech recognition | | STT;speech-to-text
+      = | Whisper | w:Whisper (speech recognition system)
+    음성 합성 | Speech synthesis | | TTS;text-to-speech
+  컴퓨터 비전 | Computer vision
+    객체 탐지 | Object detection
+    얼굴 인식 | Face recognition
+    영상 분할 | Image segmentation
+    광학 문자 인식 | Optical character recognition | | OCR
+      = | Tesseract | w:Tesseract (software)
+    컴퓨터 비전 라이브러리 | Computer vision libraries | -
+      = | OpenCV | w
+  지식 표현 | Knowledge representation
+    온톨로지 | Ontology | cso:ontology
+    지식 그래프 | Knowledge graphs | cso:knowledge_graphs
+    전문가 시스템 | Expert systems
+    시맨틱 웹 | Semantic web | | 의미 웹
+      = | Resource Description Framework | w | RDF
+      = | SPARQL | w
+      = | Web Ontology Language | w
+      = | SKOS | w:Simple Knowledge Organization System | Simple Knowledge Organization System
+      = | Apache Jena | w
+      = | Protégé | w:Protégé (software)
+  추천 시스템 | Recommender systems
+데이터 기술 | Data technology | -
+  데이터베이스 기술 | Database technology | cso:database_systems
+    관계형 데이터베이스 | Relational databases | cso:relational_database_systems | RDBMS
+      공개 관계형 데이터베이스 | Open-source relational databases | -
+        = | PostgreSQL | w | 포스트그레스;Postgres
+        = | MySQL | w | 마이에스큐엘
+        = | MariaDB | w | 마리아디비
+        = | SQLite | w
+        = | Firebird | w:Firebird (database server)
+      상용 관계형 데이터베이스 | Commercial relational databases | -
+        = | Oracle Database | w | 오라클 데이터베이스
+        = | Microsoft SQL Server | w | MSSQL
+        = | IBM Db2 | w | DB2
+        티베로 | Tibero | -
+        알티베이스 | Altibase | w
+      분산 관계형 데이터베이스 | Distributed SQL databases | -
+        = | CockroachDB | w
+        = | YugabyteDB | w
+        = | TiDB | w
+    비관계형 데이터베이스 | NoSQL databases | cso:nosql | NoSQL
+      문서 저장 데이터베이스 | Document databases | -
+        = | MongoDB | w | 몽고디비
+        = | Apache CouchDB | w | CouchDB
+      키-값 데이터베이스 | Key-value databases | -
+        = | Redis | w | 레디스
+        = | Valkey | w
+        = | Memcached | w
+        = | etcd | w:Etcd
+        = | Amazon DynamoDB | w | DynamoDB
+      열 지향 분산 데이터베이스 | Wide-column databases | -
+        = | Apache Cassandra | w | 카산드라
+        = | Apache HBase | w | HBase
+      그래프 데이터베이스 | Graph databases | cso:graph_databases
+        = | Neo4j | w
+        = | JanusGraph | w
+      시계열 데이터베이스 | Time series databases | -
+        = | InfluxDB | w
+        = | TimescaleDB | w
+      벡터 데이터베이스 | Vector databases | -
+        = | Milvus | w:Milvus (vector database)
+        = | Qdrant | w
+        = | Chroma | w:Chroma (vector database)
+    질의 언어 | Query languages
+      SQL 언어 | Structured Query Language | w:SQL
+    트랜잭션 처리 | Transaction processing
+  빅데이터 | Big data
+    분산 데이터 처리 | Distributed data processing | -
+      = | Apache Hadoop | w | 하둡
+      = | Apache Spark | w | 스파크 엔진
+      = | Apache Flink | w
+      = | Apache Hive | w
+      = | Trino | w:Trino (SQL query engine)
+    스트림 처리 | Stream processing | -
+      = | Apache Kafka | w | 카프카
+      = | Apache Pulsar | -
+    데이터 수집·통합 | Data integration | cso:data_integration | ETL
+      = | Apache NiFi | w
+      = | Apache Airflow | w | 에어플로
+      = | Logstash | -
+      = | Fluentd | w
+  데이터 웨어하우스 | Data warehouses | cso:data_warehouses
+    = | Snowflake | ~w:Snowflake Inc.
+    = | BigQuery | w
+    = | Amazon Redshift | w
+    = | ClickHouse | w
+    = | DuckDB | w
+    = | Apache Druid | w
+  데이터 레이크 | Data lakes | -
+    = | Apache Iceberg | w
+    = | Delta Lake | -
+    = | Apache Parquet | w
+    = | Databricks | ~w | 데이터브릭스
+  데이터 마이닝 | Data mining
+  데이터 품질 | Data quality
+  데이터 거버넌스 | Data governance | - | 데이터 관리 체계
+  마스터 데이터 관리 | Master data management | | MDM
+  메타데이터 | Metadata
+  비즈니스 인텔리전스 | Business intelligence
+    = | Tableau | ~w:Tableau Software | 태블로
+    = | Microsoft Power BI | w | Power BI
+    = | Apache Superset | w
+    = | Metabase | -
+  검색 엔진 | Search engines
+    = | Elasticsearch | w | 엘라스틱서치
+    = | OpenSearch | w:OpenSearch (software)
+    = | Apache Solr | w
+    = | Apache Lucene | w
+  데이터 과학 도구 | Data science tools | -
+    = | pandas | w:Pandas (software) | 판다스
+    = | NumPy | w | 넘파이
+    = | SciPy | w
+    = | Matplotlib | w
+    = | Project Jupyter | ~w | Jupyter;주피터
+    = | MATLAB | w | 매트랩
+    = | SAS | w:SAS (software)
+    = | SPSS | w
+소프트웨어 공학 | Software engineering
+  프로그래밍 언어 | Programming languages | cso:programming_languages
+    시스템 프로그래밍 언어 | Systems programming languages | -
+      C 언어 | C programming language | w:C (programming language)
+      = | C++ | w | 씨플러스플러스
+      러스트 언어 | Rust programming language | w:Rust (programming language) | Rust
+      Go 언어 | Go programming language | w:Go (programming language) | 고랭;Golang
+      Zig 언어 | Zig programming language | w:Zig (programming language)
+      어셈블리어 | Assembly language | w
+    범용 응용 프로그래밍 언어 | General-purpose application languages | -
+      자바 언어 | Java programming language | w:Java (programming language)
+      코틀린 언어 | Kotlin programming language | w:Kotlin (programming language) | Kotlin
+      스칼라 언어 | Scala programming language | w:Scala (programming language)
+      = | C# | w:C Sharp (programming language) | 씨샵;C Sharp
+      스위프트 언어 | Swift programming language | w:Swift (programming language)
+      다트 언어 | Dart programming language | w:Dart (programming language)
+    스크립트 언어 | Scripting languages
+      파이썬 | Python | w:Python (programming language)
+      자바스크립트 언어 | JavaScript programming language | w:JavaScript
+      타입스크립트 | TypeScript | w
+      = | PHP | w
+      루비 언어 | Ruby programming language | w:Ruby (programming language)
+      펄 언어 | Perl | w
+      루아 언어 | Lua programming language | w:Lua (programming language)
+      = | Bash | w:Bash (Unix shell) | 배시 셸
+      파워셸 | PowerShell | w
+    과학 계산 언어 | Scientific programming languages | -
+      R 언어 | R programming language | w:R (programming language)
+      줄리아 언어 | Julia programming language | w:Julia (programming language)
+      포트란 | Fortran | w
+    함수형 언어 | Functional programming languages | -
+      하스켈 | Haskell | w
+      얼랭 | Erlang | w:Erlang (programming language)
+      엘릭서 언어 | Elixir programming language | w:Elixir (programming language)
+      클로저 언어 | Clojure | w
+    업무용 전통 언어 | Legacy business languages | -
+      코볼 | COBOL | w
+      = | ABAP | w
+  개발 방법론 | Software development methods | -
+    애자일 개발 | Agile software development | cso:agile_software_development | 애자일
+    스크럼 | Scrum | w:Scrum (software development)
+    데브옵스 | DevOps | cso:devops | 개발 운영 통합
+    테스트 주도 개발 | Test-driven development | - | TDD
+    도메인 주도 설계 | Domain-driven design | - | DDD
+  소프트웨어 구조 | Software architecture | | 소프트웨어 아키텍처
+    마이크로서비스 | Microservices | cso:microservices | MSA;마이크로서비스 아키텍처
+    서비스 지향 구조 | Service-oriented architecture | cso:service-oriented_architecture | SOA
+    이벤트 기반 구조 | Event-driven architecture | -
+    디자인 패턴 | Design patterns
+  요구공학 | Requirements engineering
+  소프트웨어 품질 | Software quality
+  개발 도구 | Development tools | -
+    통합 개발 환경 | Integrated development environments | - | IDE
+      = | Visual Studio Code | w | VS Code
+      = | Visual Studio | w
+      = | IntelliJ IDEA | w | 인텔리제이
+      이클립스 | Eclipse IDE | w:Eclipse (software)
+      = | PyCharm | w
+      = | Android Studio | w
+      = | Xcode | w
+    문서 편집형 개발 도구 | Text editors for development | -
+      = | Vim | w:Vim (text editor)
+      = | Neovim | w
+      = | GNU Emacs | w
+      = | Notepad++ | w
+    형상 관리 도구 | Version control tools | -
+      = | Git | w | 깃
+      = | GitHub | w | 깃허브
+      = | GitLab | w | 깃랩
+      = | Forgejo | w
+      = | Gitea | w
+      = | Bitbucket | w
+      = | Apache Subversion | w | SVN;Subversion
+    통합·배포 자동화 도구 | CI/CD tools | -
+      = | Jenkins | w:Jenkins (software) | 젠킨스
+      = | GitHub Actions | -
+      = | Argo CD | -
+      = | Travis CI | w
+    빌드 자동화 도구 | Build automation tools | -
+      = | Apache Maven | w | 메이븐
+      = | Gradle | w | 그레이들
+      = | CMake | w
+      = | Bazel | w:Bazel (software)
+      = | npm | w
+    코드 품질 도구 | Code quality tools | -
+      = | SonarQube | w
+      = | ESLint | w
+      = | Selenium | w:Selenium (software) | 셀레늄 도구
+      = | JUnit | w
+      = | Apache JMeter | w
+    과제 추적 도구 | Issue tracking tools | -
+      = | Jira | w:Jira (software) | 지라
+      = | Redmine | w | 레드마인
+      = | Bugzilla | w
+      = | Trello | w
+  응용 프로그램 틀 | Application frameworks | -
+    = | Spring Framework | w | 스프링 프레임워크
+    = | Spring Boot | w | 스프링 부트
+    = | .NET | w:.NET | 닷넷
+    = | Django | w:Django (web framework) | 장고 프레임워크
+    = | Flask | w:Flask (web framework)
+    = | FastAPI | w
+    = | Ruby on Rails | w
+    = | Laravel | w
+    = | Express.js | w
+    전자정부 표준프레임워크 | eGovFrame | - | eGovernment Standard Framework
+웹·모바일 기술 | Web and mobile technology | -
+  웹 표준 | Web standards | -
+    HTML 언어 | HyperText Markup Language | w:HTML
+    CSS 스타일 언어 | Cascading Style Sheets | w:CSS | 캐스케이딩 스타일 시트
+    XML 언어 | Extensible Markup Language | w:XML
+    JSON 형식 | JavaScript Object Notation | w:JSON
+    YAML 형식 | YAML data format | w:YAML
+    = | WebAssembly | w | 웹어셈블리
+  웹 API 기술 | Web API technology | -
+    = | REST | w | RESTful API
+    = | GraphQL | w
+    = | gRPC | w
+    = | OpenAPI Specification | w | OpenAPI
+    = | SOAP | w
+    = | Model Context Protocol | w | MCP
+  웹 화면 개발 | Web front-end development | -
+    = | React | w:React (software) | 리액트
+    = | Vue.js | w | 뷰제이에스
+    = | Angular | w:Angular (web framework) | 앵귤러
+    = | Svelte | w | 스벨트
+    = | Next.js | w
+    = | jQuery | w | 제이쿼리
+    = | Bootstrap | w:Bootstrap (front-end framework) | 부트스트랩 프레임워크
+    = | Tailwind CSS | w
+    = | Webpack | w
+    = | Vite | w:Vite (software)
+  서버 측 자바스크립트 | Server-side JavaScript | -
+    = | Node.js | w | 노드제이에스
+    = | Deno | w:Deno (software)
+    = | Bun | w:Bun (software)
+  웹 서버 | Web servers | cso:web_servers
+    = | Nginx | w | 엔진엑스
+    = | Apache HTTP Server | w | 아파치 웹 서버
+    = | Internet Information Services | w | IIS
+    = | HAProxy | w
+    = | Traefik | -
+  웹 애플리케이션 서버 | Web application servers | - | WAS
+    = | Apache Tomcat | w | 톰캣
+    = | WildFly | w
+    = | Oracle WebLogic Server | - | WebLogic
+    = | IBM WebSphere Application Server | w | WebSphere
+    제우스 WAS | JEUS | -
+  웹 브라우저 | Web browsers | -
+    = | Google Chrome | w | 크롬 브라우저
+    = | Firefox | w | 파이어폭스
+    = | Safari | w:Safari (web browser) | 사파리 브라우저
+    = | Microsoft Edge | w
+  콘텐츠 관리 시스템 | Content management systems | cso:content_management_system | CMS
+    = | WordPress | w | 워드프레스
+    = | Drupal | w | 드루팔
+    = | Joomla | w
+  모바일 앱 개발 | Mobile app development | cso:mobile_applications
+    = | Flutter | w:Flutter (software) | 플러터
+    = | React Native | w
+클라우드·인프라 | Cloud and infrastructure | -
+  클라우드 컴퓨팅 | Cloud computing
+    클라우드 서비스 모형 | Cloud service models | -
+      서비스형 인프라 | Infrastructure as a service | cso:infrastructure_as_a_service_%28iaas%29 | IaaS
+      서비스형 플랫폼 | Platform as a service | cso:platform_as_a_service_%28paas%29 | PaaS
+      서비스형 소프트웨어 | Software as a service | cso:software_as_a_service | SaaS
+      서버리스 컴퓨팅 | Serverless computing | -
+    공용 클라우드 | Public clouds | - | 퍼블릭 클라우드
+      = | Amazon Web Services | w | AWS;아마존 웹 서비스
+        = | Amazon EC2 | w:Amazon Elastic Compute Cloud
+        = | Amazon S3 | w
+        = | AWS Lambda | w
+      = | Microsoft Azure | w | 애저
+      = | Google Cloud | w:Google Cloud Platform | GCP;구글 클라우드
+      네이버 클라우드 | Naver Cloud Platform | -
+    사설 클라우드 | Private clouds | cso:private_clouds | 프라이빗 클라우드
+      = | OpenStack | w | 오픈스택
+      = | Nextcloud | w
+  가상화 | Virtualization
+    서버 가상화 | Server virtualization | - | 하이퍼바이저;hypervisor
+      = | VMware ESXi | ~w | ESXi
+      = | Kernel-based Virtual Machine | w | KVM
+      = | Hyper-V | w
+      = | Proxmox VE | w:Proxmox Virtual Environment | Proxmox
+      = | VirtualBox | w
+      = | QEMU | w
+      = | Xen | w
+    데스크톱 가상화 | Desktop virtualization | - | VDI
+    컨테이너 기술 | Container technology | -
+      컨테이너 실행 환경 | Container runtimes | -
+        도커 | Docker | w:Docker (software)
+        = | Podman | w
+        = | containerd | -
+      컨테이너 오케스트레이션 | Container orchestration | -
+        = | Kubernetes | w | 쿠버네티스;K8s
+        = | Red Hat OpenShift | w:OpenShift | OpenShift;오픈시프트
+        = | K3s | -
+        = | Rancher | -
+        = | Helm | w:Helm (package manager)
+        = | Istio | -
+      컨테이너 이미지 저장소 | Container image registries | - | container registry
+        = | Harbor | -
+        = | Docker Hub | -
+  인프라 자동화 | Infrastructure automation | - | 코드형 인프라;IaC;infrastructure as code
+    = | Ansible | w:Ansible (software) | 앤서블
+    = | Terraform | w:Terraform (software) | 테라폼
+    = | OpenTofu | w
+    = | Puppet | w:Puppet (software)
+    = | Chef | w:Progress Chef
+  시스템 감시 도구 | Monitoring and observability tools | - | 관측 가능성;observability
+    = | Prometheus | w:Prometheus (software) | 프로메테우스
+    = | Grafana | w | 그라파나
+    = | Zabbix | w | 자빅스
+    = | Nagios | w
+    = | Kibana | w
+    = | OpenTelemetry | -
+    = | Splunk | ~w | 스플렁크
+    = | Datadog | ~w
+  스토리지 기술 | Storage technology | cso:storage_systems
+    분산 스토리지 | Distributed storage | cso:distributed_storage
+      = | Ceph | w:Ceph (software)
+      = | GlusterFS | ~w:Gluster
+      = | MinIO | w
+      = | Hadoop Distributed File System | - | HDFS
+    디스크 배열 | Disk arrays | cso:disk_arrays
+      = | RAID | w | 레이드 구성
+    네트워크 스토리지 | Network storage | - | NAS;SAN
+    파일 시스템 | File systems | cso:file_systems
+      = | ext4 | w:Ext4
+      = | XFS | w
+      = | ZFS | w
+      = | Btrfs | w
+      = | NTFS | w
+    백업·복구 | Backup and recovery | -
+      = | Veeam | ~w
+      = | Bacula | w
+  고성능 컴퓨팅 | High performance computing | ~cso:high_performance_computing_systems | HPC;슈퍼컴퓨팅
+    병렬 컴퓨팅 | Parallel processing | cso:parallel_processing | parallel computing
+      = | CUDA | w | 쿠다
+      = | OpenMP | w
+      = | Message Passing Interface | w
+    그리드 컴퓨팅 | Grid computing
+    작업 관리 시스템 | Cluster workload managers | -
+      = | Slurm | w:Slurm Workload Manager
+  분산 시스템 | Distributed systems | cso:distributed_computer_systems
+    엣지 컴퓨팅 | Edge computing
+    메시지 중개 | Message brokers | - | 메시지 큐;message queue
+      = | RabbitMQ | w | 래빗엠큐
+      = | Apache ActiveMQ | w
+      = | NATS | w:NATS Messaging
+    합의 알고리즘 | Consensus algorithms | ~cso:consensus_protocols
+  데이터 센터 | Data centers | - | 전산 센터;IDC
+운영체제 | Operating systems | cso:operating_systems
+  리눅스 | Linux | w
+    레드햇 계열 리눅스 | Red Hat family Linux | -
+      = | Red Hat Enterprise Linux | w | RHEL
+      = | Rocky Linux | w | 로키 리눅스
+      = | AlmaLinux | w
+      = | CentOS | w | 센토스
+      = | Fedora Linux | w | 페도라 리눅스
+      = | Oracle Linux | w
+    데비안 계열 리눅스 | Debian family Linux | -
+      = | Debian | w | 데비안
+      = | Ubuntu | w | 우분투
+      = | Linux Mint | w
+      = | Kali Linux | w
+    독립 계열 리눅스 | Independent Linux distributions | -
+      = | SUSE Linux Enterprise | w
+      = | Arch Linux | w
+      = | Alpine Linux | w
+      = | Gentoo Linux | w
+  유닉스 | Unix | w
+    = | AIX | w:IBM AIX
+    = | Oracle Solaris | w | 솔라리스
+    = | HP-UX | w
+    = | FreeBSD | w
+    = | OpenBSD | w
+  마이크로소프트 윈도우 | Microsoft Windows | w | 윈도우 운영체제;MS Windows
+    = | Windows 10 | w | 윈도우 10
+    = | Windows 11 | w | 윈도우 11
+    = | Windows Server | w | 윈도우 서버
+  = | macOS | w | 맥OS
+  모바일 운영체제 | Mobile operating systems | -
+    안드로이드 | Android | w:Android (operating system)
+    = | iOS | w
+    타이젠 | Tizen | w
+  실시간 운영체제 | Real-time operating systems | cso:real_time_operating_system | RTOS
+    = | FreeRTOS | w
+    = | VxWorks | w
+    = | QNX | w
+네트워크 기술 | Network technology | cso:computer_networks | 컴퓨터 네트워크
+  네트워크 프로토콜 | Network protocols | cso:network_protocols | 통신 규약
+    인터넷 프로토콜 | Internet protocols | cso:internet_protocols
+      = | IPv4 | w
+      = | IPv6 | w
+      = | Transmission Control Protocol | w
+      = | User Datagram Protocol | w
+      = | QUIC | w
+    응용 계층 프로토콜 | Application protocols | -
+      = | HTTP | w
+      = | HTTPS | w
+      = | Domain Name System | w | 도메인 이름 시스템
+      = | Dynamic Host Configuration Protocol | w | DHCP
+      = | File Transfer Protocol | w | FTP
+      = | Simple Mail Transfer Protocol | w | SMTP
+      = | Secure Shell | w | SSH
+      = | Simple Network Management Protocol | w | SNMP
+      = | MQTT | w
+      = | WebSocket | w | 웹소켓
+    경로 제어 | Routing protocols | cso:routing_protocols | 라우팅 프로토콜
+      = | Border Gateway Protocol | w | BGP
+      = | Open Shortest Path First | w | OSPF
+  무선 통신 | Wireless communications | cso:wireless_telecommunication_systems
+    이동 통신 | Mobile telecommunication | cso:mobile_telecommunication_systems
+      = | LTE | w:LTE (telecommunication)
+      = | 5G | w | 5세대 이동통신
+      = | 6G | w | 6세대 이동통신
+    근거리 무선 통신망 | Wireless LAN | cso:wireless_local_area_networks | 무선랜;WLAN
+      와이파이 | Wi-Fi | w
+    블루투스 | Bluetooth | w
+    = | Zigbee | w | 지그비
+    = | LoRa | w
+    = | RFID | w:Radio-frequency identification | 무선 주파수 인식
+    = | Near-field communication | w | NFC
+  네트워크 장비 | Network equipment | -
+    라우터 | Routers | cso:routers
+    네트워크 스위치 | Network switches | -
+    부하 분산기 | Load balancers | - | 로드 밸런서
+  소프트웨어 정의 네트워크 | Software-defined networking | - | SDN
+    = | Open vSwitch | w
+    = | Cilium | -
+  콘텐츠 전송망 | Content delivery networks | cso:content_delivery_network | CDN
+    = | Cloudflare | ~w | 클라우드플레어
+    = | Akamai | ~w:Akamai Technologies
+  무선 센서 네트워크 | Wireless sensor networks | cso:wireless_sensor_networks
+사이버보안 | Cybersecurity | cso:computer_security | 사이버 보안;컴퓨터 보안 | 보안 기술과 제품. 조직의 정보보안 업무는 '정보보안'을 쓴다
+  암호 기술 | Cryptography
+    대칭키 암호 | Symmetric-key cryptography | ~cso:symmetric_encryption
+      = | Advanced Encryption Standard | w | AES
+      = | ARIA | w:ARIA (cipher)
+      = | SEED | w
+    공개키 암호 | Public key cryptography | cso:public_key_cryptography
+      = | RSA | w:RSA cryptosystem
+      타원 곡선 암호 | Elliptic curve cryptography | cso:elliptic_curve_cryptography
+    양자 내성 암호 | Post-quantum cryptography | -
+    암호 해시 함수 | Cryptographic hash functions | cso:cryptographic_hash_functions
+      = | SHA-2 | w
+      = | SHA-3 | w
+    전자 서명 | Digital signatures | cso:digital_signatures | 디지털 서명
+    공개키 기반 구조 | Public key infrastructure | cso:public_key_infrastructure | PKI
+    전송 구간 암호화 | Transport encryption | -
+      = | Transport Layer Security | w | TLS
+      = | OpenSSL | w
+  신원·접근 관리 | Identity and access management | - | IAM
+    접근 통제 | Access control | | 접근 제어
+    다중 요소 인증 | Multi-factor authentication | - | MFA;2단계 인증
+    통합 인증 | Single sign-on | - | SSO
+    생체 인증 | Biometrics | cso:biometrics | 생체 인식
+    인증 규격 | Authentication standards | -
+      = | OAuth | w
+      = | OpenID | w
+      = | SAML | w:Security Assertion Markup Language
+      = | Kerberos | w:Kerberos (protocol)
+      = | FIDO | ~w:FIDO Alliance
+      = | LDAP | w:Lightweight Directory Access Protocol
+    계정 관리 제품 | Identity management products | -
+      = | Active Directory | w | 액티브 디렉터리
+      = | Keycloak | w
+      = | Okta | ~w:Okta, Inc.
+  네트워크 보안 | Network security
+    방화벽 | Firewalls | cso:firewalls
+    웹 방화벽 | Web application firewalls | - | WAF
+    침입 탐지 | Intrusion detection | | IDS;침입 탐지 시스템
+      = | Snort | w:Snort (software)
+      = | Suricata | w:Suricata (software)
+    가상 사설망 | Virtual private networks | - | VPN
+      = | WireGuard | w | 와이어가드
+      = | OpenVPN | w
+      = | IPsec | w
+    제로 트러스트 | Zero trust architecture | - | zero trust
+  위협 대응 | Threat response | -
+    악성코드 | Malware | cso:malwares | 멀웨어
+      랜섬웨어 | Ransomware | cso:ransomware
+      컴퓨터 바이러스 | Computer viruses | cso:computer_viruses
+    피싱 | Phishing | cso:phishing
+    서비스 거부 공격 | Denial-of-service attacks | cso:denial_of_service_attacks | DDoS;분산 서비스 거부 공격
+    보안 정보 이벤트 관리 | Security information and event management | - | SIEM
+      = | Wazuh | -
+    디지털 포렌식 | Digital forensics | cso:digital_forensics
+  취약점 관리 | Vulnerability management | -
+    침투 시험 | Penetration testing | - | 모의 해킹
+    취약점 식별 체계 | Vulnerability identification standards | -
+      = | Common Vulnerabilities and Exposures | w | CVE
+      = | Common Platform Enumeration | w | CPE
+      = | Common Vulnerability Scoring System | w | CVSS
+    보안 점검 도구 | Security assessment tools | -
+      = | Nmap | w
+      = | Wireshark | w | 와이어샤크
+      = | Metasploit | w
+      = | Burp Suite | w
+      = | OpenVAS | w
+      = | Trivy | -
+  개인정보 보호 기술 | Privacy-enhancing technologies | cso:privacy_preserving | 프라이버시 강화 기술
+    데이터 비식별화 | Data de-identification | cso:anonymization | 익명화;anonymization
+    차등 정보보호 | Differential privacy
+    동형 암호 | Homomorphic encryption
+컴퓨터 하드웨어 | Computer hardware
+  프로세서 | Processors | cso:microprocessor_chips
+    중앙 처리 장치 | Central processing units | - | CPU
+      = | x86-64 | w | x64
+      ARM 구조 | ARM architecture | w:ARM architecture family
+      = | RISC-V | w
+    그래픽 처리 장치 | Graphics processing units | cso:graphics_processing_unit | GPU
+    신경망 처리 장치 | Neural processing units | - | NPU;AI 반도체
+    = | FPGA | cso:field_programmable_gate_arrays | field-programmable gate array
+  메모리 장치 | Memory devices | -
+    디램 | Dynamic random-access memory | w
+    플래시 메모리 | Flash memory | w
+    고대역폭 메모리 | High Bandwidth Memory | w | HBM
+  저장 장치 | Storage devices | -
+    반도체 저장 장치 | Solid-state drives | w:Solid-state drive | SSD
+    하드 디스크 | Hard disk drives | w:Hard disk drive | HDD
+  서버 장비 | Server hardware | -
+  내장형 시스템 | Embedded systems | cso:embedded_systems | 임베디드 시스템
+    = | Arduino | w | 아두이노
+    = | Raspberry Pi | w | 라즈베리 파이
+사용자 경험·그래픽 | User experience and graphics | -
+  인간-컴퓨터 상호작용 | Human-computer interaction | cso:human_computer_interaction | HCI
+    사용자 인터페이스 | User interfaces | cso:user_interfaces
+    사용성 | Usability | cso:usability_engineering
+    웹 접근성 | Web accessibility | cso:web_accessibility
+  컴퓨터 그래픽스 | Computer graphics
+    = | OpenGL | w
+    = | Vulkan | w
+    = | Blender | w:Blender (software) | 블렌더 3D
+  확장 현실 | Extended reality | - | XR
+    가상 현실 | Virtual reality
+    증강 현실 | Augmented reality
+    메타버스 | Metaverse | -
+  게임 엔진 | Game engines | -
+    유니티 엔진 | Unity | w:Unity (game engine)
+    언리얼 엔진 | Unreal Engine | w
+    고도 엔진 | Godot | w:Godot (game engine)
+  디자인 도구 | Design tools | -
+    = | Figma | w:Figma | 피그마
+    = | Adobe Photoshop | w | 포토샵
+    = | AutoCAD | w | 오토캐드
+업무용 정보시스템 | Enterprise information systems | cso:enterprise_information_system
+  전사적 자원 관리 | Enterprise resource planning | cso:enterprise_resource_planning | ERP
+    = | SAP S/4HANA | w
+    = | Odoo | w
+  고객 관계 관리 시스템 | CRM systems | -
+    = | Salesforce | ~w | 세일즈포스
+  그룹웨어·협업 도구 | Groupware and collaboration tools | cso:groupware | 그룹웨어;협업 도구
+    = | Slack | w:Slack (software) | 슬랙
+    = | Microsoft Teams | w
+    = | Mattermost | w
+    = | Zoom | w:Zoom (software)
+    = | Notion | w:Notion (productivity software) | 노션
+  지식 관리 시스템 | Knowledge management systems | cso:knowledge_management_system | KMS
+    = | Confluence | w:Confluence (software) | 컨플루언스
+    = | Wiki.js | -
+    = | MediaWiki | w | 미디어위키
+    = | Obsidian | w:Obsidian (software) | 옵시디언
+  사무용 소프트웨어 | Office software | - | 오피스 프로그램
+    마이크로소프트 오피스 | Microsoft Office | w
+      = | Microsoft Excel | w
+      = | Microsoft Word | w
+      = | Microsoft PowerPoint | w | 파워포인트
+    = | LibreOffice | w | 리브레오피스
+    한컴오피스 | Hancom Office | - | 한글과컴퓨터 오피스
+    = | Google Workspace | w
+  업무 처리 관리 | Business process management | cso:business_process_management | BPM
+    로봇 프로세스 자동화 | Robotic process automation | - | RPA
+  제품 수명 주기 관리 | Product lifecycle management | - | PLM
+  제조 실행 시스템 | Manufacturing execution systems | - | MES
+  지리정보시스템 | Geographic information systems | cso:geographic_information_system | GIS
+    = | QGIS | w
+    = | ArcGIS | w
+    = | PostGIS | w
+융합·신기술 | Emerging technology | -
+  사물 인터넷 | Internet of things | cso:internet_of_things | IoT
+    디지털 트윈 | Digital twins | -
+    스마트 홈 | Smart homes | cso:smart_homes
+    스마트 시티 | Smart cities | cso:smart_cities
+    스마트 공장 | Smart factories | ~cso:smart_manufacturing
+  로봇 공학 | Robotics | | 로보틱스
+    = | Robot Operating System | w
+    자율 주행 | Autonomous driving | cso:autonomous_driving
+    무인 항공기 | Unmanned aerial vehicles | - | 드론;drone
+  블록체인 | Blockchain
+    스마트 계약 | Smart contracts | cso:smart_contracts
+    암호화폐 | Cryptocurrencies | cso:cryptocurrencies | 가상자산
+      비트코인 | Bitcoin | w
+      이더리움 | Ethereum | w
+    = | Hyperledger Fabric | -
+  양자 컴퓨팅 | Quantum computing | -
+    양자 알고리즘 | Quantum algorithms | -
+    = | Qiskit | w
+  3차원 프린팅 | 3D printing | - | 적층 제조;additive manufacturing
+  뇌-컴퓨터 인터페이스 | Brain-computer interfaces | cso:brain-computer_interfaces | BCI

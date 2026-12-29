@@ -1,0 +1,17 @@
+# 소프트웨어 기능·형태 (Software functions and roles) — SKOS ConceptScheme
+# 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/software-function.txt 를 고친다)
+# 네임스페이스를 바꾸려면 아래 swfn: 한 줄만 바꾼다.
+@prefix swfn: <https://vocab.theknowledges.net/skos/software-function/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+swfn: a skos:ConceptScheme ;
+  skos:prefLabel "소프트웨어 기능·형태"@ko , "Software functions and roles"@en ;
+  dct:title "소프트웨어 기능·형태"@ko , "Software functions and roles"@en ;
+  dct:description "OSS Taxonomy 0.1.0 의 기능(function)·형태(role)·계층(layer) 용어를 참고한 체계. 원본에 없는 기능 묶음 단계와 한국어 이름은 새로 만들었다. 원본 용어에 개념 주소가 없어 매핑 대신 dct:source 로 용어 파일을 적는다."@ko , "Functions, roles and layers of software, with reference to OSS Taxonomy 0.1.0. The grouping level and Korean labels are new. The source terms have no concept IRIs, so each term file is given as dct:source instead of a mapping."@en ;
+  dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+  dct:created "__DATE__"^^xsd:date ;
+  owl:versionInfo "__VERSION__" ;
+  dct:source <https://github.com/ecosyste-ms/oss-taxonomy> .

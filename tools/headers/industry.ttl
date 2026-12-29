@@ -1,0 +1,18 @@
+# 산업 분류 (Industries) — SKOS ConceptScheme
+# 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/industry.txt 를 고친다)
+# 네임스페이스를 바꾸려면 아래 industry: 한 줄만 바꾼다.
+@prefix industry: <https://vocab.theknowledges.net/skos/industry/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+industry: a skos:ConceptScheme ;
+  skos:prefLabel "산업 분류"@ko , "Industries"@en ;
+  dct:title "산업 분류"@ko , "Industries"@en ;
+  dct:description "NACE Rev. 2.1 의 대분류(A~V)와 중분류 전체, 제조업의 소분류, 금융·보험업의 소분류·세분류. 출처: © European Union, Eurostat. 한국어 이름은 비공식 번역이고, 영어 이름은 대소문자를 고쳤으며 상위와 이름이 같은 항목은 뺐다. 번역과 수정의 책임은 만든 이에게 있고 유럽연합은 책임지지 않는다. notation 은 NACE 코드."@ko , "Sections and divisions of NACE Rev. 2.1, plus groups of manufacturing and groups and classes of finance and insurance. Source: © European Union, Eurostat. Korean labels are unofficial translations; the letter case of English section labels was changed and items identical to their parent were left out. Responsibility for the translation and the changes lies with the author of this file, not with the European Union. Notations are NACE codes."@en ;
+  dct:license <https://ec.europa.eu/eurostat/help/copyright-notice> ;
+  dct:created "__DATE__"^^xsd:date ;
+  owl:versionInfo "__VERSION__" ;
+  dct:source <http://data.europa.eu/ux2/nace2.1/nace2.1> ;
+  dct:source <https://ec.europa.eu/eurostat/web/nace> .

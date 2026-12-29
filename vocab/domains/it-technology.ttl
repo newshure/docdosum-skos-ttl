@@ -1,0 +1,4351 @@
+# 정보기술 분류 (Information technology classification) — SKOS ConceptScheme
+# 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/it-technology.txt 를 고친다)
+# 네임스페이스를 바꾸려면 아래 ittech: 한 줄만 바꾼다.
+@prefix ittech: <https://vocab.theknowledges.net/skos/it-technology/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ittech: a skos:ConceptScheme ;
+  skos:prefLabel "정보기술 분류"@ko , "Information technology classification"@en ;
+  dct:title "정보기술 분류"@ko , "Information technology classification"@en ;
+  dct:description "기술 분야에서 제품명까지 내려가는 체계. 기술 분야는 Computer Science Ontology 3.5(CC BY 4.0, 고쳐 씀)를, 제품은 Wikidata(CC0)를 참고했다. 상하위 구조와 한국어 이름은 새로 만들었다. 제품명은 각 소유자의 상표일 수 있다."@ko , "Technology fields down to product names. Fields refer to the Computer Science Ontology 3.5 (CC BY 4.0; modified) and products to Wikidata (CC0). The hierarchy and Korean labels are new. Product names may be trademarks of their owners."@en ;
+  dct:license <http://creativecommons.org/licenses/by/4.0/> ;
+  dct:created "2026-12-29"^^xsd:date ;
+  owl:versionInfo "0.1.0" ;
+  dct:source <https://cso.kmi.open.ac.uk/> ;
+  dct:source <https://www.wikidata.org/> .
+
+ittech: skos:hasTopConcept ittech:artificial-intelligence , ittech:data-technology , ittech:software-engineering , ittech:web-and-mobile-technology , ittech:cloud-and-infrastructure , ittech:operating-systems , ittech:network-technology , ittech:cybersecurity , ittech:computer-hardware , ittech:user-experience-and-graphics , ittech:enterprise-information-systems , ittech:emerging-technology .
+
+ittech:artificial-intelligence a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:machine-learning , ittech:generative-ai , ittech:natural-language-processing , ittech:speech-technology , ittech:computer-vision , ittech:knowledge-representation , ittech:recommender-systems ;
+  skos:altLabel "AI"@en ;
+  skos:scopeNote "인공지능 기술과 제품"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/artificial_intelligence> ;
+  skos:prefLabel "인공지능"@ko , "Artificial intelligence"@en .
+
+ittech:machine-learning a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:artificial-intelligence ;
+  skos:narrower ittech:supervised-learning , ittech:unsupervised-learning , ittech:reinforcement-learning , ittech:federated-learning , ittech:deep-learning , ittech:machine-learning-libraries , ittech:mlops ;
+  skos:altLabel "머신러닝"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/machine_learning> ;
+  skos:prefLabel "기계학습"@ko , "Machine learning"@en .
+
+ittech:supervised-learning a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:machine-learning ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/supervised_learning> ;
+  skos:prefLabel "지도 학습"@ko , "Supervised learning"@en .
+
+ittech:unsupervised-learning a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:machine-learning ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/unsupervised_learning> ;
+  skos:prefLabel "비지도 학습"@ko , "Unsupervised learning"@en .
+
+ittech:reinforcement-learning a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:machine-learning ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/reinforcement_learning> ;
+  skos:prefLabel "강화 학습"@ko , "Reinforcement learning"@en .
+
+ittech:federated-learning a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:machine-learning ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/federated_learning> ;
+  skos:prefLabel "연합 학습"@ko , "Federated learning"@en .
+
+ittech:deep-learning a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:machine-learning ;
+  skos:narrower ittech:convolutional-neural-networks , ittech:recurrent-neural-networks , ittech:graph-neural-networks , ittech:transformer-models , ittech:deep-learning-frameworks ;
+  skos:altLabel "심층 학습"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/deep_learning> ;
+  skos:prefLabel "딥러닝"@ko , "Deep learning"@en .
+
+ittech:convolutional-neural-networks a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:deep-learning ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/convolutional_neural_networks> ;
+  skos:prefLabel "합성곱 신경망"@ko , "Convolutional neural networks"@en .
+
+ittech:recurrent-neural-networks a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:deep-learning ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/recurrent_neural_networks> ;
+  skos:prefLabel "순환 신경망"@ko , "Recurrent neural networks"@en .
+
+ittech:graph-neural-networks a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:deep-learning ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/graph_neural_networks> ;
+  skos:prefLabel "그래프 신경망"@ko , "Graph neural networks"@en .
+
+ittech:transformer-models a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:deep-learning ;
+  skos:prefLabel "트랜스포머 모델"@ko , "Transformer models"@en .
+
+ittech:deep-learning-frameworks a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:deep-learning ;
+  skos:narrower ittech:pytorch , ittech:tensorflow , ittech:keras , ittech:jax ;
+  skos:prefLabel "딥러닝 프레임워크"@ko , "Deep learning frameworks"@en .
+
+ittech:pytorch a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:deep-learning-frameworks ;
+  skos:altLabel "파이토치"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q47509047> ;
+  skos:prefLabel "PyTorch"@ko , "PyTorch"@en .
+
+ittech:tensorflow a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:deep-learning-frameworks ;
+  skos:altLabel "텐서플로"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q21447895> ;
+  skos:prefLabel "TensorFlow"@ko , "TensorFlow"@en .
+
+ittech:keras a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:deep-learning-frameworks ;
+  skos:altLabel "케라스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28470421> ;
+  skos:prefLabel "Keras"@ko , "Keras"@en .
+
+ittech:jax a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:deep-learning-frameworks ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q107382149> ;
+  skos:prefLabel "JAX"@ko , "JAX"@en .
+
+ittech:machine-learning-libraries a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:machine-learning ;
+  skos:narrower ittech:scikit-learn , ittech:xgboost , ittech:lightgbm ;
+  skos:prefLabel "기계학습 라이브러리"@ko , "Machine learning libraries"@en .
+
+ittech:scikit-learn a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:machine-learning-libraries ;
+  skos:altLabel "사이킷런"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1026367> ;
+  skos:prefLabel "scikit-learn"@ko , "scikit-learn"@en .
+
+ittech:xgboost a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:machine-learning-libraries ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q23793561> ;
+  skos:prefLabel "XGBoost"@ko , "XGBoost"@en .
+
+ittech:lightgbm a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:machine-learning-libraries ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q57267665> ;
+  skos:prefLabel "LightGBM"@ko , "LightGBM"@en .
+
+ittech:mlops a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:machine-learning ;
+  skos:narrower ittech:mlflow , ittech:kubeflow ;
+  skos:altLabel "엠엘옵스"@ko ;
+  skos:prefLabel "기계학습 운영"@ko , "MLOps"@en .
+
+ittech:mlflow a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:mlops ;
+  skos:prefLabel "MLflow"@ko , "MLflow"@en .
+
+ittech:kubeflow a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:mlops ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q65048974> ;
+  skos:prefLabel "Kubeflow"@ko , "Kubeflow"@en .
+
+ittech:generative-ai a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:artificial-intelligence ;
+  skos:narrower ittech:large-language-models , ittech:llm-serving-tools , ittech:retrieval-augmented-generation , ittech:prompt-engineering , ittech:ai-agents , ittech:image-generation-models ;
+  skos:altLabel "생성형 인공지능"@ko , "generative artificial intelligence"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/generative_ai> ;
+  skos:prefLabel "생성형 AI"@ko , "Generative AI"@en .
+
+ittech:large-language-models a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:generative-ai ;
+  skos:narrower ittech:chatgpt , ittech:claude , ittech:gemini , ittech:llama , ittech:mistral-ai , ittech:deepseek , ittech:qwen ;
+  skos:altLabel "LLM"@en , "거대 언어 모델"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/large_language_models> ;
+  skos:prefLabel "대규모 언어 모델"@ko , "Large language models"@en .
+
+ittech:chatgpt a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:large-language-models ;
+  skos:altLabel "챗GPT"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q115564437> ;
+  skos:prefLabel "ChatGPT"@ko , "ChatGPT"@en .
+
+ittech:claude a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:large-language-models ;
+  skos:altLabel "클로드"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q118876059> ;
+  skos:prefLabel "Claude"@ko , "Claude"@en .
+
+ittech:gemini a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:large-language-models ;
+  skos:altLabel "제미나이"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q123688361> ;
+  skos:prefLabel "Gemini"@ko , "Gemini"@en .
+
+ittech:llama a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:large-language-models ;
+  skos:altLabel "라마 언어 모델"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q116894231> ;
+  skos:prefLabel "Llama"@ko , "Llama"@en .
+
+ittech:mistral-ai a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:large-language-models ;
+  skos:altLabel "미스트랄"@ko ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q119718658> ;
+  skos:prefLabel "Mistral AI"@ko , "Mistral AI"@en .
+
+ittech:deepseek a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:large-language-models ;
+  skos:altLabel "딥시크"@ko ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q131577453> ;
+  skos:prefLabel "DeepSeek"@ko , "DeepSeek"@en .
+
+ittech:qwen a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:large-language-models ;
+  skos:altLabel "큐원"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q130234299> ;
+  skos:prefLabel "Qwen"@ko , "Qwen"@en .
+
+ittech:llm-serving-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:generative-ai ;
+  skos:narrower ittech:ollama , ittech:llama-cpp , ittech:vllm ;
+  skos:prefLabel "거대 언어 모델 실행 도구"@ko , "LLM serving tools"@en .
+
+ittech:ollama a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:llm-serving-tools ;
+  skos:altLabel "올라마"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q124636097> ;
+  skos:prefLabel "Ollama"@ko , "Ollama"@en .
+
+ittech:llama-cpp a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:llm-serving-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q125998452> ;
+  skos:prefLabel "llama.cpp"@ko , "llama.cpp"@en .
+
+ittech:vllm a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:llm-serving-tools ;
+  skos:prefLabel "vLLM"@ko , "vLLM"@en .
+
+ittech:retrieval-augmented-generation a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:generative-ai ;
+  skos:narrower ittech:langchain , ittech:llamaindex ;
+  skos:altLabel "RAG"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/retrieval-augmented_generation> ;
+  skos:prefLabel "검색 증강 생성"@ko , "Retrieval-augmented generation"@en .
+
+ittech:langchain a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:retrieval-augmented-generation ;
+  skos:altLabel "랭체인"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q117340550> ;
+  skos:prefLabel "LangChain"@ko , "LangChain"@en .
+
+ittech:llamaindex a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:retrieval-augmented-generation ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q125446413> ;
+  skos:prefLabel "LlamaIndex"@ko , "LlamaIndex"@en .
+
+ittech:prompt-engineering a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:generative-ai ;
+  skos:altLabel "프롬프트 설계"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/prompt_engineering> ;
+  skos:prefLabel "프롬프트 엔지니어링"@ko , "Prompt engineering"@en .
+
+ittech:ai-agents a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:generative-ai ;
+  skos:altLabel "인공지능 에이전트"@ko ;
+  skos:prefLabel "AI 에이전트"@ko , "AI agents"@en .
+
+ittech:image-generation-models a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:generative-ai ;
+  skos:narrower ittech:stable-diffusion , ittech:midjourney , ittech:dall-e ;
+  skos:altLabel "text-to-image model"@en ;
+  skos:prefLabel "이미지 생성 모델"@ko , "Image generation models"@en .
+
+ittech:stable-diffusion a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:image-generation-models ;
+  skos:altLabel "스테이블 디퓨전"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q113660857> ;
+  skos:prefLabel "Stable Diffusion"@ko , "Stable Diffusion"@en .
+
+ittech:midjourney a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:image-generation-models ;
+  skos:altLabel "미드저니"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q113070628> ;
+  skos:prefLabel "Midjourney"@ko , "Midjourney"@en .
+
+ittech:dall-e a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:image-generation-models ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q105078662> ;
+  skos:prefLabel "DALL-E"@ko , "DALL-E"@en .
+
+ittech:natural-language-processing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:artificial-intelligence ;
+  skos:narrower ittech:machine-translation , ittech:sentiment-analysis , ittech:named-entity-recognition , ittech:text-summarization , ittech:question-answering , ittech:nlp-toolkits ;
+  skos:altLabel "NLP"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/natural_language_processing> ;
+  skos:prefLabel "자연어 처리"@ko , "Natural language processing"@en .
+
+ittech:machine-translation a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:natural-language-processing ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/machine_translation> ;
+  skos:prefLabel "기계 번역"@ko , "Machine translation"@en .
+
+ittech:sentiment-analysis a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:natural-language-processing ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/sentiment_analysis> ;
+  skos:prefLabel "감성 분석"@ko , "Sentiment analysis"@en .
+
+ittech:named-entity-recognition a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:natural-language-processing ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/named_entity_recognition> ;
+  skos:prefLabel "개체명 인식"@ko , "Named entity recognition"@en .
+
+ittech:text-summarization a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:natural-language-processing ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/text_summarization> ;
+  skos:prefLabel "문서 요약"@ko , "Text summarization"@en .
+
+ittech:question-answering a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:natural-language-processing ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/question_answering> ;
+  skos:prefLabel "질의응답 시스템"@ko , "Question answering"@en .
+
+ittech:nlp-toolkits a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:natural-language-processing ;
+  skos:narrower ittech:spacy , ittech:natural-language-toolkit , ittech:hugging-face ;
+  skos:prefLabel "자연어 처리 도구"@ko , "NLP toolkits"@en .
+
+ittech:spacy a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:nlp-toolkits ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28406945> ;
+  skos:prefLabel "spaCy"@ko , "spaCy"@en .
+
+ittech:natural-language-toolkit a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:nlp-toolkits ;
+  skos:altLabel "NLTK"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1635410> ;
+  skos:prefLabel "Natural Language Toolkit"@ko , "Natural Language Toolkit"@en .
+
+ittech:hugging-face a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:nlp-toolkits ;
+  skos:altLabel "허깅 페이스"@ko ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q108943604> ;
+  skos:prefLabel "Hugging Face"@ko , "Hugging Face"@en .
+
+ittech:speech-technology a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:artificial-intelligence ;
+  skos:narrower ittech:speech-recognition , ittech:speech-synthesis ;
+  skos:prefLabel "음성 기술"@ko , "Speech technology"@en .
+
+ittech:speech-recognition a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:speech-technology ;
+  skos:narrower ittech:whisper ;
+  skos:altLabel "STT"@en , "speech-to-text"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/speech_recognition> ;
+  skos:prefLabel "음성 인식"@ko , "Speech recognition"@en .
+
+ittech:whisper a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:speech-recognition ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q120759195> ;
+  skos:prefLabel "Whisper"@ko , "Whisper"@en .
+
+ittech:speech-synthesis a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:speech-technology ;
+  skos:altLabel "TTS"@en , "text-to-speech"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/speech_synthesis> ;
+  skos:prefLabel "음성 합성"@ko , "Speech synthesis"@en .
+
+ittech:computer-vision a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:artificial-intelligence ;
+  skos:narrower ittech:object-detection , ittech:face-recognition , ittech:image-segmentation , ittech:optical-character-recognition , ittech:computer-vision-libraries ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/computer_vision> ;
+  skos:prefLabel "컴퓨터 비전"@ko , "Computer vision"@en .
+
+ittech:object-detection a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-vision ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/object_detection> ;
+  skos:prefLabel "객체 탐지"@ko , "Object detection"@en .
+
+ittech:face-recognition a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-vision ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/face_recognition> ;
+  skos:prefLabel "얼굴 인식"@ko , "Face recognition"@en .
+
+ittech:image-segmentation a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-vision ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/image_segmentation> ;
+  skos:prefLabel "영상 분할"@ko , "Image segmentation"@en .
+
+ittech:optical-character-recognition a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-vision ;
+  skos:narrower ittech:tesseract ;
+  skos:altLabel "OCR"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/optical_character_recognition> ;
+  skos:prefLabel "광학 문자 인식"@ko , "Optical character recognition"@en .
+
+ittech:tesseract a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:optical-character-recognition ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q945242> ;
+  skos:prefLabel "Tesseract"@ko , "Tesseract"@en .
+
+ittech:computer-vision-libraries a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-vision ;
+  skos:narrower ittech:opencv ;
+  skos:prefLabel "컴퓨터 비전 라이브러리"@ko , "Computer vision libraries"@en .
+
+ittech:opencv a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-vision-libraries ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q165277> ;
+  skos:prefLabel "OpenCV"@ko , "OpenCV"@en .
+
+ittech:knowledge-representation a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:artificial-intelligence ;
+  skos:narrower ittech:ontology , ittech:knowledge-graphs , ittech:expert-systems , ittech:semantic-web ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/knowledge_representation> ;
+  skos:prefLabel "지식 표현"@ko , "Knowledge representation"@en .
+
+ittech:ontology a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:knowledge-representation ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/ontology> ;
+  skos:prefLabel "온톨로지"@ko , "Ontology"@en .
+
+ittech:knowledge-graphs a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:knowledge-representation ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/knowledge_graphs> ;
+  skos:prefLabel "지식 그래프"@ko , "Knowledge graphs"@en .
+
+ittech:expert-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:knowledge-representation ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/expert_systems> ;
+  skos:prefLabel "전문가 시스템"@ko , "Expert systems"@en .
+
+ittech:semantic-web a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:knowledge-representation ;
+  skos:narrower ittech:resource-description-framework , ittech:sparql , ittech:web-ontology-language , ittech:skos , ittech:apache-jena , ittech:protege ;
+  skos:altLabel "의미 웹"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/semantic_web> ;
+  skos:prefLabel "시맨틱 웹"@ko , "Semantic web"@en .
+
+ittech:resource-description-framework a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:semantic-web ;
+  skos:altLabel "RDF"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q54872> ;
+  skos:prefLabel "Resource Description Framework"@ko , "Resource Description Framework"@en .
+
+ittech:sparql a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:semantic-web ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q54871> ;
+  skos:prefLabel "SPARQL"@ko , "SPARQL"@en .
+
+ittech:web-ontology-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:semantic-web ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q826165> ;
+  skos:prefLabel "Web Ontology Language"@ko , "Web Ontology Language"@en .
+
+ittech:skos a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:semantic-web ;
+  skos:altLabel "Simple Knowledge Organization System"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2288360> ;
+  skos:prefLabel "SKOS"@ko , "SKOS"@en .
+
+ittech:apache-jena a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:semantic-web ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1686799> ;
+  skos:prefLabel "Apache Jena"@ko , "Apache Jena"@en .
+
+ittech:protege a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:semantic-web ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2066865> ;
+  skos:prefLabel "Protégé"@ko , "Protégé"@en .
+
+ittech:recommender-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:artificial-intelligence ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/recommender_systems> ;
+  skos:prefLabel "추천 시스템"@ko , "Recommender systems"@en .
+
+ittech:data-technology a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:database-technology , ittech:big-data , ittech:data-warehouses , ittech:data-lakes , ittech:data-mining , ittech:data-quality , ittech:data-governance , ittech:master-data-management , ittech:metadata , ittech:business-intelligence , ittech:search-engines , ittech:data-science-tools ;
+  skos:prefLabel "데이터 기술"@ko , "Data technology"@en .
+
+ittech:database-technology a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:narrower ittech:relational-databases , ittech:nosql-databases , ittech:query-languages , ittech:transaction-processing ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/database_systems> ;
+  skos:prefLabel "데이터베이스 기술"@ko , "Database technology"@en .
+
+ittech:relational-databases a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:database-technology ;
+  skos:narrower ittech:open-source-relational-databases , ittech:commercial-relational-databases , ittech:distributed-sql-databases ;
+  skos:altLabel "RDBMS"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/relational_database_systems> ;
+  skos:prefLabel "관계형 데이터베이스"@ko , "Relational databases"@en .
+
+ittech:open-source-relational-databases a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:relational-databases ;
+  skos:narrower ittech:postgresql , ittech:mysql , ittech:mariadb , ittech:sqlite , ittech:firebird ;
+  skos:prefLabel "공개 관계형 데이터베이스"@ko , "Open-source relational databases"@en .
+
+ittech:postgresql a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:open-source-relational-databases ;
+  skos:altLabel "포스트그레스"@ko , "Postgres"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q192490> ;
+  skos:prefLabel "PostgreSQL"@ko , "PostgreSQL"@en .
+
+ittech:mysql a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:open-source-relational-databases ;
+  skos:altLabel "마이에스큐엘"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q850> ;
+  skos:prefLabel "MySQL"@ko , "MySQL"@en .
+
+ittech:mariadb a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:open-source-relational-databases ;
+  skos:altLabel "마리아디비"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q787177> ;
+  skos:prefLabel "MariaDB"@ko , "MariaDB"@en .
+
+ittech:sqlite a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:open-source-relational-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q319417> ;
+  skos:prefLabel "SQLite"@ko , "SQLite"@en .
+
+ittech:firebird a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:open-source-relational-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q261744> ;
+  skos:prefLabel "Firebird"@ko , "Firebird"@en .
+
+ittech:commercial-relational-databases a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:relational-databases ;
+  skos:narrower ittech:oracle-database , ittech:microsoft-sql-server , ittech:ibm-db2 , ittech:tibero , ittech:altibase ;
+  skos:prefLabel "상용 관계형 데이터베이스"@ko , "Commercial relational databases"@en .
+
+ittech:oracle-database a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:commercial-relational-databases ;
+  skos:altLabel "오라클 데이터베이스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q185524> ;
+  skos:prefLabel "Oracle Database"@ko , "Oracle Database"@en .
+
+ittech:microsoft-sql-server a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:commercial-relational-databases ;
+  skos:altLabel "MSSQL"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q215819> ;
+  skos:prefLabel "Microsoft SQL Server"@ko , "Microsoft SQL Server"@en .
+
+ittech:ibm-db2 a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:commercial-relational-databases ;
+  skos:altLabel "DB2"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q431195> ;
+  skos:prefLabel "IBM Db2"@ko , "IBM Db2"@en .
+
+ittech:tibero a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:commercial-relational-databases ;
+  skos:prefLabel "티베로"@ko , "Tibero"@en .
+
+ittech:altibase a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:commercial-relational-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4736682> ;
+  skos:prefLabel "알티베이스"@ko , "Altibase"@en .
+
+ittech:distributed-sql-databases a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:relational-databases ;
+  skos:narrower ittech:cockroachdb , ittech:yugabytedb , ittech:tidb ;
+  skos:prefLabel "분산 관계형 데이터베이스"@ko , "Distributed SQL databases"@en .
+
+ittech:cockroachdb a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-sql-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q98731903> ;
+  skos:prefLabel "CockroachDB"@ko , "CockroachDB"@en .
+
+ittech:yugabytedb a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-sql-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q97187861> ;
+  skos:prefLabel "YugabyteDB"@ko , "YugabyteDB"@en .
+
+ittech:tidb a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-sql-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q56375088> ;
+  skos:prefLabel "TiDB"@ko , "TiDB"@en .
+
+ittech:nosql-databases a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:database-technology ;
+  skos:narrower ittech:document-databases , ittech:key-value-databases , ittech:wide-column-databases , ittech:graph-databases , ittech:time-series-databases , ittech:vector-databases ;
+  skos:altLabel "NoSQL"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/nosql> ;
+  skos:prefLabel "비관계형 데이터베이스"@ko , "NoSQL databases"@en .
+
+ittech:document-databases a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:nosql-databases ;
+  skos:narrower ittech:mongodb , ittech:apache-couchdb ;
+  skos:prefLabel "문서 저장 데이터베이스"@ko , "Document databases"@en .
+
+ittech:mongodb a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:document-databases ;
+  skos:altLabel "몽고디비"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1165204> ;
+  skos:prefLabel "MongoDB"@ko , "MongoDB"@en .
+
+ittech:apache-couchdb a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:document-databases ;
+  skos:altLabel "CouchDB"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1136882> ;
+  skos:prefLabel "Apache CouchDB"@ko , "Apache CouchDB"@en .
+
+ittech:key-value-databases a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:nosql-databases ;
+  skos:narrower ittech:redis , ittech:valkey , ittech:memcached , ittech:etcd , ittech:amazon-dynamodb ;
+  skos:prefLabel "키-값 데이터베이스"@ko , "Key-value databases"@en .
+
+ittech:redis a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:key-value-databases ;
+  skos:altLabel "레디스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2136322> ;
+  skos:prefLabel "Redis"@ko , "Redis"@en .
+
+ittech:valkey a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:key-value-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q125195483> ;
+  skos:prefLabel "Valkey"@ko , "Valkey"@en .
+
+ittech:memcached a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:key-value-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q306661> ;
+  skos:prefLabel "Memcached"@ko , "Memcached"@en .
+
+ittech:etcd a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:key-value-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q96324273> ;
+  skos:prefLabel "etcd"@ko , "etcd"@en .
+
+ittech:amazon-dynamodb a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:key-value-databases ;
+  skos:altLabel "DynamoDB"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q15731832> ;
+  skos:prefLabel "Amazon DynamoDB"@ko , "Amazon DynamoDB"@en .
+
+ittech:wide-column-databases a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:nosql-databases ;
+  skos:narrower ittech:apache-cassandra , ittech:apache-hbase ;
+  skos:prefLabel "열 지향 분산 데이터베이스"@ko , "Wide-column databases"@en .
+
+ittech:apache-cassandra a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:wide-column-databases ;
+  skos:altLabel "카산드라"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q616639> ;
+  skos:prefLabel "Apache Cassandra"@ko , "Apache Cassandra"@en .
+
+ittech:apache-hbase a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:wide-column-databases ;
+  skos:altLabel "HBase"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2538066> ;
+  skos:prefLabel "Apache HBase"@ko , "Apache HBase"@en .
+
+ittech:graph-databases a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:nosql-databases ;
+  skos:narrower ittech:neo4j , ittech:janusgraph ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/graph_databases> ;
+  skos:prefLabel "그래프 데이터베이스"@ko , "Graph databases"@en .
+
+ittech:neo4j a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:graph-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1628290> ;
+  skos:prefLabel "Neo4j"@ko , "Neo4j"@en .
+
+ittech:janusgraph a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:graph-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q56856628> ;
+  skos:prefLabel "JanusGraph"@ko , "JanusGraph"@en .
+
+ittech:time-series-databases a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:nosql-databases ;
+  skos:narrower ittech:influxdb , ittech:timescaledb ;
+  skos:prefLabel "시계열 데이터베이스"@ko , "Time series databases"@en .
+
+ittech:influxdb a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:time-series-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28127110> ;
+  skos:prefLabel "InfluxDB"@ko , "InfluxDB"@en .
+
+ittech:timescaledb a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:time-series-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q111012643> ;
+  skos:prefLabel "TimescaleDB"@ko , "TimescaleDB"@en .
+
+ittech:vector-databases a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:nosql-databases ;
+  skos:narrower ittech:milvus , ittech:qdrant , ittech:chroma ;
+  skos:prefLabel "벡터 데이터베이스"@ko , "Vector databases"@en .
+
+ittech:milvus a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:vector-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q131309655> ;
+  skos:prefLabel "Milvus"@ko , "Milvus"@en .
+
+ittech:qdrant a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:vector-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q118396004> ;
+  skos:prefLabel "Qdrant"@ko , "Qdrant"@en .
+
+ittech:chroma a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:vector-databases ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q129164544> ;
+  skos:prefLabel "Chroma"@ko , "Chroma"@en .
+
+ittech:query-languages a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:database-technology ;
+  skos:narrower ittech:structured-query-language ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/query_languages> ;
+  skos:prefLabel "질의 언어"@ko , "Query languages"@en .
+
+ittech:structured-query-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:query-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q47607> ;
+  skos:prefLabel "SQL 언어"@ko , "Structured Query Language"@en .
+
+ittech:transaction-processing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:database-technology ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/transaction_processing> ;
+  skos:prefLabel "트랜잭션 처리"@ko , "Transaction processing"@en .
+
+ittech:big-data a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:narrower ittech:distributed-data-processing , ittech:stream-processing , ittech:data-integration ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/big_data> ;
+  skos:prefLabel "빅데이터"@ko , "Big data"@en .
+
+ittech:distributed-data-processing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:big-data ;
+  skos:narrower ittech:apache-hadoop , ittech:apache-spark , ittech:apache-flink , ittech:apache-hive , ittech:trino ;
+  skos:prefLabel "분산 데이터 처리"@ko , "Distributed data processing"@en .
+
+ittech:apache-hadoop a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-data-processing ;
+  skos:altLabel "하둡"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q29120> ;
+  skos:prefLabel "Apache Hadoop"@ko , "Apache Hadoop"@en .
+
+ittech:apache-spark a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-data-processing ;
+  skos:altLabel "스파크 엔진"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7573619> ;
+  skos:prefLabel "Apache Spark"@ko , "Apache Spark"@en .
+
+ittech:apache-flink a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-data-processing ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q20714460> ;
+  skos:prefLabel "Apache Flink"@ko , "Apache Flink"@en .
+
+ittech:apache-hive a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-data-processing ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4778914> ;
+  skos:prefLabel "Apache Hive"@ko , "Apache Hive"@en .
+
+ittech:trino a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-data-processing ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q110808774> ;
+  skos:prefLabel "Trino"@ko , "Trino"@en .
+
+ittech:stream-processing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:big-data ;
+  skos:narrower ittech:apache-kafka , ittech:apache-pulsar ;
+  skos:prefLabel "스트림 처리"@ko , "Stream processing"@en .
+
+ittech:apache-kafka a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:stream-processing ;
+  skos:altLabel "카프카"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q16235208> ;
+  skos:prefLabel "Apache Kafka"@ko , "Apache Kafka"@en .
+
+ittech:apache-pulsar a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:stream-processing ;
+  skos:prefLabel "Apache Pulsar"@ko , "Apache Pulsar"@en .
+
+ittech:data-integration a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:big-data ;
+  skos:narrower ittech:apache-nifi , ittech:apache-airflow , ittech:logstash , ittech:fluentd ;
+  skos:altLabel "ETL"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/data_integration> ;
+  skos:prefLabel "데이터 수집·통합"@ko , "Data integration"@en .
+
+ittech:apache-nifi a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-integration ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q23691642> ;
+  skos:prefLabel "Apache NiFi"@ko , "Apache NiFi"@en .
+
+ittech:apache-airflow a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-integration ;
+  skos:altLabel "에어플로"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28915062> ;
+  skos:prefLabel "Apache Airflow"@ko , "Apache Airflow"@en .
+
+ittech:logstash a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-integration ;
+  skos:prefLabel "Logstash"@ko , "Logstash"@en .
+
+ittech:fluentd a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-integration ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q22096657> ;
+  skos:prefLabel "Fluentd"@ko , "Fluentd"@en .
+
+ittech:data-warehouses a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:narrower ittech:snowflake , ittech:bigquery , ittech:amazon-redshift , ittech:clickhouse , ittech:duckdb , ittech:apache-druid ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/data_warehouses> ;
+  skos:prefLabel "데이터 웨어하우스"@ko , "Data warehouses"@en .
+
+ittech:snowflake a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-warehouses ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q22078063> ;
+  skos:prefLabel "Snowflake"@ko , "Snowflake"@en .
+
+ittech:bigquery a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-warehouses ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4904867> ;
+  skos:prefLabel "BigQuery"@ko , "BigQuery"@en .
+
+ittech:amazon-redshift a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-warehouses ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q17012109> ;
+  skos:prefLabel "Amazon Redshift"@ko , "Amazon Redshift"@en .
+
+ittech:clickhouse a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-warehouses ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q27825826> ;
+  skos:prefLabel "ClickHouse"@ko , "ClickHouse"@en .
+
+ittech:duckdb a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-warehouses ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q111343643> ;
+  skos:prefLabel "DuckDB"@ko , "DuckDB"@en .
+
+ittech:apache-druid a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-warehouses ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q3715530> ;
+  skos:prefLabel "Apache Druid"@ko , "Apache Druid"@en .
+
+ittech:data-lakes a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:narrower ittech:apache-iceberg , ittech:delta-lake , ittech:apache-parquet , ittech:databricks ;
+  skos:prefLabel "데이터 레이크"@ko , "Data lakes"@en .
+
+ittech:apache-iceberg a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-lakes ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q89693825> ;
+  skos:prefLabel "Apache Iceberg"@ko , "Apache Iceberg"@en .
+
+ittech:delta-lake a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-lakes ;
+  skos:prefLabel "Delta Lake"@ko , "Delta Lake"@en .
+
+ittech:apache-parquet a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-lakes ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28915683> ;
+  skos:prefLabel "Apache Parquet"@ko , "Apache Parquet"@en .
+
+ittech:databricks a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-lakes ;
+  skos:altLabel "데이터브릭스"@ko ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q18350420> ;
+  skos:prefLabel "Databricks"@ko , "Databricks"@en .
+
+ittech:data-mining a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/data_mining> ;
+  skos:prefLabel "데이터 마이닝"@ko , "Data mining"@en .
+
+ittech:data-quality a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:prefLabel "데이터 품질"@ko , "Data quality"@en .
+
+ittech:data-governance a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:altLabel "데이터 관리 체계"@ko ;
+  skos:prefLabel "데이터 거버넌스"@ko , "Data governance"@en .
+
+ittech:master-data-management a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:altLabel "MDM"@en ;
+  skos:prefLabel "마스터 데이터 관리"@ko , "Master data management"@en .
+
+ittech:metadata a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:prefLabel "메타데이터"@ko , "Metadata"@en .
+
+ittech:business-intelligence a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:narrower ittech:tableau , ittech:microsoft-power-bi , ittech:apache-superset , ittech:metabase ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/business_intelligence> ;
+  skos:prefLabel "비즈니스 인텔리전스"@ko , "Business intelligence"@en .
+
+ittech:tableau a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:business-intelligence ;
+  skos:altLabel "태블로"@ko ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q7673435> ;
+  skos:prefLabel "Tableau"@ko , "Tableau"@en .
+
+ittech:microsoft-power-bi a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:business-intelligence ;
+  skos:altLabel "Power BI"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q23542287> ;
+  skos:prefLabel "Microsoft Power BI"@ko , "Microsoft Power BI"@en .
+
+ittech:apache-superset a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:business-intelligence ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q68705831> ;
+  skos:prefLabel "Apache Superset"@ko , "Apache Superset"@en .
+
+ittech:metabase a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:business-intelligence ;
+  skos:prefLabel "Metabase"@ko , "Metabase"@en .
+
+ittech:search-engines a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:narrower ittech:elasticsearch , ittech:opensearch , ittech:apache-solr , ittech:apache-lucene ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/search_engines> ;
+  skos:prefLabel "검색 엔진"@ko , "Search engines"@en .
+
+ittech:elasticsearch a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:search-engines ;
+  skos:altLabel "엘라스틱서치"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q3050461> ;
+  skos:prefLabel "Elasticsearch"@ko , "Elasticsearch"@en .
+
+ittech:opensearch a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:search-engines ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q106497646> ;
+  skos:prefLabel "OpenSearch"@ko , "OpenSearch"@en .
+
+ittech:apache-solr a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:search-engines ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2858103> ;
+  skos:prefLabel "Apache Solr"@ko , "Apache Solr"@en .
+
+ittech:apache-lucene a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:search-engines ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q773196> ;
+  skos:prefLabel "Apache Lucene"@ko , "Apache Lucene"@en .
+
+ittech:data-science-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-technology ;
+  skos:narrower ittech:pandas , ittech:numpy , ittech:scipy , ittech:matplotlib , ittech:project-jupyter , ittech:matlab , ittech:sas , ittech:spss ;
+  skos:prefLabel "데이터 과학 도구"@ko , "Data science tools"@en .
+
+ittech:pandas a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-science-tools ;
+  skos:altLabel "판다스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q15967387> ;
+  skos:prefLabel "pandas"@ko , "pandas"@en .
+
+ittech:numpy a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-science-tools ;
+  skos:altLabel "넘파이"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q197520> ;
+  skos:prefLabel "NumPy"@ko , "NumPy"@en .
+
+ittech:scipy a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-science-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q197492> ;
+  skos:prefLabel "SciPy"@ko , "SciPy"@en .
+
+ittech:matplotlib a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-science-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2985668> ;
+  skos:prefLabel "Matplotlib"@ko , "Matplotlib"@en .
+
+ittech:project-jupyter a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-science-tools ;
+  skos:altLabel "Jupyter"@en , "주피터"@ko ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q55630549> ;
+  skos:prefLabel "Project Jupyter"@ko , "Project Jupyter"@en .
+
+ittech:matlab a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-science-tools ;
+  skos:altLabel "매트랩"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q169478> ;
+  skos:prefLabel "MATLAB"@ko , "MATLAB"@en .
+
+ittech:sas a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-science-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2003932> ;
+  skos:prefLabel "SAS"@ko , "SAS"@en .
+
+ittech:spss a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:data-science-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q181596> ;
+  skos:prefLabel "SPSS"@ko , "SPSS"@en .
+
+ittech:software-engineering a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:programming-languages , ittech:software-development-methods , ittech:software-architecture , ittech:requirements-engineering , ittech:software-quality , ittech:development-tools , ittech:application-frameworks ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/software_engineering> ;
+  skos:prefLabel "소프트웨어 공학"@ko , "Software engineering"@en .
+
+ittech:programming-languages a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-engineering ;
+  skos:narrower ittech:systems-programming-languages , ittech:general-purpose-application-languages , ittech:scripting-languages , ittech:scientific-programming-languages , ittech:functional-programming-languages , ittech:legacy-business-languages ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/programming_languages> ;
+  skos:prefLabel "프로그래밍 언어"@ko , "Programming languages"@en .
+
+ittech:systems-programming-languages a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:programming-languages ;
+  skos:narrower ittech:c-programming-language , ittech:c-plus-plus , ittech:rust-programming-language , ittech:go-programming-language , ittech:zig-programming-language , ittech:assembly-language ;
+  skos:prefLabel "시스템 프로그래밍 언어"@ko , "Systems programming languages"@en .
+
+ittech:c-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:systems-programming-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q15777> ;
+  skos:prefLabel "C 언어"@ko , "C programming language"@en .
+
+ittech:c-plus-plus a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:systems-programming-languages ;
+  skos:altLabel "씨플러스플러스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2407> ;
+  skos:prefLabel "C++"@ko , "C++"@en .
+
+ittech:rust-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:systems-programming-languages ;
+  skos:altLabel "Rust"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q575650> ;
+  skos:prefLabel "러스트 언어"@ko , "Rust programming language"@en .
+
+ittech:go-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:systems-programming-languages ;
+  skos:altLabel "고랭"@ko , "Golang"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q37227> ;
+  skos:prefLabel "Go 언어"@ko , "Go programming language"@en .
+
+ittech:zig-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:systems-programming-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q51885456> ;
+  skos:prefLabel "Zig 언어"@ko , "Zig programming language"@en .
+
+ittech:assembly-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:systems-programming-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q165436> ;
+  skos:prefLabel "어셈블리어"@ko , "Assembly language"@en .
+
+ittech:general-purpose-application-languages a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:programming-languages ;
+  skos:narrower ittech:java-programming-language , ittech:kotlin-programming-language , ittech:scala-programming-language , ittech:c-sharp , ittech:swift-programming-language , ittech:dart-programming-language ;
+  skos:prefLabel "범용 응용 프로그래밍 언어"@ko , "General-purpose application languages"@en .
+
+ittech:java-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:general-purpose-application-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q251> ;
+  skos:prefLabel "자바 언어"@ko , "Java programming language"@en .
+
+ittech:kotlin-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:general-purpose-application-languages ;
+  skos:altLabel "Kotlin"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q3816639> ;
+  skos:prefLabel "코틀린 언어"@ko , "Kotlin programming language"@en .
+
+ittech:scala-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:general-purpose-application-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q460584> ;
+  skos:prefLabel "스칼라 언어"@ko , "Scala programming language"@en .
+
+ittech:c-sharp a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:general-purpose-application-languages ;
+  skos:altLabel "씨샵"@ko , "C Sharp"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2370> ;
+  skos:prefLabel "C#"@ko , "C#"@en .
+
+ittech:swift-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:general-purpose-application-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q17118377> ;
+  skos:prefLabel "스위프트 언어"@ko , "Swift programming language"@en .
+
+ittech:dart-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:general-purpose-application-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q406009> ;
+  skos:prefLabel "다트 언어"@ko , "Dart programming language"@en .
+
+ittech:scripting-languages a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:programming-languages ;
+  skos:narrower ittech:python , ittech:javascript-programming-language , ittech:typescript , ittech:php , ittech:ruby-programming-language , ittech:perl , ittech:lua-programming-language , ittech:bash , ittech:powershell ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/scripting_languages> ;
+  skos:prefLabel "스크립트 언어"@ko , "Scripting languages"@en .
+
+ittech:python a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scripting-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28865> ;
+  skos:prefLabel "파이썬"@ko , "Python"@en .
+
+ittech:javascript-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scripting-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2005> ;
+  skos:prefLabel "자바스크립트 언어"@ko , "JavaScript programming language"@en .
+
+ittech:typescript a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scripting-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q978185> ;
+  skos:prefLabel "타입스크립트"@ko , "TypeScript"@en .
+
+ittech:php a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scripting-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q59> ;
+  skos:prefLabel "PHP"@ko , "PHP"@en .
+
+ittech:ruby-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scripting-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q161053> ;
+  skos:prefLabel "루비 언어"@ko , "Ruby programming language"@en .
+
+ittech:perl a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scripting-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q42478> ;
+  skos:prefLabel "펄 언어"@ko , "Perl"@en .
+
+ittech:lua-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scripting-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q207316> ;
+  skos:prefLabel "루아 언어"@ko , "Lua programming language"@en .
+
+ittech:bash a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scripting-languages ;
+  skos:altLabel "배시 셸"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q189248> ;
+  skos:prefLabel "Bash"@ko , "Bash"@en .
+
+ittech:powershell a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scripting-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q840410> ;
+  skos:prefLabel "파워셸"@ko , "PowerShell"@en .
+
+ittech:scientific-programming-languages a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:programming-languages ;
+  skos:narrower ittech:r-programming-language , ittech:julia-programming-language , ittech:fortran ;
+  skos:prefLabel "과학 계산 언어"@ko , "Scientific programming languages"@en .
+
+ittech:r-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scientific-programming-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q206904> ;
+  skos:prefLabel "R 언어"@ko , "R programming language"@en .
+
+ittech:julia-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scientific-programming-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2613697> ;
+  skos:prefLabel "줄리아 언어"@ko , "Julia programming language"@en .
+
+ittech:fortran a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:scientific-programming-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q83303> ;
+  skos:prefLabel "포트란"@ko , "Fortran"@en .
+
+ittech:functional-programming-languages a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:programming-languages ;
+  skos:narrower ittech:haskell , ittech:erlang , ittech:elixir-programming-language , ittech:clojure ;
+  skos:prefLabel "함수형 언어"@ko , "Functional programming languages"@en .
+
+ittech:haskell a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:functional-programming-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34010> ;
+  skos:prefLabel "하스켈"@ko , "Haskell"@en .
+
+ittech:erlang a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:functional-programming-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q334879> ;
+  skos:prefLabel "얼랭"@ko , "Erlang"@en .
+
+ittech:elixir-programming-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:functional-programming-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q5362035> ;
+  skos:prefLabel "엘릭서 언어"@ko , "Elixir programming language"@en .
+
+ittech:clojure a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:functional-programming-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q51798> ;
+  skos:prefLabel "클로저 언어"@ko , "Clojure"@en .
+
+ittech:legacy-business-languages a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:programming-languages ;
+  skos:narrower ittech:cobol , ittech:abap ;
+  skos:prefLabel "업무용 전통 언어"@ko , "Legacy business languages"@en .
+
+ittech:cobol a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:legacy-business-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q131140> ;
+  skos:prefLabel "코볼"@ko , "COBOL"@en .
+
+ittech:abap a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:legacy-business-languages ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q380523> ;
+  skos:prefLabel "ABAP"@ko , "ABAP"@en .
+
+ittech:software-development-methods a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-engineering ;
+  skos:narrower ittech:agile-software-development , ittech:scrum , ittech:devops , ittech:test-driven-development , ittech:domain-driven-design ;
+  skos:prefLabel "개발 방법론"@ko , "Software development methods"@en .
+
+ittech:agile-software-development a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-development-methods ;
+  skos:altLabel "애자일"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/agile_software_development> ;
+  skos:prefLabel "애자일 개발"@ko , "Agile software development"@en .
+
+ittech:scrum a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-development-methods ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q460387> ;
+  skos:prefLabel "스크럼"@ko , "Scrum"@en .
+
+ittech:devops a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-development-methods ;
+  skos:altLabel "개발 운영 통합"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/devops> ;
+  skos:prefLabel "데브옵스"@ko , "DevOps"@en .
+
+ittech:test-driven-development a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-development-methods ;
+  skos:altLabel "TDD"@en ;
+  skos:prefLabel "테스트 주도 개발"@ko , "Test-driven development"@en .
+
+ittech:domain-driven-design a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-development-methods ;
+  skos:altLabel "DDD"@en ;
+  skos:prefLabel "도메인 주도 설계"@ko , "Domain-driven design"@en .
+
+ittech:software-architecture a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-engineering ;
+  skos:narrower ittech:microservices , ittech:service-oriented-architecture , ittech:event-driven-architecture , ittech:design-patterns ;
+  skos:altLabel "소프트웨어 아키텍처"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/software_architecture> ;
+  skos:prefLabel "소프트웨어 구조"@ko , "Software architecture"@en .
+
+ittech:microservices a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-architecture ;
+  skos:altLabel "MSA"@en , "마이크로서비스 아키텍처"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/microservices> ;
+  skos:prefLabel "마이크로서비스"@ko , "Microservices"@en .
+
+ittech:service-oriented-architecture a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-architecture ;
+  skos:altLabel "SOA"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/service-oriented_architecture> ;
+  skos:prefLabel "서비스 지향 구조"@ko , "Service-oriented architecture"@en .
+
+ittech:event-driven-architecture a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-architecture ;
+  skos:prefLabel "이벤트 기반 구조"@ko , "Event-driven architecture"@en .
+
+ittech:design-patterns a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-architecture ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/design_patterns> ;
+  skos:prefLabel "디자인 패턴"@ko , "Design patterns"@en .
+
+ittech:requirements-engineering a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-engineering ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/requirements_engineering> ;
+  skos:prefLabel "요구공학"@ko , "Requirements engineering"@en .
+
+ittech:software-quality a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-engineering ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/software_quality> ;
+  skos:prefLabel "소프트웨어 품질"@ko , "Software quality"@en .
+
+ittech:development-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-engineering ;
+  skos:narrower ittech:integrated-development-environments , ittech:text-editors-for-development , ittech:version-control-tools , ittech:ci-cd-tools , ittech:build-automation-tools , ittech:code-quality-tools , ittech:issue-tracking-tools ;
+  skos:prefLabel "개발 도구"@ko , "Development tools"@en .
+
+ittech:integrated-development-environments a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:development-tools ;
+  skos:narrower ittech:visual-studio-code , ittech:visual-studio , ittech:intellij-idea , ittech:eclipse-ide , ittech:pycharm , ittech:android-studio , ittech:xcode ;
+  skos:altLabel "IDE"@en ;
+  skos:prefLabel "통합 개발 환경"@ko , "Integrated development environments"@en .
+
+ittech:visual-studio-code a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:integrated-development-environments ;
+  skos:altLabel "VS Code"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q19841877> ;
+  skos:prefLabel "Visual Studio Code"@ko , "Visual Studio Code"@en .
+
+ittech:visual-studio a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:integrated-development-environments ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q134067> ;
+  skos:prefLabel "Visual Studio"@ko , "Visual Studio"@en .
+
+ittech:intellij-idea a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:integrated-development-environments ;
+  skos:altLabel "인텔리제이"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1206660> ;
+  skos:prefLabel "IntelliJ IDEA"@ko , "IntelliJ IDEA"@en .
+
+ittech:eclipse-ide a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:integrated-development-environments ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q82268> ;
+  skos:prefLabel "이클립스"@ko , "Eclipse IDE"@en .
+
+ittech:pycharm a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:integrated-development-environments ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1484375> ;
+  skos:prefLabel "PyCharm"@ko , "PyCharm"@en .
+
+ittech:android-studio a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:integrated-development-environments ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13233410> ;
+  skos:prefLabel "Android Studio"@ko , "Android Studio"@en .
+
+ittech:xcode a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:integrated-development-environments ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q250328> ;
+  skos:prefLabel "Xcode"@ko , "Xcode"@en .
+
+ittech:text-editors-for-development a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:development-tools ;
+  skos:narrower ittech:vim , ittech:neovim , ittech:gnu-emacs , ittech:notepad ;
+  skos:prefLabel "문서 편집형 개발 도구"@ko , "Text editors for development"@en .
+
+ittech:vim a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:text-editors-for-development ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q131382> ;
+  skos:prefLabel "Vim"@ko , "Vim"@en .
+
+ittech:neovim a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:text-editors-for-development ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28975246> ;
+  skos:prefLabel "Neovim"@ko , "Neovim"@en .
+
+ittech:gnu-emacs a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:text-editors-for-development ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1252773> ;
+  skos:prefLabel "GNU Emacs"@ko , "GNU Emacs"@en .
+
+ittech:notepad a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:text-editors-for-development ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2033> ;
+  skos:prefLabel "Notepad++"@ko , "Notepad++"@en .
+
+ittech:version-control-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:development-tools ;
+  skos:narrower ittech:git , ittech:github , ittech:gitlab , ittech:forgejo , ittech:gitea , ittech:bitbucket , ittech:apache-subversion ;
+  skos:prefLabel "형상 관리 도구"@ko , "Version control tools"@en .
+
+ittech:git a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:version-control-tools ;
+  skos:altLabel "깃"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q186055> ;
+  skos:prefLabel "Git"@ko , "Git"@en .
+
+ittech:github a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:version-control-tools ;
+  skos:altLabel "깃허브"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q364> ;
+  skos:prefLabel "GitHub"@ko , "GitHub"@en .
+
+ittech:gitlab a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:version-control-tools ;
+  skos:altLabel "깃랩"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q16639197> ;
+  skos:prefLabel "GitLab"@ko , "GitLab"@en .
+
+ittech:forgejo a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:version-control-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q115962387> ;
+  skos:prefLabel "Forgejo"@ko , "Forgejo"@en .
+
+ittech:gitea a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:version-control-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28714270> ;
+  skos:prefLabel "Gitea"@ko , "Gitea"@en .
+
+ittech:bitbucket a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:version-control-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2493781> ;
+  skos:prefLabel "Bitbucket"@ko , "Bitbucket"@en .
+
+ittech:apache-subversion a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:version-control-tools ;
+  skos:altLabel "SVN"@en , "Subversion"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q46794> ;
+  skos:prefLabel "Apache Subversion"@ko , "Apache Subversion"@en .
+
+ittech:ci-cd-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:development-tools ;
+  skos:narrower ittech:jenkins , ittech:github-actions , ittech:argo-cd , ittech:travis-ci ;
+  skos:prefLabel "통합·배포 자동화 도구"@ko , "CI/CD tools"@en .
+
+ittech:jenkins a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:ci-cd-tools ;
+  skos:altLabel "젠킨스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7491312> ;
+  skos:prefLabel "Jenkins"@ko , "Jenkins"@en .
+
+ittech:github-actions a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:ci-cd-tools ;
+  skos:prefLabel "GitHub Actions"@ko , "GitHub Actions"@en .
+
+ittech:argo-cd a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:ci-cd-tools ;
+  skos:prefLabel "Argo CD"@ko , "Argo CD"@en .
+
+ittech:travis-ci a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:ci-cd-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q73134> ;
+  skos:prefLabel "Travis CI"@ko , "Travis CI"@en .
+
+ittech:build-automation-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:development-tools ;
+  skos:narrower ittech:apache-maven , ittech:gradle , ittech:cmake , ittech:bazel , ittech:npm ;
+  skos:prefLabel "빌드 자동화 도구"@ko , "Build automation tools"@en .
+
+ittech:apache-maven a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:build-automation-tools ;
+  skos:altLabel "메이븐"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q139941> ;
+  skos:prefLabel "Apache Maven"@ko , "Apache Maven"@en .
+
+ittech:gradle a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:build-automation-tools ;
+  skos:altLabel "그레이들"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q965596> ;
+  skos:prefLabel "Gradle"@ko , "Gradle"@en .
+
+ittech:cmake a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:build-automation-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1023904> ;
+  skos:prefLabel "CMake"@ko , "CMake"@en .
+
+ittech:bazel a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:build-automation-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25345982> ;
+  skos:prefLabel "Bazel"@ko , "Bazel"@en .
+
+ittech:npm a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:build-automation-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7067518> ;
+  skos:prefLabel "npm"@ko , "npm"@en .
+
+ittech:code-quality-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:development-tools ;
+  skos:narrower ittech:sonarqube , ittech:eslint , ittech:selenium , ittech:junit , ittech:apache-jmeter ;
+  skos:prefLabel "코드 품질 도구"@ko , "Code quality tools"@en .
+
+ittech:sonarqube a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:code-quality-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q541691> ;
+  skos:prefLabel "SonarQube"@ko , "SonarQube"@en .
+
+ittech:eslint a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:code-quality-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q55452824> ;
+  skos:prefLabel "ESLint"@ko , "ESLint"@en .
+
+ittech:selenium a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:code-quality-tools ;
+  skos:altLabel "셀레늄 도구"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q752522> ;
+  skos:prefLabel "Selenium"@ko , "Selenium"@en .
+
+ittech:junit a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:code-quality-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q847675> ;
+  skos:prefLabel "JUnit"@ko , "JUnit"@en .
+
+ittech:apache-jmeter a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:code-quality-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q616885> ;
+  skos:prefLabel "Apache JMeter"@ko , "Apache JMeter"@en .
+
+ittech:issue-tracking-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:development-tools ;
+  skos:narrower ittech:jira , ittech:redmine , ittech:bugzilla , ittech:trello ;
+  skos:prefLabel "과제 추적 도구"@ko , "Issue tracking tools"@en .
+
+ittech:jira a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:issue-tracking-tools ;
+  skos:altLabel "지라"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1359246> ;
+  skos:prefLabel "Jira"@ko , "Jira"@en .
+
+ittech:redmine a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:issue-tracking-tools ;
+  skos:altLabel "레드마인"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1149365> ;
+  skos:prefLabel "Redmine"@ko , "Redmine"@en .
+
+ittech:bugzilla a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:issue-tracking-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q55671> ;
+  skos:prefLabel "Bugzilla"@ko , "Bugzilla"@en .
+
+ittech:trello a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:issue-tracking-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7838011> ;
+  skos:prefLabel "Trello"@ko , "Trello"@en .
+
+ittech:application-frameworks a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-engineering ;
+  skos:narrower ittech:spring-framework , ittech:spring-boot , ittech:dotnet , ittech:django , ittech:flask , ittech:fastapi , ittech:ruby-on-rails , ittech:laravel , ittech:express-js , ittech:egovframe ;
+  skos:prefLabel "응용 프로그램 틀"@ko , "Application frameworks"@en .
+
+ittech:spring-framework a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-frameworks ;
+  skos:altLabel "스프링 프레임워크"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q720314> ;
+  skos:prefLabel "Spring Framework"@ko , "Spring Framework"@en .
+
+ittech:spring-boot a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-frameworks ;
+  skos:altLabel "스프링 부트"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q98731994> ;
+  skos:prefLabel "Spring Boot"@ko , "Spring Boot"@en .
+
+ittech:dotnet a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-frameworks ;
+  skos:altLabel "닷넷"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q21622213> ;
+  skos:prefLabel ".NET"@ko , ".NET"@en .
+
+ittech:django a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-frameworks ;
+  skos:altLabel "장고 프레임워크"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q842014> ;
+  skos:prefLabel "Django"@ko , "Django"@en .
+
+ittech:flask a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-frameworks ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q289281> ;
+  skos:prefLabel "Flask"@ko , "Flask"@en .
+
+ittech:fastapi a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-frameworks ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q101119404> ;
+  skos:prefLabel "FastAPI"@ko , "FastAPI"@en .
+
+ittech:ruby-on-rails a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-frameworks ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q190478> ;
+  skos:prefLabel "Ruby on Rails"@ko , "Ruby on Rails"@en .
+
+ittech:laravel a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-frameworks ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13634357> ;
+  skos:prefLabel "Laravel"@ko , "Laravel"@en .
+
+ittech:express-js a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-frameworks ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q16878131> ;
+  skos:prefLabel "Express.js"@ko , "Express.js"@en .
+
+ittech:egovframe a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-frameworks ;
+  skos:altLabel "eGovernment Standard Framework"@en ;
+  skos:prefLabel "전자정부 표준프레임워크"@ko , "eGovFrame"@en .
+
+ittech:web-and-mobile-technology a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:web-standards , ittech:web-api-technology , ittech:web-front-end-development , ittech:server-side-javascript , ittech:web-servers , ittech:web-application-servers , ittech:web-browsers , ittech:content-management-systems , ittech:mobile-app-development ;
+  skos:prefLabel "웹·모바일 기술"@ko , "Web and mobile technology"@en .
+
+ittech:web-standards a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-and-mobile-technology ;
+  skos:narrower ittech:hypertext-markup-language , ittech:cascading-style-sheets , ittech:extensible-markup-language , ittech:javascript-object-notation , ittech:yaml-data-format , ittech:webassembly ;
+  skos:prefLabel "웹 표준"@ko , "Web standards"@en .
+
+ittech:hypertext-markup-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-standards ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8811> ;
+  skos:prefLabel "HTML 언어"@ko , "HyperText Markup Language"@en .
+
+ittech:cascading-style-sheets a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-standards ;
+  skos:altLabel "캐스케이딩 스타일 시트"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q46441> ;
+  skos:prefLabel "CSS 스타일 언어"@ko , "Cascading Style Sheets"@en .
+
+ittech:extensible-markup-language a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-standards ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2115> ;
+  skos:prefLabel "XML 언어"@ko , "Extensible Markup Language"@en .
+
+ittech:javascript-object-notation a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-standards ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2063> ;
+  skos:prefLabel "JSON 형식"@ko , "JavaScript Object Notation"@en .
+
+ittech:yaml-data-format a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-standards ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q281876> ;
+  skos:prefLabel "YAML 형식"@ko , "YAML data format"@en .
+
+ittech:webassembly a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-standards ;
+  skos:altLabel "웹어셈블리"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q20155677> ;
+  skos:prefLabel "WebAssembly"@ko , "WebAssembly"@en .
+
+ittech:web-api-technology a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-and-mobile-technology ;
+  skos:narrower ittech:rest , ittech:graphql , ittech:grpc , ittech:openapi-specification , ittech:soap , ittech:model-context-protocol ;
+  skos:prefLabel "웹 API 기술"@ko , "Web API technology"@en .
+
+ittech:rest a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-api-technology ;
+  skos:altLabel "RESTful API"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q749568> ;
+  skos:prefLabel "REST"@ko , "REST"@en .
+
+ittech:graphql a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-api-technology ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25104949> ;
+  skos:prefLabel "GraphQL"@ko , "GraphQL"@en .
+
+ittech:grpc a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-api-technology ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q26356541> ;
+  skos:prefLabel "gRPC"@ko , "gRPC"@en .
+
+ittech:openapi-specification a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-api-technology ;
+  skos:altLabel "OpenAPI"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q18393146> ;
+  skos:prefLabel "OpenAPI Specification"@ko , "OpenAPI Specification"@en .
+
+ittech:soap a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-api-technology ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q189620> ;
+  skos:prefLabel "SOAP"@ko , "SOAP"@en .
+
+ittech:model-context-protocol a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-api-technology ;
+  skos:altLabel "MCP"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q133436854> ;
+  skos:prefLabel "Model Context Protocol"@ko , "Model Context Protocol"@en .
+
+ittech:web-front-end-development a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-and-mobile-technology ;
+  skos:narrower ittech:react , ittech:vue-js , ittech:angular , ittech:svelte , ittech:next-js , ittech:jquery , ittech:bootstrap , ittech:tailwind-css , ittech:webpack , ittech:vite ;
+  skos:prefLabel "웹 화면 개발"@ko , "Web front-end development"@en .
+
+ittech:react a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-front-end-development ;
+  skos:altLabel "리액트"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q19399674> ;
+  skos:prefLabel "React"@ko , "React"@en .
+
+ittech:vue-js a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-front-end-development ;
+  skos:altLabel "뷰제이에스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q24589705> ;
+  skos:prefLabel "Vue.js"@ko , "Vue.js"@en .
+
+ittech:angular a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-front-end-development ;
+  skos:altLabel "앵귤러"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28925578> ;
+  skos:prefLabel "Angular"@ko , "Angular"@en .
+
+ittech:svelte a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-front-end-development ;
+  skos:altLabel "스벨트"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q16863097> ;
+  skos:prefLabel "Svelte"@ko , "Svelte"@en .
+
+ittech:next-js a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-front-end-development ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q56062435> ;
+  skos:prefLabel "Next.js"@ko , "Next.js"@en .
+
+ittech:jquery a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-front-end-development ;
+  skos:altLabel "제이쿼리"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q230036> ;
+  skos:prefLabel "jQuery"@ko , "jQuery"@en .
+
+ittech:bootstrap a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-front-end-development ;
+  skos:altLabel "부트스트랩 프레임워크"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q893195> ;
+  skos:prefLabel "Bootstrap"@ko , "Bootstrap"@en .
+
+ittech:tailwind-css a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-front-end-development ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q102173844> ;
+  skos:prefLabel "Tailwind CSS"@ko , "Tailwind CSS"@en .
+
+ittech:webpack a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-front-end-development ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q22909730> ;
+  skos:prefLabel "Webpack"@ko , "Webpack"@en .
+
+ittech:vite a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-front-end-development ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q111590996> ;
+  skos:prefLabel "Vite"@ko , "Vite"@en .
+
+ittech:server-side-javascript a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-and-mobile-technology ;
+  skos:narrower ittech:node-js , ittech:deno , ittech:bun ;
+  skos:prefLabel "서버 측 자바스크립트"@ko , "Server-side JavaScript"@en .
+
+ittech:node-js a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:server-side-javascript ;
+  skos:altLabel "노드제이에스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q756100> ;
+  skos:prefLabel "Node.js"@ko , "Node.js"@en .
+
+ittech:deno a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:server-side-javascript ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q65070939> ;
+  skos:prefLabel "Deno"@ko , "Deno"@en .
+
+ittech:bun a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:server-side-javascript ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q113048518> ;
+  skos:prefLabel "Bun"@ko , "Bun"@en .
+
+ittech:web-servers a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-and-mobile-technology ;
+  skos:narrower ittech:nginx , ittech:apache-http-server , ittech:internet-information-services , ittech:haproxy , ittech:traefik ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/web_servers> ;
+  skos:prefLabel "웹 서버"@ko , "Web servers"@en .
+
+ittech:nginx a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-servers ;
+  skos:altLabel "엔진엑스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q306144> ;
+  skos:prefLabel "Nginx"@ko , "Nginx"@en .
+
+ittech:apache-http-server a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-servers ;
+  skos:altLabel "아파치 웹 서버"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11354> ;
+  skos:prefLabel "Apache HTTP Server"@ko , "Apache HTTP Server"@en .
+
+ittech:internet-information-services a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-servers ;
+  skos:altLabel "IIS"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11341> ;
+  skos:prefLabel "Internet Information Services"@ko , "Internet Information Services"@en .
+
+ittech:haproxy a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-servers ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q5628948> ;
+  skos:prefLabel "HAProxy"@ko , "HAProxy"@en .
+
+ittech:traefik a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-servers ;
+  skos:prefLabel "Traefik"@ko , "Traefik"@en .
+
+ittech:web-application-servers a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-and-mobile-technology ;
+  skos:narrower ittech:apache-tomcat , ittech:wildfly , ittech:oracle-weblogic-server , ittech:ibm-websphere-application-server , ittech:jeus ;
+  skos:altLabel "WAS"@en ;
+  skos:prefLabel "웹 애플리케이션 서버"@ko , "Web application servers"@en .
+
+ittech:apache-tomcat a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-application-servers ;
+  skos:altLabel "톰캣"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q507430> ;
+  skos:prefLabel "Apache Tomcat"@ko , "Apache Tomcat"@en .
+
+ittech:wildfly a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-application-servers ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q68850> ;
+  skos:prefLabel "WildFly"@ko , "WildFly"@en .
+
+ittech:oracle-weblogic-server a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-application-servers ;
+  skos:altLabel "WebLogic"@en ;
+  skos:prefLabel "Oracle WebLogic Server"@ko , "Oracle WebLogic Server"@en .
+
+ittech:ibm-websphere-application-server a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-application-servers ;
+  skos:altLabel "WebSphere"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q81612> ;
+  skos:prefLabel "IBM WebSphere Application Server"@ko , "IBM WebSphere Application Server"@en .
+
+ittech:jeus a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-application-servers ;
+  skos:prefLabel "제우스 WAS"@ko , "JEUS"@en .
+
+ittech:web-browsers a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-and-mobile-technology ;
+  skos:narrower ittech:google-chrome , ittech:firefox , ittech:safari , ittech:microsoft-edge ;
+  skos:prefLabel "웹 브라우저"@ko , "Web browsers"@en .
+
+ittech:google-chrome a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-browsers ;
+  skos:altLabel "크롬 브라우저"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q777> ;
+  skos:prefLabel "Google Chrome"@ko , "Google Chrome"@en .
+
+ittech:firefox a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-browsers ;
+  skos:altLabel "파이어폭스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q698> ;
+  skos:prefLabel "Firefox"@ko , "Firefox"@en .
+
+ittech:safari a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-browsers ;
+  skos:altLabel "사파리 브라우저"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q35773> ;
+  skos:prefLabel "Safari"@ko , "Safari"@en .
+
+ittech:microsoft-edge a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-browsers ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q133247080> ;
+  skos:prefLabel "Microsoft Edge"@ko , "Microsoft Edge"@en .
+
+ittech:content-management-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-and-mobile-technology ;
+  skos:narrower ittech:wordpress , ittech:drupal , ittech:joomla ;
+  skos:altLabel "CMS"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/content_management_system> ;
+  skos:prefLabel "콘텐츠 관리 시스템"@ko , "Content management systems"@en .
+
+ittech:wordpress a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:content-management-systems ;
+  skos:altLabel "워드프레스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13166> ;
+  skos:prefLabel "WordPress"@ko , "WordPress"@en .
+
+ittech:drupal a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:content-management-systems ;
+  skos:altLabel "드루팔"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q170855> ;
+  skos:prefLabel "Drupal"@ko , "Drupal"@en .
+
+ittech:joomla a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:content-management-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q13167> ;
+  skos:prefLabel "Joomla"@ko , "Joomla"@en .
+
+ittech:mobile-app-development a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:web-and-mobile-technology ;
+  skos:narrower ittech:flutter , ittech:react-native ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/mobile_applications> ;
+  skos:prefLabel "모바일 앱 개발"@ko , "Mobile app development"@en .
+
+ittech:flutter a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:mobile-app-development ;
+  skos:altLabel "플러터"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q39072787> ;
+  skos:prefLabel "Flutter"@ko , "Flutter"@en .
+
+ittech:react-native a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:mobile-app-development ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q55774523> ;
+  skos:prefLabel "React Native"@ko , "React Native"@en .
+
+ittech:cloud-and-infrastructure a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:cloud-computing , ittech:virtualization , ittech:infrastructure-automation , ittech:monitoring-and-observability-tools , ittech:storage-technology , ittech:high-performance-computing , ittech:distributed-systems , ittech:data-centers ;
+  skos:prefLabel "클라우드·인프라"@ko , "Cloud and infrastructure"@en .
+
+ittech:cloud-computing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-and-infrastructure ;
+  skos:narrower ittech:cloud-service-models , ittech:public-clouds , ittech:private-clouds ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/cloud_computing> ;
+  skos:prefLabel "클라우드 컴퓨팅"@ko , "Cloud computing"@en .
+
+ittech:cloud-service-models a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-computing ;
+  skos:narrower ittech:infrastructure-as-a-service , ittech:platform-as-a-service , ittech:software-as-a-service , ittech:serverless-computing ;
+  skos:prefLabel "클라우드 서비스 모형"@ko , "Cloud service models"@en .
+
+ittech:infrastructure-as-a-service a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-service-models ;
+  skos:altLabel "IaaS"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/infrastructure_as_a_service_%28iaas%29> ;
+  skos:prefLabel "서비스형 인프라"@ko , "Infrastructure as a service"@en .
+
+ittech:platform-as-a-service a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-service-models ;
+  skos:altLabel "PaaS"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/platform_as_a_service_%28paas%29> ;
+  skos:prefLabel "서비스형 플랫폼"@ko , "Platform as a service"@en .
+
+ittech:software-as-a-service a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-service-models ;
+  skos:altLabel "SaaS"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/software_as_a_service> ;
+  skos:prefLabel "서비스형 소프트웨어"@ko , "Software as a service"@en .
+
+ittech:serverless-computing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-service-models ;
+  skos:prefLabel "서버리스 컴퓨팅"@ko , "Serverless computing"@en .
+
+ittech:public-clouds a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-computing ;
+  skos:narrower ittech:amazon-web-services , ittech:microsoft-azure , ittech:google-cloud , ittech:naver-cloud-platform ;
+  skos:altLabel "퍼블릭 클라우드"@ko ;
+  skos:prefLabel "공용 클라우드"@ko , "Public clouds"@en .
+
+ittech:amazon-web-services a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:public-clouds ;
+  skos:narrower ittech:amazon-ec2 , ittech:amazon-s3 , ittech:aws-lambda ;
+  skos:altLabel "AWS"@en , "아마존 웹 서비스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q456157> ;
+  skos:prefLabel "Amazon Web Services"@ko , "Amazon Web Services"@en .
+
+ittech:amazon-ec2 a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:amazon-web-services ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2072356> ;
+  skos:prefLabel "Amazon EC2"@ko , "Amazon EC2"@en .
+
+ittech:amazon-s3 a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:amazon-web-services ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2593067> ;
+  skos:prefLabel "Amazon S3"@ko , "Amazon S3"@en .
+
+ittech:aws-lambda a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:amazon-web-services ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q21462856> ;
+  skos:prefLabel "AWS Lambda"@ko , "AWS Lambda"@en .
+
+ittech:microsoft-azure a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:public-clouds ;
+  skos:altLabel "애저"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q725967> ;
+  skos:prefLabel "Microsoft Azure"@ko , "Microsoft Azure"@en .
+
+ittech:google-cloud a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:public-clouds ;
+  skos:altLabel "GCP"@en , "구글 클라우드"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q17054505> ;
+  skos:prefLabel "Google Cloud"@ko , "Google Cloud"@en .
+
+ittech:naver-cloud-platform a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:public-clouds ;
+  skos:prefLabel "네이버 클라우드"@ko , "Naver Cloud Platform"@en .
+
+ittech:private-clouds a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-computing ;
+  skos:narrower ittech:openstack , ittech:nextcloud ;
+  skos:altLabel "프라이빗 클라우드"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/private_clouds> ;
+  skos:prefLabel "사설 클라우드"@ko , "Private clouds"@en .
+
+ittech:openstack a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:private-clouds ;
+  skos:altLabel "오픈스택"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1470293> ;
+  skos:prefLabel "OpenStack"@ko , "OpenStack"@en .
+
+ittech:nextcloud a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:private-clouds ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25874683> ;
+  skos:prefLabel "Nextcloud"@ko , "Nextcloud"@en .
+
+ittech:virtualization a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-and-infrastructure ;
+  skos:narrower ittech:server-virtualization , ittech:desktop-virtualization , ittech:container-technology ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/virtualization> ;
+  skos:prefLabel "가상화"@ko , "Virtualization"@en .
+
+ittech:server-virtualization a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:virtualization ;
+  skos:narrower ittech:vmware-esxi , ittech:kernel-based-virtual-machine , ittech:hyper-v , ittech:proxmox-ve , ittech:virtualbox , ittech:qemu , ittech:xen ;
+  skos:altLabel "하이퍼바이저"@ko , "hypervisor"@en ;
+  skos:prefLabel "서버 가상화"@ko , "Server virtualization"@en .
+
+ittech:vmware-esxi a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:server-virtualization ;
+  skos:altLabel "ESXi"@en ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q179116> ;
+  skos:prefLabel "VMware ESXi"@ko , "VMware ESXi"@en .
+
+ittech:kernel-based-virtual-machine a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:server-virtualization ;
+  skos:altLabel "KVM"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q377539> ;
+  skos:prefLabel "Kernel-based Virtual Machine"@ko , "Kernel-based Virtual Machine"@en .
+
+ittech:hyper-v a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:server-virtualization ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11278> ;
+  skos:prefLabel "Hyper-V"@ko , "Hyper-V"@en .
+
+ittech:proxmox-ve a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:server-virtualization ;
+  skos:altLabel "Proxmox"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q344376> ;
+  skos:prefLabel "Proxmox VE"@ko , "Proxmox VE"@en .
+
+ittech:virtualbox a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:server-virtualization ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11393> ;
+  skos:prefLabel "VirtualBox"@ko , "VirtualBox"@en .
+
+ittech:qemu a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:server-virtualization ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q624699> ;
+  skos:prefLabel "QEMU"@ko , "QEMU"@en .
+
+ittech:xen a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:server-virtualization ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q863957> ;
+  skos:prefLabel "Xen"@ko , "Xen"@en .
+
+ittech:desktop-virtualization a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:virtualization ;
+  skos:altLabel "VDI"@en ;
+  skos:prefLabel "데스크톱 가상화"@ko , "Desktop virtualization"@en .
+
+ittech:container-technology a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:virtualization ;
+  skos:narrower ittech:container-runtimes , ittech:container-orchestration , ittech:container-image-registries ;
+  skos:prefLabel "컨테이너 기술"@ko , "Container technology"@en .
+
+ittech:container-runtimes a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-technology ;
+  skos:narrower ittech:docker , ittech:podman , ittech:containerd ;
+  skos:prefLabel "컨테이너 실행 환경"@ko , "Container runtimes"@en .
+
+ittech:docker a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-runtimes ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q15206305> ;
+  skos:prefLabel "도커"@ko , "Docker"@en .
+
+ittech:podman a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-runtimes ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q70876440> ;
+  skos:prefLabel "Podman"@ko , "Podman"@en .
+
+ittech:containerd a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-runtimes ;
+  skos:prefLabel "containerd"@ko , "containerd"@en .
+
+ittech:container-orchestration a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-technology ;
+  skos:narrower ittech:kubernetes , ittech:red-hat-openshift , ittech:k3s , ittech:rancher , ittech:helm , ittech:istio ;
+  skos:prefLabel "컨테이너 오케스트레이션"@ko , "Container orchestration"@en .
+
+ittech:kubernetes a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-orchestration ;
+  skos:altLabel "쿠버네티스"@ko , "K8s"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q22661306> ;
+  skos:prefLabel "Kubernetes"@ko , "Kubernetes"@en .
+
+ittech:red-hat-openshift a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-orchestration ;
+  skos:altLabel "OpenShift"@en , "오픈시프트"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2912272> ;
+  skos:prefLabel "Red Hat OpenShift"@ko , "Red Hat OpenShift"@en .
+
+ittech:k3s a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-orchestration ;
+  skos:prefLabel "K3s"@ko , "K3s"@en .
+
+ittech:rancher a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-orchestration ;
+  skos:prefLabel "Rancher"@ko , "Rancher"@en .
+
+ittech:helm a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-orchestration ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q125398382> ;
+  skos:prefLabel "Helm"@ko , "Helm"@en .
+
+ittech:istio a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-orchestration ;
+  skos:prefLabel "Istio"@ko , "Istio"@en .
+
+ittech:container-image-registries a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-technology ;
+  skos:narrower ittech:harbor , ittech:docker-hub ;
+  skos:altLabel "container registry"@en ;
+  skos:prefLabel "컨테이너 이미지 저장소"@ko , "Container image registries"@en .
+
+ittech:harbor a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-image-registries ;
+  skos:prefLabel "Harbor"@ko , "Harbor"@en .
+
+ittech:docker-hub a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:container-image-registries ;
+  skos:prefLabel "Docker Hub"@ko , "Docker Hub"@en .
+
+ittech:infrastructure-automation a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-and-infrastructure ;
+  skos:narrower ittech:ansible , ittech:terraform , ittech:opentofu , ittech:puppet , ittech:chef ;
+  skos:altLabel "코드형 인프라"@ko , "IaC"@en , "infrastructure as code"@en ;
+  skos:prefLabel "인프라 자동화"@ko , "Infrastructure automation"@en .
+
+ittech:ansible a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:infrastructure-automation ;
+  skos:altLabel "앤서블"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2852503> ;
+  skos:prefLabel "Ansible"@ko , "Ansible"@en .
+
+ittech:terraform a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:infrastructure-automation ;
+  skos:altLabel "테라폼"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28957072> ;
+  skos:prefLabel "Terraform"@ko , "Terraform"@en .
+
+ittech:opentofu a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:infrastructure-automation ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q122779433> ;
+  skos:prefLabel "OpenTofu"@ko , "OpenTofu"@en .
+
+ittech:puppet a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:infrastructure-automation ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2095962> ;
+  skos:prefLabel "Puppet"@ko , "Puppet"@en .
+
+ittech:chef a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:infrastructure-automation ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q24479> ;
+  skos:prefLabel "Chef"@ko , "Chef"@en .
+
+ittech:monitoring-and-observability-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-and-infrastructure ;
+  skos:narrower ittech:prometheus , ittech:grafana , ittech:zabbix , ittech:nagios , ittech:kibana , ittech:opentelemetry , ittech:splunk , ittech:datadog ;
+  skos:altLabel "관측 가능성"@ko , "observability"@en ;
+  skos:prefLabel "시스템 감시 도구"@ko , "Monitoring and observability tools"@en .
+
+ittech:prometheus a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:monitoring-and-observability-tools ;
+  skos:altLabel "프로메테우스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q52534999> ;
+  skos:prefLabel "Prometheus"@ko , "Prometheus"@en .
+
+ittech:grafana a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:monitoring-and-observability-tools ;
+  skos:altLabel "그라파나"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q43399271> ;
+  skos:prefLabel "Grafana"@ko , "Grafana"@en .
+
+ittech:zabbix a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:monitoring-and-observability-tools ;
+  skos:altLabel "자빅스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q136722> ;
+  skos:prefLabel "Zabbix"@ko , "Zabbix"@en .
+
+ittech:nagios a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:monitoring-and-observability-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1134360> ;
+  skos:prefLabel "Nagios"@ko , "Nagios"@en .
+
+ittech:kibana a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:monitoring-and-observability-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q21156460> ;
+  skos:prefLabel "Kibana"@ko , "Kibana"@en .
+
+ittech:opentelemetry a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:monitoring-and-observability-tools ;
+  skos:prefLabel "OpenTelemetry"@ko , "OpenTelemetry"@en .
+
+ittech:splunk a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:monitoring-and-observability-tools ;
+  skos:altLabel "스플렁크"@ko ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q1835753> ;
+  skos:prefLabel "Splunk"@ko , "Splunk"@en .
+
+ittech:datadog a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:monitoring-and-observability-tools ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q16248637> ;
+  skos:prefLabel "Datadog"@ko , "Datadog"@en .
+
+ittech:storage-technology a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-and-infrastructure ;
+  skos:narrower ittech:distributed-storage , ittech:disk-arrays , ittech:network-storage , ittech:file-systems , ittech:backup-and-recovery ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/storage_systems> ;
+  skos:prefLabel "스토리지 기술"@ko , "Storage technology"@en .
+
+ittech:distributed-storage a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:storage-technology ;
+  skos:narrower ittech:ceph , ittech:glusterfs , ittech:minio , ittech:hadoop-distributed-file-system ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/distributed_storage> ;
+  skos:prefLabel "분산 스토리지"@ko , "Distributed storage"@en .
+
+ittech:ceph a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-storage ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4035967> ;
+  skos:prefLabel "Ceph"@ko , "Ceph"@en .
+
+ittech:glusterfs a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-storage ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q12014467> ;
+  skos:prefLabel "GlusterFS"@ko , "GlusterFS"@en .
+
+ittech:minio a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-storage ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28956397> ;
+  skos:prefLabel "MinIO"@ko , "MinIO"@en .
+
+ittech:hadoop-distributed-file-system a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-storage ;
+  skos:altLabel "HDFS"@en ;
+  skos:prefLabel "Hadoop Distributed File System"@ko , "Hadoop Distributed File System"@en .
+
+ittech:disk-arrays a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:storage-technology ;
+  skos:narrower ittech:raid ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/disk_arrays> ;
+  skos:prefLabel "디스크 배열"@ko , "Disk arrays"@en .
+
+ittech:raid a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:disk-arrays ;
+  skos:altLabel "레이드 구성"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q179299> ;
+  skos:prefLabel "RAID"@ko , "RAID"@en .
+
+ittech:network-storage a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:storage-technology ;
+  skos:altLabel "NAS"@en , "SAN"@en ;
+  skos:prefLabel "네트워크 스토리지"@ko , "Network storage"@en .
+
+ittech:file-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:storage-technology ;
+  skos:narrower ittech:ext4 , ittech:xfs , ittech:zfs , ittech:btrfs , ittech:ntfs ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/file_systems> ;
+  skos:prefLabel "파일 시스템"@ko , "File systems"@en .
+
+ittech:ext4 a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:file-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q283827> ;
+  skos:prefLabel "ext4"@ko , "ext4"@en .
+
+ittech:xfs a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:file-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q394011> ;
+  skos:prefLabel "XFS"@ko , "XFS"@en .
+
+ittech:zfs a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:file-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q136113> ;
+  skos:prefLabel "ZFS"@ko , "ZFS"@en .
+
+ittech:btrfs a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:file-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q283820> ;
+  skos:prefLabel "Btrfs"@ko , "Btrfs"@en .
+
+ittech:ntfs a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:file-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q183205> ;
+  skos:prefLabel "NTFS"@ko , "NTFS"@en .
+
+ittech:backup-and-recovery a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:storage-technology ;
+  skos:narrower ittech:veeam , ittech:bacula ;
+  skos:prefLabel "백업·복구"@ko , "Backup and recovery"@en .
+
+ittech:veeam a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:backup-and-recovery ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q7918048> ;
+  skos:prefLabel "Veeam"@ko , "Veeam"@en .
+
+ittech:bacula a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:backup-and-recovery ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q591063> ;
+  skos:prefLabel "Bacula"@ko , "Bacula"@en .
+
+ittech:high-performance-computing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-and-infrastructure ;
+  skos:narrower ittech:parallel-processing , ittech:grid-computing , ittech:cluster-workload-managers ;
+  skos:altLabel "HPC"@en , "슈퍼컴퓨팅"@ko ;
+  skos:closeMatch <https://cso.kmi.open.ac.uk/topics/high_performance_computing_systems> ;
+  skos:prefLabel "고성능 컴퓨팅"@ko , "High performance computing"@en .
+
+ittech:parallel-processing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:high-performance-computing ;
+  skos:narrower ittech:cuda , ittech:openmp , ittech:message-passing-interface ;
+  skos:altLabel "parallel computing"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/parallel_processing> ;
+  skos:prefLabel "병렬 컴퓨팅"@ko , "Parallel processing"@en .
+
+ittech:cuda a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:parallel-processing ;
+  skos:altLabel "쿠다"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q477690> ;
+  skos:prefLabel "CUDA"@ko , "CUDA"@en .
+
+ittech:openmp a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:parallel-processing ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q496579> ;
+  skos:prefLabel "OpenMP"@ko , "OpenMP"@en .
+
+ittech:message-passing-interface a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:parallel-processing ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q127879> ;
+  skos:prefLabel "Message Passing Interface"@ko , "Message Passing Interface"@en .
+
+ittech:grid-computing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:high-performance-computing ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/grid_computing> ;
+  skos:prefLabel "그리드 컴퓨팅"@ko , "Grid computing"@en .
+
+ittech:cluster-workload-managers a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:high-performance-computing ;
+  skos:narrower ittech:slurm ;
+  skos:prefLabel "작업 관리 시스템"@ko , "Cluster workload managers"@en .
+
+ittech:slurm a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cluster-workload-managers ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q3459703> ;
+  skos:prefLabel "Slurm"@ko , "Slurm"@en .
+
+ittech:distributed-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-and-infrastructure ;
+  skos:narrower ittech:edge-computing , ittech:message-brokers , ittech:consensus-algorithms ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/distributed_computer_systems> ;
+  skos:prefLabel "분산 시스템"@ko , "Distributed systems"@en .
+
+ittech:edge-computing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-systems ;
+  skos:prefLabel "엣지 컴퓨팅"@ko , "Edge computing"@en .
+
+ittech:message-brokers a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-systems ;
+  skos:narrower ittech:rabbitmq , ittech:apache-activemq , ittech:nats ;
+  skos:altLabel "메시지 큐"@ko , "message queue"@en ;
+  skos:prefLabel "메시지 중개"@ko , "Message brokers"@en .
+
+ittech:rabbitmq a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:message-brokers ;
+  skos:altLabel "래빗엠큐"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2081413> ;
+  skos:prefLabel "RabbitMQ"@ko , "RabbitMQ"@en .
+
+ittech:apache-activemq a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:message-brokers ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q773135> ;
+  skos:prefLabel "Apache ActiveMQ"@ko , "Apache ActiveMQ"@en .
+
+ittech:nats a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:message-brokers ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q25327044> ;
+  skos:prefLabel "NATS"@ko , "NATS"@en .
+
+ittech:consensus-algorithms a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:distributed-systems ;
+  skos:closeMatch <https://cso.kmi.open.ac.uk/topics/consensus_protocols> ;
+  skos:prefLabel "합의 알고리즘"@ko , "Consensus algorithms"@en .
+
+ittech:data-centers a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cloud-and-infrastructure ;
+  skos:altLabel "전산 센터"@ko , "IDC"@en ;
+  skos:prefLabel "데이터 센터"@ko , "Data centers"@en .
+
+ittech:operating-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:linux , ittech:unix , ittech:microsoft-windows , ittech:macos , ittech:mobile-operating-systems , ittech:real-time-operating-systems ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/operating_systems> ;
+  skos:prefLabel "운영체제"@ko , "Operating systems"@en .
+
+ittech:linux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:operating-systems ;
+  skos:narrower ittech:red-hat-family-linux , ittech:debian-family-linux , ittech:independent-linux-distributions ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q388> ;
+  skos:prefLabel "리눅스"@ko , "Linux"@en .
+
+ittech:red-hat-family-linux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:linux ;
+  skos:narrower ittech:red-hat-enterprise-linux , ittech:rocky-linux , ittech:almalinux , ittech:centos , ittech:fedora-linux , ittech:oracle-linux ;
+  skos:prefLabel "레드햇 계열 리눅스"@ko , "Red Hat family Linux"@en .
+
+ittech:red-hat-enterprise-linux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:red-hat-family-linux ;
+  skos:altLabel "RHEL"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q215273> ;
+  skos:prefLabel "Red Hat Enterprise Linux"@ko , "Red Hat Enterprise Linux"@en .
+
+ittech:rocky-linux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:red-hat-family-linux ;
+  skos:altLabel "로키 리눅스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q104102686> ;
+  skos:prefLabel "Rocky Linux"@ko , "Rocky Linux"@en .
+
+ittech:almalinux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:red-hat-family-linux ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q106601457> ;
+  skos:prefLabel "AlmaLinux"@ko , "AlmaLinux"@en .
+
+ittech:centos a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:red-hat-family-linux ;
+  skos:altLabel "센토스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q207542> ;
+  skos:prefLabel "CentOS"@ko , "CentOS"@en .
+
+ittech:fedora-linux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:red-hat-family-linux ;
+  skos:altLabel "페도라 리눅스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q48267> ;
+  skos:prefLabel "Fedora Linux"@ko , "Fedora Linux"@en .
+
+ittech:oracle-linux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:red-hat-family-linux ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q46094> ;
+  skos:prefLabel "Oracle Linux"@ko , "Oracle Linux"@en .
+
+ittech:debian-family-linux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:linux ;
+  skos:narrower ittech:debian , ittech:ubuntu , ittech:linux-mint , ittech:kali-linux ;
+  skos:prefLabel "데비안 계열 리눅스"@ko , "Debian family Linux"@en .
+
+ittech:debian a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:debian-family-linux ;
+  skos:altLabel "데비안"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7715973> ;
+  skos:prefLabel "Debian"@ko , "Debian"@en .
+
+ittech:ubuntu a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:debian-family-linux ;
+  skos:altLabel "우분투"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q381> ;
+  skos:prefLabel "Ubuntu"@ko , "Ubuntu"@en .
+
+ittech:linux-mint a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:debian-family-linux ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2027> ;
+  skos:prefLabel "Linux Mint"@ko , "Linux Mint"@en .
+
+ittech:kali-linux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:debian-family-linux ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8364850> ;
+  skos:prefLabel "Kali Linux"@ko , "Kali Linux"@en .
+
+ittech:independent-linux-distributions a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:linux ;
+  skos:narrower ittech:suse-linux-enterprise , ittech:arch-linux , ittech:alpine-linux , ittech:gentoo-linux ;
+  skos:prefLabel "독립 계열 리눅스"@ko , "Independent Linux distributions"@en .
+
+ittech:suse-linux-enterprise a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:independent-linux-distributions ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1759786> ;
+  skos:prefLabel "SUSE Linux Enterprise"@ko , "SUSE Linux Enterprise"@en .
+
+ittech:arch-linux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:independent-linux-distributions ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q185576> ;
+  skos:prefLabel "Arch Linux"@ko , "Arch Linux"@en .
+
+ittech:alpine-linux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:independent-linux-distributions ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4033826> ;
+  skos:prefLabel "Alpine Linux"@ko , "Alpine Linux"@en .
+
+ittech:gentoo-linux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:independent-linux-distributions ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q170378> ;
+  skos:prefLabel "Gentoo Linux"@ko , "Gentoo Linux"@en .
+
+ittech:unix a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:operating-systems ;
+  skos:narrower ittech:aix , ittech:oracle-solaris , ittech:hp-ux , ittech:freebsd , ittech:openbsd ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11368> ;
+  skos:prefLabel "유닉스"@ko , "Unix"@en .
+
+ittech:aix a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:unix ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q269856> ;
+  skos:prefLabel "AIX"@ko , "AIX"@en .
+
+ittech:oracle-solaris a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:unix ;
+  skos:altLabel "솔라리스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q14646> ;
+  skos:prefLabel "Oracle Solaris"@ko , "Oracle Solaris"@en .
+
+ittech:hp-ux a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:unix ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q847593> ;
+  skos:prefLabel "HP-UX"@ko , "HP-UX"@en .
+
+ittech:freebsd a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:unix ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34236> ;
+  skos:prefLabel "FreeBSD"@ko , "FreeBSD"@en .
+
+ittech:openbsd a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:unix ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q34215> ;
+  skos:prefLabel "OpenBSD"@ko , "OpenBSD"@en .
+
+ittech:microsoft-windows a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:operating-systems ;
+  skos:narrower ittech:windows-10 , ittech:windows-11 , ittech:windows-server ;
+  skos:altLabel "윈도우 운영체제"@ko , "MS Windows"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1406> ;
+  skos:prefLabel "마이크로소프트 윈도우"@ko , "Microsoft Windows"@en .
+
+ittech:windows-10 a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:microsoft-windows ;
+  skos:altLabel "윈도우 10"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q18168774> ;
+  skos:prefLabel "Windows 10"@ko , "Windows 10"@en .
+
+ittech:windows-11 a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:microsoft-windows ;
+  skos:altLabel "윈도우 11"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q107269746> ;
+  skos:prefLabel "Windows 11"@ko , "Windows 11"@en .
+
+ittech:windows-server a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:microsoft-windows ;
+  skos:altLabel "윈도우 서버"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11219> ;
+  skos:prefLabel "Windows Server"@ko , "Windows Server"@en .
+
+ittech:macos a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:operating-systems ;
+  skos:altLabel "맥OS"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q14116> ;
+  skos:prefLabel "macOS"@ko , "macOS"@en .
+
+ittech:mobile-operating-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:operating-systems ;
+  skos:narrower ittech:android , ittech:ios , ittech:tizen ;
+  skos:prefLabel "모바일 운영체제"@ko , "Mobile operating systems"@en .
+
+ittech:android a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:mobile-operating-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q94> ;
+  skos:prefLabel "안드로이드"@ko , "Android"@en .
+
+ittech:ios a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:mobile-operating-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q48493> ;
+  skos:prefLabel "iOS"@ko , "iOS"@en .
+
+ittech:tizen a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:mobile-operating-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q609306> ;
+  skos:prefLabel "타이젠"@ko , "Tizen"@en .
+
+ittech:real-time-operating-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:operating-systems ;
+  skos:narrower ittech:freertos , ittech:vxworks , ittech:qnx ;
+  skos:altLabel "RTOS"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/real_time_operating_system> ;
+  skos:prefLabel "실시간 운영체제"@ko , "Real-time operating systems"@en .
+
+ittech:freertos a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:real-time-operating-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1186761> ;
+  skos:prefLabel "FreeRTOS"@ko , "FreeRTOS"@en .
+
+ittech:vxworks a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:real-time-operating-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q757165> ;
+  skos:prefLabel "VxWorks"@ko , "VxWorks"@en .
+
+ittech:qnx a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:real-time-operating-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q676052> ;
+  skos:prefLabel "QNX"@ko , "QNX"@en .
+
+ittech:network-technology a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:network-protocols , ittech:wireless-communications , ittech:network-equipment , ittech:software-defined-networking , ittech:content-delivery-networks , ittech:wireless-sensor-networks ;
+  skos:altLabel "컴퓨터 네트워크"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/computer_networks> ;
+  skos:prefLabel "네트워크 기술"@ko , "Network technology"@en .
+
+ittech:network-protocols a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-technology ;
+  skos:narrower ittech:internet-protocols , ittech:application-protocols , ittech:routing-protocols ;
+  skos:altLabel "통신 규약"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/network_protocols> ;
+  skos:prefLabel "네트워크 프로토콜"@ko , "Network protocols"@en .
+
+ittech:internet-protocols a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-protocols ;
+  skos:narrower ittech:ipv4 , ittech:ipv6 , ittech:transmission-control-protocol , ittech:user-datagram-protocol , ittech:quic ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/internet_protocols> ;
+  skos:prefLabel "인터넷 프로토콜"@ko , "Internet protocols"@en .
+
+ittech:ipv4 a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:internet-protocols ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11103> ;
+  skos:prefLabel "IPv4"@ko , "IPv4"@en .
+
+ittech:ipv6 a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:internet-protocols ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2551624> ;
+  skos:prefLabel "IPv6"@ko , "IPv6"@en .
+
+ittech:transmission-control-protocol a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:internet-protocols ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8803> ;
+  skos:prefLabel "Transmission Control Protocol"@ko , "Transmission Control Protocol"@en .
+
+ittech:user-datagram-protocol a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:internet-protocols ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11163> ;
+  skos:prefLabel "User Datagram Protocol"@ko , "User Datagram Protocol"@en .
+
+ittech:quic a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:internet-protocols ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q7265601> ;
+  skos:prefLabel "QUIC"@ko , "QUIC"@en .
+
+ittech:application-protocols a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-protocols ;
+  skos:narrower ittech:http , ittech:https , ittech:domain-name-system , ittech:dynamic-host-configuration-protocol , ittech:file-transfer-protocol , ittech:simple-mail-transfer-protocol , ittech:secure-shell , ittech:simple-network-management-protocol , ittech:mqtt , ittech:websocket ;
+  skos:prefLabel "응용 계층 프로토콜"@ko , "Application protocols"@en .
+
+ittech:http a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-protocols ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8777> ;
+  skos:prefLabel "HTTP"@ko , "HTTP"@en .
+
+ittech:https a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-protocols ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q44484> ;
+  skos:prefLabel "HTTPS"@ko , "HTTPS"@en .
+
+ittech:domain-name-system a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-protocols ;
+  skos:altLabel "도메인 이름 시스템"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q8767> ;
+  skos:prefLabel "Domain Name System"@ko , "Domain Name System"@en .
+
+ittech:dynamic-host-configuration-protocol a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-protocols ;
+  skos:altLabel "DHCP"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11166> ;
+  skos:prefLabel "Dynamic Host Configuration Protocol"@ko , "Dynamic Host Configuration Protocol"@en .
+
+ittech:file-transfer-protocol a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-protocols ;
+  skos:altLabel "FTP"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q42283> ;
+  skos:prefLabel "File Transfer Protocol"@ko , "File Transfer Protocol"@en .
+
+ittech:simple-mail-transfer-protocol a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-protocols ;
+  skos:altLabel "SMTP"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q160453> ;
+  skos:prefLabel "Simple Mail Transfer Protocol"@ko , "Simple Mail Transfer Protocol"@en .
+
+ittech:secure-shell a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-protocols ;
+  skos:altLabel "SSH"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q170460> ;
+  skos:prefLabel "Secure Shell"@ko , "Secure Shell"@en .
+
+ittech:simple-network-management-protocol a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-protocols ;
+  skos:altLabel "SNMP"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q184230> ;
+  skos:prefLabel "Simple Network Management Protocol"@ko , "Simple Network Management Protocol"@en .
+
+ittech:mqtt a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-protocols ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q10322548> ;
+  skos:prefLabel "MQTT"@ko , "MQTT"@en .
+
+ittech:websocket a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:application-protocols ;
+  skos:altLabel "웹소켓"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q859938> ;
+  skos:prefLabel "WebSocket"@ko , "WebSocket"@en .
+
+ittech:routing-protocols a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-protocols ;
+  skos:narrower ittech:border-gateway-protocol , ittech:open-shortest-path-first ;
+  skos:altLabel "라우팅 프로토콜"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/routing_protocols> ;
+  skos:prefLabel "경로 제어"@ko , "Routing protocols"@en .
+
+ittech:border-gateway-protocol a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:routing-protocols ;
+  skos:altLabel "BGP"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11155> ;
+  skos:prefLabel "Border Gateway Protocol"@ko , "Border Gateway Protocol"@en .
+
+ittech:open-shortest-path-first a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:routing-protocols ;
+  skos:altLabel "OSPF"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q220169> ;
+  skos:prefLabel "Open Shortest Path First"@ko , "Open Shortest Path First"@en .
+
+ittech:wireless-communications a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-technology ;
+  skos:narrower ittech:mobile-telecommunication , ittech:wireless-lan , ittech:bluetooth , ittech:zigbee , ittech:lora , ittech:rfid , ittech:near-field-communication ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/wireless_telecommunication_systems> ;
+  skos:prefLabel "무선 통신"@ko , "Wireless communications"@en .
+
+ittech:mobile-telecommunication a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:wireless-communications ;
+  skos:narrower ittech:lte , ittech:5g , ittech:6g ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/mobile_telecommunication_systems> ;
+  skos:prefLabel "이동 통신"@ko , "Mobile telecommunication"@en .
+
+ittech:lte a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:mobile-telecommunication ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q79703> ;
+  skos:prefLabel "LTE"@ko , "LTE"@en .
+
+ittech:5g a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:mobile-telecommunication ;
+  skos:altLabel "5세대 이동통신"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1363408> ;
+  skos:prefLabel "5G"@ko , "5G"@en .
+
+ittech:6g a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:mobile-telecommunication ;
+  skos:altLabel "6세대 이동통신"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q59324875> ;
+  skos:prefLabel "6G"@ko , "6G"@en .
+
+ittech:wireless-lan a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:wireless-communications ;
+  skos:narrower ittech:wi-fi ;
+  skos:altLabel "무선랜"@ko , "WLAN"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/wireless_local_area_networks> ;
+  skos:prefLabel "근거리 무선 통신망"@ko , "Wireless LAN"@en .
+
+ittech:wi-fi a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:wireless-lan ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q29643> ;
+  skos:prefLabel "와이파이"@ko , "Wi-Fi"@en .
+
+ittech:bluetooth a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:wireless-communications ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q39531> ;
+  skos:prefLabel "블루투스"@ko , "Bluetooth"@en .
+
+ittech:zigbee a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:wireless-communications ;
+  skos:altLabel "지그비"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q199324> ;
+  skos:prefLabel "Zigbee"@ko , "Zigbee"@en .
+
+ittech:lora a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:wireless-communications ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q50552023> ;
+  skos:prefLabel "LoRa"@ko , "LoRa"@en .
+
+ittech:rfid a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:wireless-communications ;
+  skos:altLabel "무선 주파수 인식"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q104954> ;
+  skos:prefLabel "RFID"@ko , "RFID"@en .
+
+ittech:near-field-communication a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:wireless-communications ;
+  skos:altLabel "NFC"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q273353> ;
+  skos:prefLabel "Near-field communication"@ko , "Near-field communication"@en .
+
+ittech:network-equipment a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-technology ;
+  skos:narrower ittech:routers , ittech:network-switches , ittech:load-balancers ;
+  skos:prefLabel "네트워크 장비"@ko , "Network equipment"@en .
+
+ittech:routers a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-equipment ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/routers> ;
+  skos:prefLabel "라우터"@ko , "Routers"@en .
+
+ittech:network-switches a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-equipment ;
+  skos:prefLabel "네트워크 스위치"@ko , "Network switches"@en .
+
+ittech:load-balancers a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-equipment ;
+  skos:altLabel "로드 밸런서"@ko ;
+  skos:prefLabel "부하 분산기"@ko , "Load balancers"@en .
+
+ittech:software-defined-networking a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-technology ;
+  skos:narrower ittech:open-vswitch , ittech:cilium ;
+  skos:altLabel "SDN"@en ;
+  skos:prefLabel "소프트웨어 정의 네트워크"@ko , "Software-defined networking"@en .
+
+ittech:open-vswitch a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-defined-networking ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4045912> ;
+  skos:prefLabel "Open vSwitch"@ko , "Open vSwitch"@en .
+
+ittech:cilium a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:software-defined-networking ;
+  skos:prefLabel "Cilium"@ko , "Cilium"@en .
+
+ittech:content-delivery-networks a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-technology ;
+  skos:narrower ittech:cloudflare , ittech:akamai ;
+  skos:altLabel "CDN"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/content_delivery_network> ;
+  skos:prefLabel "콘텐츠 전송망"@ko , "Content delivery networks"@en .
+
+ittech:cloudflare a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:content-delivery-networks ;
+  skos:altLabel "클라우드플레어"@ko ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q4778915> ;
+  skos:prefLabel "Cloudflare"@ko , "Cloudflare"@en .
+
+ittech:akamai a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:content-delivery-networks ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q415598> ;
+  skos:prefLabel "Akamai"@ko , "Akamai"@en .
+
+ittech:wireless-sensor-networks a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-technology ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/wireless_sensor_networks> ;
+  skos:prefLabel "무선 센서 네트워크"@ko , "Wireless sensor networks"@en .
+
+ittech:cybersecurity a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:cryptography , ittech:identity-and-access-management , ittech:network-security , ittech:threat-response , ittech:vulnerability-management , ittech:privacy-enhancing-technologies ;
+  skos:altLabel "사이버 보안"@ko , "컴퓨터 보안"@ko ;
+  skos:scopeNote "보안 기술과 제품. 조직의 정보보안 업무는 '정보보안'을 쓴다"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/computer_security> ;
+  skos:prefLabel "사이버보안"@ko , "Cybersecurity"@en .
+
+ittech:cryptography a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cybersecurity ;
+  skos:narrower ittech:symmetric-key-cryptography , ittech:public-key-cryptography , ittech:post-quantum-cryptography , ittech:cryptographic-hash-functions , ittech:digital-signatures , ittech:public-key-infrastructure , ittech:transport-encryption ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/cryptography> ;
+  skos:prefLabel "암호 기술"@ko , "Cryptography"@en .
+
+ittech:symmetric-key-cryptography a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cryptography ;
+  skos:narrower ittech:advanced-encryption-standard , ittech:aria , ittech:seed ;
+  skos:closeMatch <https://cso.kmi.open.ac.uk/topics/symmetric_encryption> ;
+  skos:prefLabel "대칭키 암호"@ko , "Symmetric-key cryptography"@en .
+
+ittech:advanced-encryption-standard a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:symmetric-key-cryptography ;
+  skos:altLabel "AES"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q190746> ;
+  skos:prefLabel "Advanced Encryption Standard"@ko , "Advanced Encryption Standard"@en .
+
+ittech:aria a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:symmetric-key-cryptography ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q840633> ;
+  skos:prefLabel "ARIA"@ko , "ARIA"@en .
+
+ittech:seed a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:symmetric-key-cryptography ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1061548> ;
+  skos:prefLabel "SEED"@ko , "SEED"@en .
+
+ittech:public-key-cryptography a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cryptography ;
+  skos:narrower ittech:rsa , ittech:elliptic-curve-cryptography ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/public_key_cryptography> ;
+  skos:prefLabel "공개키 암호"@ko , "Public key cryptography"@en .
+
+ittech:rsa a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:public-key-cryptography ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q181551> ;
+  skos:prefLabel "RSA"@ko , "RSA"@en .
+
+ittech:elliptic-curve-cryptography a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:public-key-cryptography ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/elliptic_curve_cryptography> ;
+  skos:prefLabel "타원 곡선 암호"@ko , "Elliptic curve cryptography"@en .
+
+ittech:post-quantum-cryptography a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cryptography ;
+  skos:prefLabel "양자 내성 암호"@ko , "Post-quantum cryptography"@en .
+
+ittech:cryptographic-hash-functions a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cryptography ;
+  skos:narrower ittech:sha-2 , ittech:sha-3 ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/cryptographic_hash_functions> ;
+  skos:prefLabel "암호 해시 함수"@ko , "Cryptographic hash functions"@en .
+
+ittech:sha-2 a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cryptographic-hash-functions ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1968605> ;
+  skos:prefLabel "SHA-2"@ko , "SHA-2"@en .
+
+ittech:sha-3 a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cryptographic-hash-functions ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1190947> ;
+  skos:prefLabel "SHA-3"@ko , "SHA-3"@en .
+
+ittech:digital-signatures a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cryptography ;
+  skos:altLabel "디지털 서명"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/digital_signatures> ;
+  skos:prefLabel "전자 서명"@ko , "Digital signatures"@en .
+
+ittech:public-key-infrastructure a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cryptography ;
+  skos:altLabel "PKI"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/public_key_infrastructure> ;
+  skos:prefLabel "공개키 기반 구조"@ko , "Public key infrastructure"@en .
+
+ittech:transport-encryption a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cryptography ;
+  skos:narrower ittech:transport-layer-security , ittech:openssl ;
+  skos:prefLabel "전송 구간 암호화"@ko , "Transport encryption"@en .
+
+ittech:transport-layer-security a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:transport-encryption ;
+  skos:altLabel "TLS"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q206494> ;
+  skos:prefLabel "Transport Layer Security"@ko , "Transport Layer Security"@en .
+
+ittech:openssl a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:transport-encryption ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1052790> ;
+  skos:prefLabel "OpenSSL"@ko , "OpenSSL"@en .
+
+ittech:identity-and-access-management a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cybersecurity ;
+  skos:narrower ittech:access-control , ittech:multi-factor-authentication , ittech:single-sign-on , ittech:biometrics , ittech:authentication-standards , ittech:identity-management-products ;
+  skos:altLabel "IAM"@en ;
+  skos:prefLabel "신원·접근 관리"@ko , "Identity and access management"@en .
+
+ittech:access-control a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:identity-and-access-management ;
+  skos:altLabel "접근 제어"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/access_control> ;
+  skos:prefLabel "접근 통제"@ko , "Access control"@en .
+
+ittech:multi-factor-authentication a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:identity-and-access-management ;
+  skos:altLabel "MFA"@en , "2단계 인증"@ko ;
+  skos:prefLabel "다중 요소 인증"@ko , "Multi-factor authentication"@en .
+
+ittech:single-sign-on a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:identity-and-access-management ;
+  skos:altLabel "SSO"@en ;
+  skos:prefLabel "통합 인증"@ko , "Single sign-on"@en .
+
+ittech:biometrics a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:identity-and-access-management ;
+  skos:altLabel "생체 인식"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/biometrics> ;
+  skos:prefLabel "생체 인증"@ko , "Biometrics"@en .
+
+ittech:authentication-standards a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:identity-and-access-management ;
+  skos:narrower ittech:oauth , ittech:openid , ittech:saml , ittech:kerberos , ittech:fido , ittech:ldap ;
+  skos:prefLabel "인증 규격"@ko , "Authentication standards"@en .
+
+ittech:oauth a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:authentication-standards ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q743238> ;
+  skos:prefLabel "OAuth"@ko , "OAuth"@en .
+
+ittech:openid a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:authentication-standards ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q244371> ;
+  skos:prefLabel "OpenID"@ko , "OpenID"@en .
+
+ittech:saml a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:authentication-standards ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1758048> ;
+  skos:prefLabel "SAML"@ko , "SAML"@en .
+
+ittech:kerberos a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:authentication-standards ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q506053> ;
+  skos:prefLabel "Kerberos"@ko , "Kerberos"@en .
+
+ittech:fido a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:authentication-standards ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q15731702> ;
+  skos:prefLabel "FIDO"@ko , "FIDO"@en .
+
+ittech:ldap a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:authentication-standards ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q188816> ;
+  skos:prefLabel "LDAP"@ko , "LDAP"@en .
+
+ittech:identity-management-products a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:identity-and-access-management ;
+  skos:narrower ittech:active-directory , ittech:keycloak , ittech:okta ;
+  skos:prefLabel "계정 관리 제품"@ko , "Identity management products"@en .
+
+ittech:active-directory a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:identity-management-products ;
+  skos:altLabel "액티브 디렉터리"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q55692> ;
+  skos:prefLabel "Active Directory"@ko , "Active Directory"@en .
+
+ittech:keycloak a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:identity-management-products ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q42916195> ;
+  skos:prefLabel "Keycloak"@ko , "Keycloak"@en .
+
+ittech:okta a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:identity-management-products ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q55627388> ;
+  skos:prefLabel "Okta"@ko , "Okta"@en .
+
+ittech:network-security a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cybersecurity ;
+  skos:narrower ittech:firewalls , ittech:web-application-firewalls , ittech:intrusion-detection , ittech:virtual-private-networks , ittech:zero-trust-architecture ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/network_security> ;
+  skos:prefLabel "네트워크 보안"@ko , "Network security"@en .
+
+ittech:firewalls a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-security ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/firewalls> ;
+  skos:prefLabel "방화벽"@ko , "Firewalls"@en .
+
+ittech:web-application-firewalls a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-security ;
+  skos:altLabel "WAF"@en ;
+  skos:prefLabel "웹 방화벽"@ko , "Web application firewalls"@en .
+
+ittech:intrusion-detection a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-security ;
+  skos:narrower ittech:snort , ittech:suricata ;
+  skos:altLabel "IDS"@en , "침입 탐지 시스템"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/intrusion_detection> ;
+  skos:prefLabel "침입 탐지"@ko , "Intrusion detection"@en .
+
+ittech:snort a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:intrusion-detection ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1332255> ;
+  skos:prefLabel "Snort"@ko , "Snort"@en .
+
+ittech:suricata a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:intrusion-detection ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1095830> ;
+  skos:prefLabel "Suricata"@ko , "Suricata"@en .
+
+ittech:virtual-private-networks a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-security ;
+  skos:narrower ittech:wireguard , ittech:openvpn , ittech:ipsec ;
+  skos:altLabel "VPN"@en ;
+  skos:prefLabel "가상 사설망"@ko , "Virtual private networks"@en .
+
+ittech:wireguard a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:virtual-private-networks ;
+  skos:altLabel "와이어가드"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28975568> ;
+  skos:prefLabel "WireGuard"@ko , "WireGuard"@en .
+
+ittech:openvpn a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:virtual-private-networks ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q509075> ;
+  skos:prefLabel "OpenVPN"@ko , "OpenVPN"@en .
+
+ittech:ipsec a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:virtual-private-networks ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q210214> ;
+  skos:prefLabel "IPsec"@ko , "IPsec"@en .
+
+ittech:zero-trust-architecture a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:network-security ;
+  skos:altLabel "zero trust"@en ;
+  skos:prefLabel "제로 트러스트"@ko , "Zero trust architecture"@en .
+
+ittech:threat-response a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cybersecurity ;
+  skos:narrower ittech:malware , ittech:phishing , ittech:denial-of-service-attacks , ittech:security-information-and-event-management , ittech:digital-forensics ;
+  skos:prefLabel "위협 대응"@ko , "Threat response"@en .
+
+ittech:malware a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:threat-response ;
+  skos:narrower ittech:ransomware , ittech:computer-viruses ;
+  skos:altLabel "멀웨어"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/malwares> ;
+  skos:prefLabel "악성코드"@ko , "Malware"@en .
+
+ittech:ransomware a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:malware ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/ransomware> ;
+  skos:prefLabel "랜섬웨어"@ko , "Ransomware"@en .
+
+ittech:computer-viruses a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:malware ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/computer_viruses> ;
+  skos:prefLabel "컴퓨터 바이러스"@ko , "Computer viruses"@en .
+
+ittech:phishing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:threat-response ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/phishing> ;
+  skos:prefLabel "피싱"@ko , "Phishing"@en .
+
+ittech:denial-of-service-attacks a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:threat-response ;
+  skos:altLabel "DDoS"@en , "분산 서비스 거부 공격"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/denial_of_service_attacks> ;
+  skos:prefLabel "서비스 거부 공격"@ko , "Denial-of-service attacks"@en .
+
+ittech:security-information-and-event-management a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:threat-response ;
+  skos:narrower ittech:wazuh ;
+  skos:altLabel "SIEM"@en ;
+  skos:prefLabel "보안 정보 이벤트 관리"@ko , "Security information and event management"@en .
+
+ittech:wazuh a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:security-information-and-event-management ;
+  skos:prefLabel "Wazuh"@ko , "Wazuh"@en .
+
+ittech:digital-forensics a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:threat-response ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/digital_forensics> ;
+  skos:prefLabel "디지털 포렌식"@ko , "Digital forensics"@en .
+
+ittech:vulnerability-management a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cybersecurity ;
+  skos:narrower ittech:penetration-testing , ittech:vulnerability-identification-standards , ittech:security-assessment-tools ;
+  skos:prefLabel "취약점 관리"@ko , "Vulnerability management"@en .
+
+ittech:penetration-testing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:vulnerability-management ;
+  skos:altLabel "모의 해킹"@ko ;
+  skos:prefLabel "침투 시험"@ko , "Penetration testing"@en .
+
+ittech:vulnerability-identification-standards a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:vulnerability-management ;
+  skos:narrower ittech:common-vulnerabilities-and-exposures , ittech:common-platform-enumeration , ittech:common-vulnerability-scoring-system ;
+  skos:prefLabel "취약점 식별 체계"@ko , "Vulnerability identification standards"@en .
+
+ittech:common-vulnerabilities-and-exposures a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:vulnerability-identification-standards ;
+  skos:altLabel "CVE"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q94950995> ;
+  skos:prefLabel "Common Vulnerabilities and Exposures"@ko , "Common Vulnerabilities and Exposures"@en .
+
+ittech:common-platform-enumeration a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:vulnerability-identification-standards ;
+  skos:altLabel "CPE"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1116184> ;
+  skos:prefLabel "Common Platform Enumeration"@ko , "Common Platform Enumeration"@en .
+
+ittech:common-vulnerability-scoring-system a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:vulnerability-identification-standards ;
+  skos:altLabel "CVSS"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1024582> ;
+  skos:prefLabel "Common Vulnerability Scoring System"@ko , "Common Vulnerability Scoring System"@en .
+
+ittech:security-assessment-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:vulnerability-management ;
+  skos:narrower ittech:nmap , ittech:wireshark , ittech:metasploit , ittech:burp-suite , ittech:openvas , ittech:trivy ;
+  skos:prefLabel "보안 점검 도구"@ko , "Security assessment tools"@en .
+
+ittech:nmap a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:security-assessment-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q623332> ;
+  skos:prefLabel "Nmap"@ko , "Nmap"@en .
+
+ittech:wireshark a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:security-assessment-tools ;
+  skos:altLabel "와이어샤크"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q403539> ;
+  skos:prefLabel "Wireshark"@ko , "Wireshark"@en .
+
+ittech:metasploit a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:security-assessment-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1147445> ;
+  skos:prefLabel "Metasploit"@ko , "Metasploit"@en .
+
+ittech:burp-suite a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:security-assessment-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2324584> ;
+  skos:prefLabel "Burp Suite"@ko , "Burp Suite"@en .
+
+ittech:openvas a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:security-assessment-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1810573> ;
+  skos:prefLabel "OpenVAS"@ko , "OpenVAS"@en .
+
+ittech:trivy a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:security-assessment-tools ;
+  skos:prefLabel "Trivy"@ko , "Trivy"@en .
+
+ittech:privacy-enhancing-technologies a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cybersecurity ;
+  skos:narrower ittech:data-de-identification , ittech:differential-privacy , ittech:homomorphic-encryption ;
+  skos:altLabel "프라이버시 강화 기술"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/privacy_preserving> ;
+  skos:prefLabel "개인정보 보호 기술"@ko , "Privacy-enhancing technologies"@en .
+
+ittech:data-de-identification a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:privacy-enhancing-technologies ;
+  skos:altLabel "익명화"@ko , "anonymization"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/anonymization> ;
+  skos:prefLabel "데이터 비식별화"@ko , "Data de-identification"@en .
+
+ittech:differential-privacy a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:privacy-enhancing-technologies ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/differential_privacy> ;
+  skos:prefLabel "차등 정보보호"@ko , "Differential privacy"@en .
+
+ittech:homomorphic-encryption a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:privacy-enhancing-technologies ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/homomorphic_encryption> ;
+  skos:prefLabel "동형 암호"@ko , "Homomorphic encryption"@en .
+
+ittech:computer-hardware a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:processors , ittech:memory-devices , ittech:storage-devices , ittech:server-hardware , ittech:embedded-systems ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/computer_hardware> ;
+  skos:prefLabel "컴퓨터 하드웨어"@ko , "Computer hardware"@en .
+
+ittech:processors a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-hardware ;
+  skos:narrower ittech:central-processing-units , ittech:graphics-processing-units , ittech:neural-processing-units , ittech:fpga ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/microprocessor_chips> ;
+  skos:prefLabel "프로세서"@ko , "Processors"@en .
+
+ittech:central-processing-units a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:processors ;
+  skos:narrower ittech:x86-64 , ittech:arm-architecture , ittech:risc-v ;
+  skos:altLabel "CPU"@en ;
+  skos:prefLabel "중앙 처리 장치"@ko , "Central processing units"@en .
+
+ittech:x86-64 a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:central-processing-units ;
+  skos:altLabel "x64"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q272629> ;
+  skos:prefLabel "x86-64"@ko , "x86-64"@en .
+
+ittech:arm-architecture a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:central-processing-units ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q16980> ;
+  skos:prefLabel "ARM 구조"@ko , "ARM architecture"@en .
+
+ittech:risc-v a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:central-processing-units ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q17637401> ;
+  skos:prefLabel "RISC-V"@ko , "RISC-V"@en .
+
+ittech:graphics-processing-units a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:processors ;
+  skos:altLabel "GPU"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/graphics_processing_unit> ;
+  skos:prefLabel "그래픽 처리 장치"@ko , "Graphics processing units"@en .
+
+ittech:neural-processing-units a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:processors ;
+  skos:altLabel "NPU"@en , "AI 반도체"@ko ;
+  skos:prefLabel "신경망 처리 장치"@ko , "Neural processing units"@en .
+
+ittech:fpga a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:processors ;
+  skos:altLabel "field-programmable gate array"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/field_programmable_gate_arrays> ;
+  skos:prefLabel "FPGA"@ko , "FPGA"@en .
+
+ittech:memory-devices a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-hardware ;
+  skos:narrower ittech:dynamic-random-access-memory , ittech:flash-memory , ittech:high-bandwidth-memory ;
+  skos:prefLabel "메모리 장치"@ko , "Memory devices"@en .
+
+ittech:dynamic-random-access-memory a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:memory-devices ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q189396> ;
+  skos:prefLabel "디램"@ko , "Dynamic random-access memory"@en .
+
+ittech:flash-memory a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:memory-devices ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q174077> ;
+  skos:prefLabel "플래시 메모리"@ko , "Flash memory"@en .
+
+ittech:high-bandwidth-memory a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:memory-devices ;
+  skos:altLabel "HBM"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q20723936> ;
+  skos:prefLabel "고대역폭 메모리"@ko , "High Bandwidth Memory"@en .
+
+ittech:storage-devices a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-hardware ;
+  skos:narrower ittech:solid-state-drives , ittech:hard-disk-drives ;
+  skos:prefLabel "저장 장치"@ko , "Storage devices"@en .
+
+ittech:solid-state-drives a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:storage-devices ;
+  skos:altLabel "SSD"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q487343> ;
+  skos:prefLabel "반도체 저장 장치"@ko , "Solid-state drives"@en .
+
+ittech:hard-disk-drives a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:storage-devices ;
+  skos:altLabel "HDD"@en ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q4439> ;
+  skos:prefLabel "하드 디스크"@ko , "Hard disk drives"@en .
+
+ittech:server-hardware a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-hardware ;
+  skos:prefLabel "서버 장비"@ko , "Server hardware"@en .
+
+ittech:embedded-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-hardware ;
+  skos:narrower ittech:arduino , ittech:raspberry-pi ;
+  skos:altLabel "임베디드 시스템"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/embedded_systems> ;
+  skos:prefLabel "내장형 시스템"@ko , "Embedded systems"@en .
+
+ittech:arduino a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:embedded-systems ;
+  skos:altLabel "아두이노"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q175957> ;
+  skos:prefLabel "Arduino"@ko , "Arduino"@en .
+
+ittech:raspberry-pi a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:embedded-systems ;
+  skos:altLabel "라즈베리 파이"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q245> ;
+  skos:prefLabel "Raspberry Pi"@ko , "Raspberry Pi"@en .
+
+ittech:user-experience-and-graphics a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:human-computer-interaction , ittech:computer-graphics , ittech:extended-reality , ittech:game-engines , ittech:design-tools ;
+  skos:prefLabel "사용자 경험·그래픽"@ko , "User experience and graphics"@en .
+
+ittech:human-computer-interaction a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:user-experience-and-graphics ;
+  skos:narrower ittech:user-interfaces , ittech:usability , ittech:web-accessibility ;
+  skos:altLabel "HCI"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/human_computer_interaction> ;
+  skos:prefLabel "인간-컴퓨터 상호작용"@ko , "Human-computer interaction"@en .
+
+ittech:user-interfaces a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:human-computer-interaction ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/user_interfaces> ;
+  skos:prefLabel "사용자 인터페이스"@ko , "User interfaces"@en .
+
+ittech:usability a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:human-computer-interaction ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/usability_engineering> ;
+  skos:prefLabel "사용성"@ko , "Usability"@en .
+
+ittech:web-accessibility a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:human-computer-interaction ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/web_accessibility> ;
+  skos:prefLabel "웹 접근성"@ko , "Web accessibility"@en .
+
+ittech:computer-graphics a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:user-experience-and-graphics ;
+  skos:narrower ittech:opengl , ittech:vulkan , ittech:blender ;
+  skos:prefLabel "컴퓨터 그래픽스"@ko , "Computer graphics"@en .
+
+ittech:opengl a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-graphics ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q178570> ;
+  skos:prefLabel "OpenGL"@ko , "OpenGL"@en .
+
+ittech:vulkan a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-graphics ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q19407678> ;
+  skos:prefLabel "Vulkan"@ko , "Vulkan"@en .
+
+ittech:blender a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:computer-graphics ;
+  skos:altLabel "블렌더 3D"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q173136> ;
+  skos:prefLabel "Blender"@ko , "Blender"@en .
+
+ittech:extended-reality a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:user-experience-and-graphics ;
+  skos:narrower ittech:virtual-reality , ittech:augmented-reality , ittech:metaverse ;
+  skos:altLabel "XR"@en ;
+  skos:prefLabel "확장 현실"@ko , "Extended reality"@en .
+
+ittech:virtual-reality a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:extended-reality ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/virtual_reality> ;
+  skos:prefLabel "가상 현실"@ko , "Virtual reality"@en .
+
+ittech:augmented-reality a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:extended-reality ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/augmented_reality> ;
+  skos:prefLabel "증강 현실"@ko , "Augmented reality"@en .
+
+ittech:metaverse a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:extended-reality ;
+  skos:prefLabel "메타버스"@ko , "Metaverse"@en .
+
+ittech:game-engines a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:user-experience-and-graphics ;
+  skos:narrower ittech:unity , ittech:unreal-engine , ittech:godot ;
+  skos:prefLabel "게임 엔진"@ko , "Game engines"@en .
+
+ittech:unity a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:game-engines ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q63966> ;
+  skos:prefLabel "유니티 엔진"@ko , "Unity"@en .
+
+ittech:unreal-engine a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:game-engines ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q608276> ;
+  skos:prefLabel "언리얼 엔진"@ko , "Unreal Engine"@en .
+
+ittech:godot a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:game-engines ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q16972633> ;
+  skos:prefLabel "고도 엔진"@ko , "Godot"@en .
+
+ittech:design-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:user-experience-and-graphics ;
+  skos:narrower ittech:figma , ittech:adobe-photoshop , ittech:autocad ;
+  skos:prefLabel "디자인 도구"@ko , "Design tools"@en .
+
+ittech:figma a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:design-tools ;
+  skos:altLabel "피그마"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q96186334> ;
+  skos:prefLabel "Figma"@ko , "Figma"@en .
+
+ittech:adobe-photoshop a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:design-tools ;
+  skos:altLabel "포토샵"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q129793> ;
+  skos:prefLabel "Adobe Photoshop"@ko , "Adobe Photoshop"@en .
+
+ittech:autocad a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:design-tools ;
+  skos:altLabel "오토캐드"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q83570> ;
+  skos:prefLabel "AutoCAD"@ko , "AutoCAD"@en .
+
+ittech:enterprise-information-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:enterprise-resource-planning , ittech:crm-systems , ittech:groupware-and-collaboration-tools , ittech:knowledge-management-systems , ittech:office-software , ittech:business-process-management , ittech:product-lifecycle-management , ittech:manufacturing-execution-systems , ittech:geographic-information-systems ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/enterprise_information_system> ;
+  skos:prefLabel "업무용 정보시스템"@ko , "Enterprise information systems"@en .
+
+ittech:enterprise-resource-planning a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:enterprise-information-systems ;
+  skos:narrower ittech:sap-s-4hana , ittech:odoo ;
+  skos:altLabel "ERP"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/enterprise_resource_planning> ;
+  skos:prefLabel "전사적 자원 관리"@ko , "Enterprise resource planning"@en .
+
+ittech:sap-s-4hana a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:enterprise-resource-planning ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q21480303> ;
+  skos:prefLabel "SAP S/4HANA"@ko , "SAP S/4HANA"@en .
+
+ittech:odoo a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:enterprise-resource-planning ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q832300> ;
+  skos:prefLabel "Odoo"@ko , "Odoo"@en .
+
+ittech:crm-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:enterprise-information-systems ;
+  skos:narrower ittech:salesforce ;
+  skos:prefLabel "고객 관계 관리 시스템"@ko , "CRM systems"@en .
+
+ittech:salesforce a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:crm-systems ;
+  skos:altLabel "세일즈포스"@ko ;
+  skos:closeMatch <http://www.wikidata.org/entity/Q941127> ;
+  skos:prefLabel "Salesforce"@ko , "Salesforce"@en .
+
+ittech:groupware-and-collaboration-tools a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:enterprise-information-systems ;
+  skos:narrower ittech:slack , ittech:microsoft-teams , ittech:mattermost , ittech:zoom , ittech:notion ;
+  skos:altLabel "그룹웨어"@ko , "협업 도구"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/groupware> ;
+  skos:prefLabel "그룹웨어·협업 도구"@ko , "Groupware and collaboration tools"@en .
+
+ittech:slack a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:groupware-and-collaboration-tools ;
+  skos:altLabel "슬랙"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q17130715> ;
+  skos:prefLabel "Slack"@ko , "Slack"@en .
+
+ittech:microsoft-teams a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:groupware-and-collaboration-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28406404> ;
+  skos:prefLabel "Microsoft Teams"@ko , "Microsoft Teams"@en .
+
+ittech:mattermost a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:groupware-and-collaboration-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q55478510> ;
+  skos:prefLabel "Mattermost"@ko , "Mattermost"@en .
+
+ittech:zoom a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:groupware-and-collaboration-tools ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q94979732> ;
+  skos:prefLabel "Zoom"@ko , "Zoom"@en .
+
+ittech:notion a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:groupware-and-collaboration-tools ;
+  skos:altLabel "노션"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q60747998> ;
+  skos:prefLabel "Notion"@ko , "Notion"@en .
+
+ittech:knowledge-management-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:enterprise-information-systems ;
+  skos:narrower ittech:confluence , ittech:wiki-js , ittech:mediawiki , ittech:obsidian ;
+  skos:altLabel "KMS"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/knowledge_management_system> ;
+  skos:prefLabel "지식 관리 시스템"@ko , "Knowledge management systems"@en .
+
+ittech:confluence a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:knowledge-management-systems ;
+  skos:altLabel "컨플루언스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1125400> ;
+  skos:prefLabel "Confluence"@ko , "Confluence"@en .
+
+ittech:wiki-js a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:knowledge-management-systems ;
+  skos:prefLabel "Wiki.js"@ko , "Wiki.js"@en .
+
+ittech:mediawiki a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:knowledge-management-systems ;
+  skos:altLabel "미디어위키"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q83> ;
+  skos:prefLabel "MediaWiki"@ko , "MediaWiki"@en .
+
+ittech:obsidian a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:knowledge-management-systems ;
+  skos:altLabel "옵시디언"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q103994532> ;
+  skos:prefLabel "Obsidian"@ko , "Obsidian"@en .
+
+ittech:office-software a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:enterprise-information-systems ;
+  skos:narrower ittech:microsoft-office , ittech:libreoffice , ittech:hancom-office , ittech:google-workspace ;
+  skos:altLabel "오피스 프로그램"@ko ;
+  skos:prefLabel "사무용 소프트웨어"@ko , "Office software"@en .
+
+ittech:microsoft-office a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:office-software ;
+  skos:narrower ittech:microsoft-excel , ittech:microsoft-word , ittech:microsoft-powerpoint ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11255> ;
+  skos:prefLabel "마이크로소프트 오피스"@ko , "Microsoft Office"@en .
+
+ittech:microsoft-excel a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:microsoft-office ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11272> ;
+  skos:prefLabel "Microsoft Excel"@ko , "Microsoft Excel"@en .
+
+ittech:microsoft-word a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:microsoft-office ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11261> ;
+  skos:prefLabel "Microsoft Word"@ko , "Microsoft Word"@en .
+
+ittech:microsoft-powerpoint a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:microsoft-office ;
+  skos:altLabel "파워포인트"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q11266> ;
+  skos:prefLabel "Microsoft PowerPoint"@ko , "Microsoft PowerPoint"@en .
+
+ittech:libreoffice a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:office-software ;
+  skos:altLabel "리브레오피스"@ko ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q10135> ;
+  skos:prefLabel "LibreOffice"@ko , "LibreOffice"@en .
+
+ittech:hancom-office a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:office-software ;
+  skos:altLabel "한글과컴퓨터 오피스"@ko ;
+  skos:prefLabel "한컴오피스"@ko , "Hancom Office"@en .
+
+ittech:google-workspace a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:office-software ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q509284> ;
+  skos:prefLabel "Google Workspace"@ko , "Google Workspace"@en .
+
+ittech:business-process-management a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:enterprise-information-systems ;
+  skos:narrower ittech:robotic-process-automation ;
+  skos:altLabel "BPM"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/business_process_management> ;
+  skos:prefLabel "업무 처리 관리"@ko , "Business process management"@en .
+
+ittech:robotic-process-automation a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:business-process-management ;
+  skos:altLabel "RPA"@en ;
+  skos:prefLabel "로봇 프로세스 자동화"@ko , "Robotic process automation"@en .
+
+ittech:product-lifecycle-management a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:enterprise-information-systems ;
+  skos:altLabel "PLM"@en ;
+  skos:prefLabel "제품 수명 주기 관리"@ko , "Product lifecycle management"@en .
+
+ittech:manufacturing-execution-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:enterprise-information-systems ;
+  skos:altLabel "MES"@en ;
+  skos:prefLabel "제조 실행 시스템"@ko , "Manufacturing execution systems"@en .
+
+ittech:geographic-information-systems a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:enterprise-information-systems ;
+  skos:narrower ittech:qgis , ittech:arcgis , ittech:postgis ;
+  skos:altLabel "GIS"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/geographic_information_system> ;
+  skos:prefLabel "지리정보시스템"@ko , "Geographic information systems"@en .
+
+ittech:qgis a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:geographic-information-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1329181> ;
+  skos:prefLabel "QGIS"@ko , "QGIS"@en .
+
+ittech:arcgis a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:geographic-information-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q513297> ;
+  skos:prefLabel "ArcGIS"@ko , "ArcGIS"@en .
+
+ittech:postgis a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:geographic-information-systems ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1569955> ;
+  skos:prefLabel "PostGIS"@ko , "PostGIS"@en .
+
+ittech:emerging-technology a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:topConceptOf ittech: ;
+  skos:narrower ittech:internet-of-things , ittech:robotics , ittech:blockchain , ittech:quantum-computing , ittech:3d-printing , ittech:brain-computer-interfaces ;
+  skos:prefLabel "융합·신기술"@ko , "Emerging technology"@en .
+
+ittech:internet-of-things a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:emerging-technology ;
+  skos:narrower ittech:digital-twins , ittech:smart-homes , ittech:smart-cities , ittech:smart-factories ;
+  skos:altLabel "IoT"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/internet_of_things> ;
+  skos:prefLabel "사물 인터넷"@ko , "Internet of things"@en .
+
+ittech:digital-twins a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:internet-of-things ;
+  skos:prefLabel "디지털 트윈"@ko , "Digital twins"@en .
+
+ittech:smart-homes a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:internet-of-things ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/smart_homes> ;
+  skos:prefLabel "스마트 홈"@ko , "Smart homes"@en .
+
+ittech:smart-cities a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:internet-of-things ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/smart_cities> ;
+  skos:prefLabel "스마트 시티"@ko , "Smart cities"@en .
+
+ittech:smart-factories a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:internet-of-things ;
+  skos:closeMatch <https://cso.kmi.open.ac.uk/topics/smart_manufacturing> ;
+  skos:prefLabel "스마트 공장"@ko , "Smart factories"@en .
+
+ittech:robotics a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:emerging-technology ;
+  skos:narrower ittech:robot-operating-system , ittech:autonomous-driving , ittech:unmanned-aerial-vehicles ;
+  skos:altLabel "로보틱스"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/robotics> ;
+  skos:prefLabel "로봇 공학"@ko , "Robotics"@en .
+
+ittech:robot-operating-system a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:robotics ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q2160077> ;
+  skos:prefLabel "Robot Operating System"@ko , "Robot Operating System"@en .
+
+ittech:autonomous-driving a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:robotics ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/autonomous_driving> ;
+  skos:prefLabel "자율 주행"@ko , "Autonomous driving"@en .
+
+ittech:unmanned-aerial-vehicles a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:robotics ;
+  skos:altLabel "드론"@ko , "drone"@en ;
+  skos:prefLabel "무인 항공기"@ko , "Unmanned aerial vehicles"@en .
+
+ittech:blockchain a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:emerging-technology ;
+  skos:narrower ittech:smart-contracts , ittech:cryptocurrencies , ittech:hyperledger-fabric ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/blockchain> ;
+  skos:prefLabel "블록체인"@ko , "Blockchain"@en .
+
+ittech:smart-contracts a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:blockchain ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/smart_contracts> ;
+  skos:prefLabel "스마트 계약"@ko , "Smart contracts"@en .
+
+ittech:cryptocurrencies a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:blockchain ;
+  skos:narrower ittech:bitcoin , ittech:ethereum ;
+  skos:altLabel "가상자산"@ko ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/cryptocurrencies> ;
+  skos:prefLabel "암호화폐"@ko , "Cryptocurrencies"@en .
+
+ittech:bitcoin a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cryptocurrencies ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q131723> ;
+  skos:prefLabel "비트코인"@ko , "Bitcoin"@en .
+
+ittech:ethereum a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:cryptocurrencies ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q16783523> ;
+  skos:prefLabel "이더리움"@ko , "Ethereum"@en .
+
+ittech:hyperledger-fabric a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:blockchain ;
+  skos:prefLabel "Hyperledger Fabric"@ko , "Hyperledger Fabric"@en .
+
+ittech:quantum-computing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:emerging-technology ;
+  skos:narrower ittech:quantum-algorithms , ittech:qiskit ;
+  skos:prefLabel "양자 컴퓨팅"@ko , "Quantum computing"@en .
+
+ittech:quantum-algorithms a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:quantum-computing ;
+  skos:prefLabel "양자 알고리즘"@ko , "Quantum algorithms"@en .
+
+ittech:qiskit a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:quantum-computing ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q70490607> ;
+  skos:prefLabel "Qiskit"@ko , "Qiskit"@en .
+
+ittech:3d-printing a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:emerging-technology ;
+  skos:altLabel "적층 제조"@ko , "additive manufacturing"@en ;
+  skos:prefLabel "3차원 프린팅"@ko , "3D printing"@en .
+
+ittech:brain-computer-interfaces a skos:Concept ;
+  skos:inScheme ittech: ;
+  skos:broader ittech:emerging-technology ;
+  skos:altLabel "BCI"@en ;
+  skos:exactMatch <https://cso.kmi.open.ac.uk/topics/brain-computer_interfaces> ;
+  skos:prefLabel "뇌-컴퓨터 인터페이스"@ko , "Brain-computer interfaces"@en .

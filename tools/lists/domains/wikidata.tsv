@@ -1,0 +1,396 @@
+# 영어 위키백과 제목 -> Wikidata 항목 (2026-12-29 조회, 다른 문서로 넘어간 잘못된 항목은 뺌)
+.NET	Q21622213
+5G	Q1363408
+6G	Q59324875
+ABAP	Q380523
+ARIA (cipher)	Q840633
+ARM architecture family	Q16980
+AWS Lambda	Q21462856
+Active Directory	Q55692
+Adobe Photoshop	Q129793
+Advanced Encryption Standard	Q190746
+Akamai Technologies	Q415598
+AlmaLinux	Q106601457
+Alpine Linux	Q4033826
+Altibase	Q4736682
+Amazon DynamoDB	Q15731832
+Amazon Elastic Compute Cloud	Q2072356
+Amazon Redshift	Q17012109
+Amazon S3	Q2593067
+Amazon Web Services	Q456157
+Android (operating system)	Q94
+Android Studio	Q13233410
+Angular (web framework)	Q28925578
+Ansible (software)	Q2852503
+Apache ActiveMQ	Q773135
+Apache Airflow	Q28915062
+Apache Cassandra	Q616639
+Apache CouchDB	Q1136882
+Apache Druid	Q3715530
+Apache Flink	Q20714460
+Apache HBase	Q2538066
+Apache HTTP Server	Q11354
+Apache Hadoop	Q29120
+Apache Hive	Q4778914
+Apache Iceberg	Q89693825
+Apache JMeter	Q616885
+Apache Jena	Q1686799
+Apache Kafka	Q16235208
+Apache Lucene	Q773196
+Apache Maven	Q139941
+Apache NiFi	Q23691642
+Apache Parquet	Q28915683
+Apache Solr	Q2858103
+Apache Spark	Q7573619
+Apache Subversion	Q46794
+Apache Superset	Q68705831
+Apache Tomcat	Q507430
+ArcGIS	Q513297
+Arch Linux	Q185576
+Arduino	Q175957
+Assembly language	Q165436
+AutoCAD	Q83570
+Bacula	Q591063
+Bash (Unix shell)	Q189248
+Bazel (software)	Q25345982
+BigQuery	Q4904867
+Bitbucket	Q2493781
+Bitcoin	Q131723
+Blender (software)	Q173136
+Bluetooth	Q39531
+Bootstrap (front-end framework)	Q893195
+Border Gateway Protocol	Q11155
+Btrfs	Q283820
+Bugzilla	Q55671
+Bun (software)	Q113048518
+Burp Suite	Q2324584
+C (programming language)	Q15777
+C Sharp (programming language)	Q2370
+C++	Q2407
+CMake	Q1023904
+COBOL	Q131140
+CSS	Q46441
+CUDA	Q477690
+CentOS	Q207542
+Ceph (software)	Q4035967
+ChatGPT	Q115564437
+Chroma (vector database)	Q129164544
+Claude (language model)	Q118876059
+ClickHouse	Q27825826
+Clojure	Q51798
+Cloudflare	Q4778915
+CockroachDB	Q98731903
+Common Platform Enumeration	Q1116184
+Common Vulnerabilities and Exposures	Q94950995
+Common Vulnerability Scoring System	Q1024582
+Confluence (software)	Q1125400
+DALL-E	Q105078662
+Dart (programming language)	Q406009
+Databricks	Q18350420
+Datadog	Q16248637
+Debian	Q7715973
+DeepSeek	Q131577453
+Deno (software)	Q65070939
+Django (web framework)	Q842014
+Docker (software)	Q15206305
+Domain Name System	Q8767
+Drupal	Q170855
+DuckDB	Q111343643
+Dynamic Host Configuration Protocol	Q11166
+Dynamic random-access memory	Q189396
+ESLint	Q55452824
+Eclipse (software)	Q82268
+Elasticsearch	Q3050461
+Elixir (programming language)	Q5362035
+Erlang (programming language)	Q334879
+Etcd	Q96324273
+Ethereum	Q16783523
+Express.js	Q16878131
+Ext4	Q283827
+FIDO Alliance	Q15731702
+FastAPI	Q101119404
+Fedora Linux	Q48267
+Figma	Q96186334
+File Transfer Protocol	Q42283
+Firebird (database server)	Q261744
+Firefox	Q698
+Flash memory	Q174077
+Flask (web framework)	Q289281
+Fluentd	Q22096657
+Flutter (software)	Q39072787
+Forgejo	Q115962387
+Fortran	Q83303
+FreeBSD	Q34236
+FreeRTOS	Q1186761
+GNU Emacs	Q1252773
+Gemini (language model)	Q123688361
+Gentoo Linux	Q170378
+Git	Q186055
+GitHub	Q364
+GitLab	Q16639197
+Gitea	Q28714270
+Gluster	Q12014467
+Go (programming language)	Q37227
+Godot (game engine)	Q16972633
+Google Chrome	Q777
+Google Cloud Platform	Q17054505
+Google Workspace	Q509284
+Gradle	Q965596
+Grafana	Q43399271
+GraphQL	Q25104949
+HAProxy	Q5628948
+HP-UX	Q847593
+HTML	Q8811
+HTTP	Q8777
+HTTPS	Q44484
+Hard disk drive	Q4439
+Haskell	Q34010
+Helm (package manager)	Q125398382
+High Bandwidth Memory	Q20723936
+Hugging Face	Q108943604
+Hyper-V	Q11278
+IBM AIX	Q269856
+IBM Db2	Q431195
+IBM WebSphere Application Server	Q81612
+IPsec	Q210214
+IPv4	Q11103
+IPv6	Q2551624
+InfluxDB	Q28127110
+IntelliJ IDEA	Q1206660
+Internet Information Services	Q11341
+JAX (software)	Q107382149
+JSON	Q2063
+JUnit	Q847675
+JanusGraph	Q56856628
+Java (programming language)	Q251
+JavaScript	Q2005
+Jenkins (software)	Q7491312
+Jira (software)	Q1359246
+Joomla	Q13167
+Julia (programming language)	Q2613697
+Kali Linux	Q8364850
+Keras	Q28470421
+Kerberos (protocol)	Q506053
+Kernel-based Virtual Machine	Q377539
+Keycloak	Q42916195
+Kibana	Q21156460
+Kotlin (programming language)	Q3816639
+Kubeflow	Q65048974
+Kubernetes	Q22661306
+LTE (telecommunication)	Q79703
+LangChain	Q117340550
+Laravel	Q13634357
+LibreOffice	Q10135
+LightGBM	Q57267665
+Lightweight Directory Access Protocol	Q188816
+Linux	Q388
+Linux Mint	Q2027
+Llama (language model)	Q116894231
+LlamaIndex	Q125446413
+LoRa	Q50552023
+Lua (programming language)	Q207316
+MATLAB	Q169478
+MQTT	Q10322548
+MariaDB	Q787177
+Matplotlib	Q2985668
+Mattermost	Q55478510
+MediaWiki	Q83
+Memcached	Q306661
+Message Passing Interface	Q127879
+Metasploit	Q1147445
+Microsoft Azure	Q725967
+Microsoft Edge	Q133247080
+Microsoft Excel	Q11272
+Microsoft Office	Q11255
+Microsoft Power BI	Q23542287
+Microsoft PowerPoint	Q11266
+Microsoft SQL Server	Q215819
+Microsoft Teams	Q28406404
+Microsoft Windows	Q1406
+Microsoft Word	Q11261
+Midjourney	Q113070628
+Milvus (vector database)	Q131309655
+MinIO	Q28956397
+Mistral AI	Q119718658
+Model Context Protocol	Q133436854
+MongoDB	Q1165204
+MySQL	Q850
+NATS Messaging	Q25327044
+NTFS	Q183205
+Nagios	Q1134360
+Natural Language Toolkit	Q1635410
+Near-field communication	Q273353
+Neo4j	Q1628290
+Neovim	Q28975246
+Next.js	Q56062435
+Nextcloud	Q25874683
+Nginx	Q306144
+Nmap	Q623332
+Node.js	Q756100
+Notepad++	Q2033
+Notion (productivity software)	Q60747998
+NumPy	Q197520
+OAuth	Q743238
+Obsidian (software)	Q103994532
+Odoo	Q832300
+Okta, Inc.	Q55627388
+Ollama	Q124636097
+Open Shortest Path First	Q220169
+Open vSwitch	Q4045912
+OpenAPI Specification	Q18393146
+OpenBSD	Q34215
+OpenCV	Q165277
+OpenGL	Q178570
+OpenID	Q244371
+OpenMP	Q496579
+OpenSSL	Q1052790
+OpenSearch (software)	Q106497646
+OpenShift	Q2912272
+OpenStack	Q1470293
+OpenTofu	Q122779433
+OpenVAS	Q1810573
+OpenVPN	Q509075
+Oracle Database	Q185524
+Oracle Linux	Q46094
+Oracle Solaris	Q14646
+PHP	Q59
+Pandas (software)	Q15967387
+Perl	Q42478
+Podman	Q70876440
+PostGIS	Q1569955
+PostgreSQL	Q192490
+PowerShell	Q840410
+Progress Chef	Q24479
+Project Jupyter	Q55630549
+Prometheus (software)	Q52534999
+Protégé (software)	Q2066865
+Proxmox Virtual Environment	Q344376
+Puppet (software)	Q2095962
+PyCharm	Q1484375
+PyTorch	Q47509047
+Python (programming language)	Q28865
+QEMU	Q624699
+QGIS	Q1329181
+QNX	Q676052
+QUIC	Q7265601
+Qdrant	Q118396004
+Qiskit	Q70490607
+Qwen	Q130234299
+R (programming language)	Q206904
+RAID	Q179299
+REST	Q749568
+RISC-V	Q17637401
+RSA cryptosystem	Q181551
+RabbitMQ	Q2081413
+Radio-frequency identification	Q104954
+Raspberry Pi	Q245
+React (software)	Q19399674
+React Native	Q55774523
+Red Hat Enterprise Linux	Q215273
+Redis	Q2136322
+Redmine	Q1149365
+Resource Description Framework	Q54872
+Robot Operating System	Q2160077
+Rocky Linux	Q104102686
+Ruby (programming language)	Q161053
+Ruby on Rails	Q190478
+Rust (programming language)	Q575650
+SAP S/4HANA	Q21480303
+SAS (software)	Q2003932
+SEED	Q1061548
+SHA-2	Q1968605
+SHA-3	Q1190947
+SOAP	Q189620
+SPARQL	Q54871
+SPSS	Q181596
+SQL	Q47607
+SQLite	Q319417
+SUSE Linux Enterprise	Q1759786
+Safari (web browser)	Q35773
+Salesforce	Q941127
+Scala (programming language)	Q460584
+SciPy	Q197492
+Scrum (software development)	Q460387
+Secure Shell	Q170460
+Security Assertion Markup Language	Q1758048
+Selenium (software)	Q752522
+Simple Knowledge Organization System	Q2288360
+Simple Mail Transfer Protocol	Q160453
+Simple Network Management Protocol	Q184230
+Slack (software)	Q17130715
+Slurm Workload Manager	Q3459703
+Snort (software)	Q1332255
+Snowflake Inc.	Q22078063
+Solid-state drive	Q487343
+SonarQube	Q541691
+Splunk	Q1835753
+Spring Boot	Q98731994
+Spring Framework	Q720314
+Stable Diffusion	Q113660857
+Suricata (software)	Q1095830
+Svelte	Q16863097
+Swift (programming language)	Q17118377
+Tableau Software	Q7673435
+Tailwind CSS	Q102173844
+TensorFlow	Q21447895
+Terraform (software)	Q28957072
+Tesseract (software)	Q945242
+TiDB	Q56375088
+TimescaleDB	Q111012643
+Tizen	Q609306
+Transmission Control Protocol	Q8803
+Transport Layer Security	Q206494
+Travis CI	Q73134
+Trello	Q7838011
+Trino (SQL query engine)	Q110808774
+TypeScript	Q978185
+Ubuntu	Q381
+Unity (game engine)	Q63966
+Unix	Q11368
+Unreal Engine	Q608276
+User Datagram Protocol	Q11163
+VMware ESXi	Q179116
+Valkey	Q125195483
+Veeam	Q7918048
+Vim (text editor)	Q131382
+VirtualBox	Q11393
+Visual Studio	Q134067
+Visual Studio Code	Q19841877
+Vite (software)	Q111590996
+Vue.js	Q24589705
+Vulkan	Q19407678
+VxWorks	Q757165
+Web Ontology Language	Q826165
+WebAssembly	Q20155677
+WebSocket	Q859938
+Webpack	Q22909730
+Whisper (speech recognition system)	Q120759195
+Wi-Fi	Q29643
+WildFly	Q68850
+Windows 10	Q18168774
+Windows 11	Q107269746
+Windows Server	Q11219
+WireGuard	Q28975568
+Wireshark	Q403539
+WordPress	Q13166
+XFS	Q394011
+XGBoost	Q23793561
+XML	Q2115
+Xcode	Q250328
+Xen	Q863957
+YAML	Q281876
+YugabyteDB	Q97187861
+ZFS	Q136113
+Zabbix	Q136722
+Zig (programming language)	Q51885456
+Zigbee	Q199324
+Zoom (software)	Q94979732
+gRPC	Q26356541
+iOS	Q48493
+jQuery	Q230036
+llama.cpp	Q125998452
+macOS	Q14116
+npm	Q7067518
+scikit-learn	Q1026367
+spaCy	Q28406945
+x86-64	Q272629

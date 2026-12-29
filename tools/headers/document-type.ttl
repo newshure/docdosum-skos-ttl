@@ -1,0 +1,18 @@
+# 문서·자료 유형 (Document and resource types) — SKOS ConceptScheme
+# 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/document-type.txt 를 고친다)
+# 네임스페이스를 바꾸려면 아래 doctype: 한 줄만 바꾼다.
+@prefix doctype: <https://vocab.theknowledges.net/skos/document-type/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+doctype: a skos:ConceptScheme ;
+  skos:prefLabel "문서·자료 유형"@ko , "Document and resource types"@en ;
+  dct:title "문서·자료 유형"@ko , "Document and resource types"@en ;
+  dct:description "COAR Resource Types 3.2 와 DCMI Type Vocabulary 를 참고해 새로 구성한 유형 체계. 한국어 이름·설명은 새로 썼고 원본 개념은 exactMatch·closeMatch 로 잇는다. DCMI Type Vocabulary: © DCMI, CC BY 4.0, 구조와 이름을 고쳐 씀."@ko , "Types of documents and resources, newly arranged with reference to COAR Resource Types 3.2 and the DCMI Type Vocabulary (© DCMI, CC BY 4.0; modified). Source concepts are linked with exactMatch or closeMatch."@en ;
+  dct:license <http://creativecommons.org/licenses/by/4.0/> ;
+  dct:created "__DATE__"^^xsd:date ;
+  owl:versionInfo "__VERSION__" ;
+  dct:source <https://vocabularies.coar-repositories.org/resource_types/> ;
+  dct:source <https://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/> .

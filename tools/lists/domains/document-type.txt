@@ -1,0 +1,104 @@
+# 들여쓰기 2칸 = 하위. 칸: 한국어 | 영어 | 연결 | 별칭(;) | 쓰는 때
+# 연결: coar:<id> = COAR Resource Types 3.2, dcmi:<이름> = DCMI Type (~ 는 closeMatch)
+텍스트 자료 | Textual resource | coar:c_18cf ~dcmi:Text | 텍스트 문헌 | 글이 중심인 자료. 더 맞는 하위 유형이 있으면 그것을 쓴다
+  도서 | Book | coar:c_2f33 | 단행본;책 | 한 권으로 완결된 출판물
+    도서의 장 | Book part | coar:c_3248 | 북챕터;book chapter | 도서 가운데 한 장이나 일부만 다룰 때
+  학술지 | Journal | coar:c_0640 | 저널;academic journal | 학술지 자체나 한 호 전체
+    학술지 논문 | Journal article | coar:c_6501 | 저널 논문 | 학술지에 실린 글. 종류가 분명하면 하위 유형을 쓴다
+      연구 논문 | Research article | coar:c_2df8fbb1 | 원저 논문;original article | 새로운 연구 결과를 처음 보고하는 논문
+      리뷰 논문 | Review article | coar:c_dcae04bc | 종설;총설 | 기존 연구를 정리하고 평가하는 논문
+      데이터 논문 | Data paper | coar:c_beb9 | data article | 데이터셋의 수집과 구조를 설명하는 논문
+      소프트웨어 논문 | Software paper | coar:c_7bab | | 연구용 소프트웨어를 설명하는 논문
+      정오표 | Corrigendum | coar:c_7acd | erratum | 이미 발표한 글의 오류를 바로잡는 글
+    사설 | Editorial | coar:c_b239 | 권두언 | 편집진의 의견을 담은 글
+    편집자에게 보내는 글 | Letter to the editor | coar:c_545b | 독자 투고 | 실린 글에 대한 독자의 짧은 의견
+  학술대회 자료 | Conference output | coar:c_c94f | 학회 자료;콘퍼런스 자료 | 학술대회에서 나온 자료
+    학술대회 논문집 | Conference proceedings | coar:c_f744 | 프로시딩;proceedings | 학술대회 발표 논문을 모은 책
+      학술대회 논문 | Conference paper | coar:c_5794 | 학회 논문;proceedings paper | 논문집에 실린 논문
+      학술대회 포스터 | Conference poster | coar:c_6670 | 학회 포스터 | 논문집에 실린 포스터
+    미수록 학술대회 논문 | Conference paper not in proceedings | coar:c_18cp | | 발표했으나 논문집에는 없는 논문
+    미수록 학술대회 포스터 | Conference poster not in proceedings | coar:c_18co | | 발표했으나 논문집에는 없는 포스터
+    학술대회 발표 자료 | Conference presentation | coar:R60J-J5BD | 학회 발표 자료 | 학술대회에서 쓴 슬라이드나 발표문
+  프리프린트 | Preprint | coar:c_816b | 사전 공개 논문 | 동료심사 전에 공개한 논문
+  워킹 페이퍼 | Working paper | coar:c_8042 | 연구 초고;discussion paper | 의견을 받으려고 먼저 공개한 연구 글
+  학위논문 | Thesis | coar:c_46ec | dissertation | 학위를 받으려고 낸 논문
+    학사 학위논문 | Bachelor thesis | coar:c_7a1f | 졸업 논문 | 학사 과정의 논문
+    석사 학위논문 | Master thesis | coar:c_bdcc | 석사 논문 | 석사 과정의 논문
+    박사 학위논문 | Doctoral thesis | coar:c_db06 | 박사 논문;doctoral dissertation | 박사 과정의 논문
+  기관 보고서 | Institutional report | coar:c_93fc | | 기관이나 연구팀이 조사·연구 결과를 정리한 보고서. 사내 업무 보고는 '보고서'를 쓴다
+    연구 성과 보고서 | Research findings report | coar:c_18ws | 연구 결과 보고서 | 연구 과제의 결과를 정리한 보고서
+    기술 보고서 | Technical report | coar:c_18gh | 테크니컬 리포트 | 기술 개발의 과정과 결과를 적은 보고서
+    정책 보고서 | Policy report | coar:c_186u | 이슈 페이퍼;policy brief | 정책을 분석하거나 제안하는 보고서
+    임상 연구 보고서 | Clinical study | coar:c_7877 | clinical study report | 임상 연구의 설계와 결과
+    과제 산출물 | Project deliverable | coar:c_18op | 프로젝트 산출물 | 과제 계약에 따라 내는 결과물
+    데이터 관리 계획 | Data management plan | coar:c_ab20 | DMP | 연구 데이터를 만들고 보관하고 나누는 계획
+    연구 프로토콜 | Research protocol | coar:YZ1N-ZFT9 | 연구 계획 절차서 | 연구의 방법과 절차를 미리 정한 글
+    지식 종합 프로토콜 | Knowledge synthesis protocol | coar:DX5J-TA9R | 문헌 고찰 프로토콜 | 체계적 문헌고찰의 방법을 미리 정한 글
+    내부 비망 문서 | Memorandum | coar:c_18wz | | 기관 안에서 남기는 짧은 기록 문서
+  연구 제안서 | Research proposal | coar:c_baaf | 연구 계획서 | 연구비나 승인을 받으려고 내는 글
+  기술 설명 자료 | Technical documentation (resource) | coar:c_71bd | | 제품이나 시스템의 구조와 사용법을 적은 자료
+  평론 | Review | coar:c_efa0 | 비평 | 다른 저작을 평가하는 글
+    서평 | Book review | coar:c_ba08 | | 책을 평가하는 글
+    논평 | Commentary | coar:D97F-VB57 | 코멘터리 | 특정 글이나 쟁점에 대한 의견
+    동료심사 의견 | Peer review | coar:H9BQ-739P | 심사 의견서;referee report | 심사자가 쓴 평가 의견
+  잡지 | Magazine | coar:c_2cd9 | 매거진 | 일반 독자를 위한 정기 간행물
+    잡지 기사 | Magazine article | coar:43KC-T6DC | | 잡지에 실린 글
+  신문 | Newspaper | coar:c_2fe3 | 일간지 | 신문 자체나 한 호 전체
+    신문 기사 | Newspaper article | coar:c_998f | 뉴스 기사;news article | 신문에 실린 글
+  기타 정기 간행물 | Other periodical | coar:QX5C-AR31 | 뉴스레터;newsletter | 학술지·잡지·신문이 아닌 정기 간행물
+  블로그 글 | Blog post | coar:c_6947 | 블로그 포스트 | 블로그에 올린 글
+  강연 자료 | Lecture | coar:c_8544 | 강의 원고 | 강연이나 강의의 내용을 담은 자료
+  서간 | Letter (correspondence) | coar:c_0857 | 서한 | 사료나 연구 자료로 다루는 편지. 업무 편지는 '공문'이나 '이메일'을 쓴다
+  원고 | Manuscript | coar:c_0040 | 필사본 | 출판 전의 글이나 손으로 쓴 글
+  주석 | Annotation | coar:c_1162 | 어노테이션 | 다른 자료에 붙인 설명
+  서지 목록 | Bibliography | coar:c_86bc | 참고문헌 목록 | 문헌의 서지 사항을 모은 목록
+  전사 자료 | Transcription | coar:6NC7-GK9S | 녹취록;transcript | 말이나 손글씨를 글로 옮긴 자료
+  악보 | Musical notation | coar:c_18cw | sheet music | 음악을 기호로 적은 자료
+데이터 자료 | Data resource | coar:c_ddb1 ~dcmi:Dataset | 연구 데이터;research data | 분석할 수 있게 구조를 갖춘 데이터
+  집계 데이터 | Aggregated data | coar:ACF7-8YT9 | 통계 집계 | 개별 값을 묶어 계산한 데이터
+  편집 데이터 | Compiled data | coar:FXF3-D3G7 | | 여러 원천에서 모아 정리한 데이터
+  부호화 데이터 | Encoded data | coar:AM6W-6QAW | | 분류 기준에 따라 코드를 붙인 데이터
+  실험 데이터 | Experimental data | coar:63NG-B465 | | 조건을 통제한 실험에서 얻은 데이터
+  관측 데이터 | Observational data | coar:FF4C-28RK | 관찰 데이터 | 현상을 관찰해 얻은 데이터
+  기록 데이터 | Recorded data | coar:CQMR-7K63 | | 기기나 사람이 기록한 원자료
+  측정 시험 데이터 | Measurement and test data | coar:DD58-GFSX | 계측 데이터 | 측정이나 시험에서 나온 데이터
+  시뮬레이션 데이터 | Simulation data | coar:W2XT-7017 | 모의실험 데이터 | 모형을 돌려 얻은 데이터
+  설문 조사 데이터 | Survey data | coar:NHD0-W6SY | 설문 데이터 | 설문에서 얻은 응답 데이터
+  임상 시험 데이터 | Clinical trial data | coar:c_cb28 | | 임상 시험에서 얻은 데이터
+  유전체 데이터 | Genomic data | coar:A8F1-NPV9 | 게놈 데이터 | 유전체의 서열이나 분석 결과
+  지리공간 데이터 | Geospatial data | coar:2H0M-X761 | 공간 데이터;spatial data | 위치 정보를 가진 데이터
+  연구 노트 | Laboratory notebook | coar:H41Y-FW7B | 실험 노트;lab notebook | 연구의 과정과 결과를 날짜별로 적은 기록
+시각 자료 | Visual resource | coar:c_c513 ~dcmi:Image | 이미지 자료 | 보는 것이 중심인 자료
+  정지 영상 자료 | Still image | coar:c_ecc8 dcmi:StillImage | | 사진·그림처럼 움직이지 않는 자료
+  동영상 자료 | Moving image | coar:c_8a7e dcmi:MovingImage | 영상 자료 | 움직이는 장면을 담은 자료
+    비디오 녹화물 | Video recording | coar:c_12ce | | 비디오로 찍거나 저장한 자료
+지도 자료 | Cartographic material | coar:c_12cc | 지도학 자료 | 지도·지도첩·지구본처럼 공간을 나타낸 자료
+  낱장 지도 | Single map | coar:c_12cd | | 한 장으로 된 지도
+음향 자료 | Audio resource | coar:c_18cc ~dcmi:Sound | 소리 자료 | 듣는 것이 중심인 자료
+  음악 작품 | Musical composition | coar:c_18cd | 악곡 | 작곡한 음악
+소프트웨어 자료 | Software resource | coar:c_5ce6 ~dcmi:Software | | 프로그램 자체를 자료로 다룰 때
+  연구용 소프트웨어 | Research software | coar:c_c950 | | 연구 과정에서 만들거나 쓴 소프트웨어
+  프로그램 원본 코드 | Program source code | coar:QH80-2R4E | | 사람이 읽고 고칠 수 있는 프로그램 원본
+상호작용 자료 | Interactive resource | coar:c_e9a0 dcmi:InteractiveResource | 인터랙티브 자료 | 사용자가 조작해야 하는 자료
+  웹사이트 | Website | coar:c_7ad9 | 웹 사이트;홈페이지 | 여러 웹 페이지로 된 사이트 전체
+학습 자료 | Learning object | coar:c_e059 | 교수 학습 자료;learning material | 가르치거나 배우는 데 쓰는 자료
+작업 흐름 자료 | Workflow | coar:c_393c | | 분석이나 처리의 단계를 적은 자료
+연구 도구 자료 | Research instrument | coar:8KJG-QS0Y | 설문지;questionnaire | 설문지나 평가표처럼 자료를 모으는 도구
+지식 조직 체계 | Knowledge organization system | coar:GSZA-Y7V7 | 통제 어휘;controlled vocabulary | 분류표·시소러스·온톨로지처럼 개념을 정리한 체계
+지식재산 문헌 | Intellectual property document | | 산업재산권 문헌 | 권리의 출원이나 등록을 담은 문헌
+  특허 문헌 | Patent | coar:c_15cd | 특허 공보;patent document | 발명의 특허 출원이나 등록 문서
+    국제 특허 출원 | PCT application | coar:SB3Y-W4EH | PCT 출원 | 특허협력조약에 따른 출원
+    디자인 특허 | Design patent | coar:C53B-JCY5 | | 물품의 외관을 보호하는 특허
+    식물 특허 | Plant patent | coar:Z907-YMBB | | 새로운 식물에 대한 특허
+    식물 품종 보호권 | Plant variety protection | coar:GPQ7-G5VE | 품종보호권 | 새 품종을 만든 사람의 권리
+    소프트웨어 특허 | Software patent | coar:MW8G-3CR8 | | 소프트웨어 발명에 대한 특허
+    실용신안 | Utility model | coar:9DKX-KSAF | | 물품의 형상이나 구조에 관한 고안
+  상표 문헌 | Trademark | coar:H6QP-SC1X | 상표 등록 문서 | 상표의 출원이나 등록 문서
+  디자인 문헌 | Design | coar:542X-3S04 | | 디자인의 출원이나 등록 문서
+    산업 디자인 | Industrial design | coar:JBNF-DYAD | 공업 디자인 | 제품의 모양과 외관에 관한 디자인
+    배치 설계 | Layout design | coar:BW7T-YM2G | 반도체 배치설계;integrated circuit layout design | 집적회로의 배치에 관한 설계
+자료 모음 | Collection of resources | coar:RMP5-3GQ6 ~dcmi:Collection | | 여러 자료를 하나로 묶어 다룰 때
+  기록물 모음 | Archival collection | coar:YC9F-HGCF | 아카이브 컬렉션 | 개인이나 기관의 기록을 모은 것
+  법원 기록 | Court documents | coar:1YTN-RJZE | 재판 기록;court records | 재판 과정에서 나온 문서
+예술 작품 | Artistic work | coar:F8RT-TJK0 | 미술 작품;artwork | 예술 창작물
+실물 자료 | Physical sample | coar:S7R1-K5P0 ~dcmi:PhysicalObject | 물리 시료;표본 | 표본이나 시료처럼 실제 물건인 자료
