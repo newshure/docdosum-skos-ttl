@@ -568,7 +568,6 @@ doctype:visual-resource a skos:Concept ;
   skos:inScheme doctype: ;
   skos:topConceptOf doctype: ;
   skos:narrower doctype:still-image , doctype:moving-image ;
-  skos:altLabel "이미지 자료"@ko ;
   skos:scopeNote "보는 것이 중심인 자료"@ko ;
   skos:exactMatch <http://purl.org/coar/resource_type/c_c513> ;
   skos:closeMatch <http://purl.org/dc/dcmitype/Image> ;
@@ -590,7 +589,7 @@ doctype:moving-image a skos:Concept ;
   skos:scopeNote "움직이는 장면을 담은 자료"@ko ;
   skos:exactMatch <http://purl.org/coar/resource_type/c_8a7e> ;
   skos:exactMatch <http://purl.org/dc/dcmitype/MovingImage> ;
-  skos:prefLabel "동영상 자료"@ko , "Moving image"@en .
+  skos:prefLabel "동영상·영화 자료"@ko , "Moving image"@en .
 
 doctype:video-recording a skos:Concept ;
   skos:inScheme doctype: ;
@@ -619,7 +618,6 @@ doctype:audio-resource a skos:Concept ;
   skos:inScheme doctype: ;
   skos:topConceptOf doctype: ;
   skos:narrower doctype:musical-composition ;
-  skos:altLabel "소리 자료"@ko ;
   skos:scopeNote "듣는 것이 중심인 자료"@ko ;
   skos:exactMatch <http://purl.org/coar/resource_type/c_18cc> ;
   skos:closeMatch <http://purl.org/dc/dcmitype/Sound> ;
@@ -640,7 +638,7 @@ doctype:software-resource a skos:Concept ;
   skos:scopeNote "프로그램 자체를 자료로 다룰 때"@ko ;
   skos:exactMatch <http://purl.org/coar/resource_type/c_5ce6> ;
   skos:closeMatch <http://purl.org/dc/dcmitype/Software> ;
-  skos:prefLabel "소프트웨어 자료"@ko , "Software resource"@en .
+  skos:prefLabel "소프트웨어 저작물"@ko , "Software resource"@en .
 
 doctype:research-software a skos:Concept ;
   skos:inScheme doctype: ;

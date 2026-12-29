@@ -24,6 +24,7 @@ subject:life-sciences a skos:Concept ;
   skos:topConceptOf subject: ;
   skos:narrower subject:agricultural-and-biological-sciences , subject:biochemistry-genetics-and-molecular-biology , subject:immunology-and-microbiology , subject:neuroscience , subject:pharmacology-toxicology-and-pharmaceutics ;
   skos:notation "1" ;
+  skos:scopeNote "생명과학 분야 전반을 다루는 자료"@ko ;
   skos:exactMatch <https://openalex.org/domains/1> ;
   skos:prefLabel "생명과학 분야"@ko , "Life sciences"@en .
 
@@ -32,6 +33,7 @@ subject:agricultural-and-biological-sciences a skos:Concept ;
   skos:broader subject:life-sciences ;
   skos:narrower subject:agronomy-and-crop-science , subject:animal-science-and-zoology , subject:aquatic-science , subject:ecology-evolution-behavior-and-systematics , subject:food-science , subject:forestry-science , subject:horticulture , subject:insect-science , subject:plant-science , subject:soil-science ;
   skos:notation "11" ;
+  skos:scopeNote "'생명과학 분야' 가운데 농업·생물과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/11> ;
   skos:prefLabel "농업·생물과학"@ko , "Agricultural and biological sciences"@en .
 
@@ -40,6 +42,7 @@ subject:agronomy-and-crop-science a skos:Concept ;
   skos:broader subject:agricultural-and-biological-sciences ;
   skos:notation "1102" ;
   skos:altLabel "농학"@ko , "agronomy"@en ;
+  skos:scopeNote "'농업·생물과학' 가운데 작물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1102> ;
   skos:prefLabel "작물학"@ko , "Agronomy and crop science"@en .
 
@@ -48,6 +51,7 @@ subject:animal-science-and-zoology a skos:Concept ;
   skos:broader subject:agricultural-and-biological-sciences ;
   skos:notation "1103" ;
   skos:altLabel "동물학"@ko , "축산학"@ko , "zoology"@en ;
+  skos:scopeNote "'농업·생물과학' 가운데 동물학·축산학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1103> ;
   skos:prefLabel "동물학·축산학"@ko , "Animal science and zoology"@en .
 
@@ -56,6 +60,7 @@ subject:aquatic-science a skos:Concept ;
   skos:broader subject:agricultural-and-biological-sciences ;
   skos:notation "1104" ;
   skos:altLabel "수산과학"@ko ;
+  skos:scopeNote "'농업·생물과학' 가운데 수생생물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1104> ;
   skos:prefLabel "수생생물학"@ko , "Aquatic science"@en .
 
@@ -64,6 +69,7 @@ subject:ecology-evolution-behavior-and-systematics a skos:Concept ;
   skos:broader subject:agricultural-and-biological-sciences ;
   skos:notation "1105" ;
   skos:altLabel "진화생물학"@ko , "evolutionary biology"@en ;
+  skos:scopeNote "'농업·생물과학' 가운데 진화생물학·계통분류학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1105> ;
   skos:prefLabel "진화생물학·계통분류학"@ko , "Ecology, evolution, behavior and systematics"@en .
 
@@ -72,6 +78,7 @@ subject:food-science a skos:Concept ;
   skos:broader subject:agricultural-and-biological-sciences ;
   skos:notation "1106" ;
   skos:altLabel "식품공학"@ko ;
+  skos:scopeNote "'농업·생물과학' 가운데 식품과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1106> ;
   skos:prefLabel "식품과학"@ko , "Food science"@en .
 
@@ -80,6 +87,7 @@ subject:forestry-science a skos:Concept ;
   skos:broader subject:agricultural-and-biological-sciences ;
   skos:notation "1107" ;
   skos:altLabel "산림과학"@ko ;
+  skos:scopeNote "'농업·생물과학' 가운데 임학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1107> ;
   skos:prefLabel "임학"@ko , "Forestry science"@en .
 
@@ -87,6 +95,7 @@ subject:horticulture a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:agricultural-and-biological-sciences ;
   skos:notation "1108" ;
+  skos:scopeNote "'농업·생물과학' 가운데 원예학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1108> ;
   skos:prefLabel "원예학"@ko , "Horticulture"@en .
 
@@ -95,6 +104,7 @@ subject:insect-science a skos:Concept ;
   skos:broader subject:agricultural-and-biological-sciences ;
   skos:notation "1109" ;
   skos:altLabel "entomology"@en ;
+  skos:scopeNote "'농업·생물과학' 가운데 곤충학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1109> ;
   skos:prefLabel "곤충학"@ko , "Insect science"@en .
 
@@ -103,6 +113,7 @@ subject:plant-science a skos:Concept ;
   skos:broader subject:agricultural-and-biological-sciences ;
   skos:notation "1110" ;
   skos:altLabel "botany"@en ;
+  skos:scopeNote "'농업·생물과학' 가운데 식물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1110> ;
   skos:prefLabel "식물학"@ko , "Plant science"@en .
 
@@ -110,6 +121,7 @@ subject:soil-science a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:agricultural-and-biological-sciences ;
   skos:notation "1111" ;
+  skos:scopeNote "'농업·생물과학' 가운데 토양학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1111> ;
   skos:prefLabel "토양학"@ko , "Soil science"@en .
 
@@ -118,6 +130,7 @@ subject:biochemistry-genetics-and-molecular-biology a skos:Concept ;
   skos:broader subject:life-sciences ;
   skos:narrower subject:aging-research , subject:biochemistry , subject:biophysics , subject:biotechnology , subject:cancer-research , subject:cell-biology , subject:clinical-biochemistry , subject:developmental-biology , subject:endocrinology , subject:genetics , subject:molecular-biology , subject:molecular-medicine , subject:physiology , subject:structural-biology ;
   skos:notation "13" ;
+  skos:scopeNote "'생명과학 분야' 가운데 생화학·유전학·분자생물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/13> ;
   skos:prefLabel "생화학·유전학·분자생물학"@ko , "Biochemistry, genetics and molecular biology"@en .
 
@@ -126,6 +139,7 @@ subject:aging-research a skos:Concept ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1302" ;
   skos:altLabel "노화생물학"@ko ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 노화 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1302> ;
   skos:prefLabel "노화 연구"@ko , "Aging research"@en .
 
@@ -133,6 +147,7 @@ subject:biochemistry a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1303" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 생화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1303> ;
   skos:prefLabel "생화학"@ko , "Biochemistry"@en .
 
@@ -140,6 +155,7 @@ subject:biophysics a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1304" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 생물물리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1304> ;
   skos:prefLabel "생물물리학"@ko , "Biophysics"@en .
 
@@ -148,6 +164,7 @@ subject:biotechnology a skos:Concept ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1305" ;
   skos:altLabel "바이오테크놀로지"@ko ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 생명공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1305> ;
   skos:prefLabel "생명공학"@ko , "Biotechnology"@en .
 
@@ -155,6 +172,7 @@ subject:cancer-research a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1306" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 암 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1306> ;
   skos:prefLabel "암 연구"@ko , "Cancer research"@en .
 
@@ -162,6 +180,7 @@ subject:cell-biology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1307" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 세포생물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1307> ;
   skos:prefLabel "세포생물학"@ko , "Cell biology"@en .
 
@@ -169,6 +188,7 @@ subject:clinical-biochemistry a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1308" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 임상생화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1308> ;
   skos:prefLabel "임상생화학"@ko , "Clinical biochemistry"@en .
 
@@ -176,6 +196,7 @@ subject:developmental-biology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1309" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 발생생물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1309> ;
   skos:prefLabel "발생생물학"@ko , "Developmental biology"@en .
 
@@ -183,6 +204,7 @@ subject:endocrinology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1310" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 내분비학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1310> ;
   skos:prefLabel "내분비학"@ko , "Endocrinology"@en .
 
@@ -190,6 +212,7 @@ subject:genetics a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1311" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 유전학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1311> ;
   skos:prefLabel "유전학"@ko , "Genetics"@en .
 
@@ -197,6 +220,7 @@ subject:molecular-biology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1312" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 분자생물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1312> ;
   skos:prefLabel "분자생물학"@ko , "Molecular biology"@en .
 
@@ -204,6 +228,7 @@ subject:molecular-medicine a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1313" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 분자의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1313> ;
   skos:prefLabel "분자의학"@ko , "Molecular medicine"@en .
 
@@ -211,6 +236,7 @@ subject:physiology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1314" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 생리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1314> ;
   skos:prefLabel "생리학"@ko , "Physiology"@en .
 
@@ -218,6 +244,7 @@ subject:structural-biology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:biochemistry-genetics-and-molecular-biology ;
   skos:notation "1315" ;
+  skos:scopeNote "'생화학·유전학·분자생물학' 가운데 구조생물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1315> ;
   skos:prefLabel "구조생물학"@ko , "Structural biology"@en .
 
@@ -226,6 +253,7 @@ subject:immunology-and-microbiology a skos:Concept ;
   skos:broader subject:life-sciences ;
   skos:narrower subject:applied-microbiology-and-biotechnology , subject:immunology , subject:microbiology , subject:parasitology , subject:virology ;
   skos:notation "24" ;
+  skos:scopeNote "'생명과학 분야' 가운데 면역학·미생물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/24> ;
   skos:prefLabel "면역학·미생물학"@ko , "Immunology and microbiology"@en .
 
@@ -233,6 +261,7 @@ subject:applied-microbiology-and-biotechnology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:immunology-and-microbiology ;
   skos:notation "2402" ;
+  skos:scopeNote "'면역학·미생물학' 가운데 응용미생물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2402> ;
   skos:prefLabel "응용미생물학"@ko , "Applied microbiology and biotechnology"@en .
 
@@ -240,6 +269,7 @@ subject:immunology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:immunology-and-microbiology ;
   skos:notation "2403" ;
+  skos:scopeNote "'면역학·미생물학' 가운데 면역학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2403> ;
   skos:prefLabel "면역학"@ko , "Immunology"@en .
 
@@ -247,6 +277,7 @@ subject:microbiology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:immunology-and-microbiology ;
   skos:notation "2404" ;
+  skos:scopeNote "'면역학·미생물학' 가운데 미생물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2404> ;
   skos:prefLabel "미생물학"@ko , "Microbiology"@en .
 
@@ -254,6 +285,7 @@ subject:parasitology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:immunology-and-microbiology ;
   skos:notation "2405" ;
+  skos:scopeNote "'면역학·미생물학' 가운데 기생충학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2405> ;
   skos:prefLabel "기생충학"@ko , "Parasitology"@en .
 
@@ -261,6 +293,7 @@ subject:virology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:immunology-and-microbiology ;
   skos:notation "2406" ;
+  skos:scopeNote "'면역학·미생물학' 가운데 바이러스학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2406> ;
   skos:prefLabel "바이러스학"@ko , "Virology"@en .
 
@@ -270,6 +303,7 @@ subject:neuroscience a skos:Concept ;
   skos:narrower subject:behavioral-neuroscience , subject:biological-psychiatry , subject:cellular-and-molecular-neuroscience , subject:cognitive-neuroscience , subject:developmental-neuroscience , subject:endocrine-and-autonomic-systems , subject:neurology , subject:sensory-systems ;
   skos:notation "28" ;
   skos:altLabel "뇌과학"@ko , "brain science"@en ;
+  skos:scopeNote "'생명과학 분야' 가운데 신경과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/28> ;
   skos:prefLabel "신경과학"@ko , "Neuroscience"@en .
 
@@ -277,6 +311,7 @@ subject:behavioral-neuroscience a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:neuroscience ;
   skos:notation "2802" ;
+  skos:scopeNote "'신경과학' 가운데 행동신경과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2802> ;
   skos:prefLabel "행동신경과학"@ko , "Behavioral neuroscience"@en .
 
@@ -284,6 +319,7 @@ subject:biological-psychiatry a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:neuroscience ;
   skos:notation "2803" ;
+  skos:scopeNote "'신경과학' 가운데 생물정신의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2803> ;
   skos:prefLabel "생물정신의학"@ko , "Biological psychiatry"@en .
 
@@ -291,6 +327,7 @@ subject:cellular-and-molecular-neuroscience a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:neuroscience ;
   skos:notation "2804" ;
+  skos:scopeNote "'신경과학' 가운데 세포·분자 신경과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2804> ;
   skos:prefLabel "세포·분자 신경과학"@ko , "Cellular and molecular neuroscience"@en .
 
@@ -298,6 +335,7 @@ subject:cognitive-neuroscience a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:neuroscience ;
   skos:notation "2805" ;
+  skos:scopeNote "'신경과학' 가운데 인지신경과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2805> ;
   skos:prefLabel "인지신경과학"@ko , "Cognitive neuroscience"@en .
 
@@ -305,6 +343,7 @@ subject:developmental-neuroscience a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:neuroscience ;
   skos:notation "2806" ;
+  skos:scopeNote "'신경과학' 가운데 발달신경과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2806> ;
   skos:prefLabel "발달신경과학"@ko , "Developmental neuroscience"@en .
 
@@ -312,6 +351,7 @@ subject:endocrine-and-autonomic-systems a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:neuroscience ;
   skos:notation "2807" ;
+  skos:scopeNote "'신경과학' 가운데 내분비·자율신경계 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2807> ;
   skos:prefLabel "내분비·자율신경계"@ko , "Endocrine and autonomic systems"@en .
 
@@ -319,6 +359,7 @@ subject:neurology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:neuroscience ;
   skos:notation "2808" ;
+  skos:scopeNote "'신경과학' 가운데 신경학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2808> ;
   skos:prefLabel "신경학"@ko , "Neurology"@en .
 
@@ -326,6 +367,7 @@ subject:sensory-systems a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:neuroscience ;
   skos:notation "2809" ;
+  skos:scopeNote "'신경과학' 가운데 감각계 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2809> ;
   skos:prefLabel "감각계"@ko , "Sensory systems"@en .
 
@@ -334,6 +376,7 @@ subject:pharmacology-toxicology-and-pharmaceutics a skos:Concept ;
   skos:broader subject:life-sciences ;
   skos:narrower subject:drug-discovery , subject:pharmaceutical-science , subject:pharmacology , subject:toxicology ;
   skos:notation "30" ;
+  skos:scopeNote "'생명과학 분야' 가운데 약리학·독성학·약제학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/30> ;
   skos:prefLabel "약리학·독성학·약제학"@ko , "Pharmacology, toxicology and pharmaceutics"@en .
 
@@ -341,6 +384,7 @@ subject:drug-discovery a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:pharmacology-toxicology-and-pharmaceutics ;
   skos:notation "3002" ;
+  skos:scopeNote "'약리학·독성학·약제학' 가운데 신약 개발 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3002> ;
   skos:prefLabel "신약 개발"@ko , "Drug discovery"@en .
 
@@ -349,6 +393,7 @@ subject:pharmaceutical-science a skos:Concept ;
   skos:broader subject:pharmacology-toxicology-and-pharmaceutics ;
   skos:notation "3003" ;
   skos:altLabel "pharmaceutics"@en ;
+  skos:scopeNote "'약리학·독성학·약제학' 가운데 약제학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3003> ;
   skos:prefLabel "약제학"@ko , "Pharmaceutical science"@en .
 
@@ -356,6 +401,7 @@ subject:pharmacology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:pharmacology-toxicology-and-pharmaceutics ;
   skos:notation "3004" ;
+  skos:scopeNote "'약리학·독성학·약제학' 가운데 약리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3004> ;
   skos:prefLabel "약리학"@ko , "Pharmacology"@en .
 
@@ -363,6 +409,7 @@ subject:toxicology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:pharmacology-toxicology-and-pharmaceutics ;
   skos:notation "3005" ;
+  skos:scopeNote "'약리학·독성학·약제학' 가운데 독성학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3005> ;
   skos:prefLabel "독성학"@ko , "Toxicology"@en .
 
@@ -372,6 +419,7 @@ subject:social-sciences-domain a skos:Concept ;
   skos:narrower subject:arts-and-humanities , subject:business-management-and-accounting , subject:decision-sciences , subject:economics-econometrics-and-finance , subject:psychology , subject:social-sciences ;
   skos:notation "2" ;
   skos:altLabel "인문사회 분야"@ko ;
+  skos:scopeNote "사회과학 분야 전반을 다루는 자료"@ko ;
   skos:exactMatch <https://openalex.org/domains/2> ;
   skos:prefLabel "사회과학 분야"@ko , "Social sciences domain"@en .
 
@@ -381,6 +429,7 @@ subject:arts-and-humanities a skos:Concept ;
   skos:narrower subject:history , subject:language-and-linguistics , subject:archeology , subject:classics , subject:conservation-of-cultural-property , subject:history-and-philosophy-of-science , subject:literature-and-literary-theory , subject:museology , subject:music , subject:philosophy , subject:religious-studies , subject:visual-arts-and-performing-arts ;
   skos:notation "12" ;
   skos:altLabel "인문학"@ko , "humanities"@en ;
+  skos:scopeNote "'사회과학 분야' 가운데 예술·인문학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/12> ;
   skos:prefLabel "예술·인문학"@ko , "Arts and humanities"@en .
 
@@ -388,6 +437,7 @@ subject:history a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1202" ;
+  skos:scopeNote "'예술·인문학' 가운데 역사학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1202> ;
   skos:prefLabel "역사학"@ko , "History"@en .
 
@@ -396,6 +446,7 @@ subject:language-and-linguistics a skos:Concept ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1203" ;
   skos:altLabel "linguistics"@en ;
+  skos:scopeNote "'예술·인문학' 가운데 언어학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1203> ;
   skos:closeMatch <https://openalex.org/subfields/3310> ;
   skos:prefLabel "언어학"@ko , "Language and linguistics"@en .
@@ -405,6 +456,7 @@ subject:archeology a skos:Concept ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1204" ;
   skos:altLabel "archaeology"@en ;
+  skos:scopeNote "'예술·인문학' 가운데 고고학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1204> ;
   skos:closeMatch <https://openalex.org/subfields/3302> ;
   skos:prefLabel "고고학"@ko , "Archeology"@en .
@@ -413,6 +465,7 @@ subject:classics a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1205" ;
+  skos:scopeNote "'예술·인문학' 가운데 고전학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1205> ;
   skos:prefLabel "고전학"@ko , "Classics"@en .
 
@@ -421,6 +474,7 @@ subject:conservation-of-cultural-property a skos:Concept ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1206" ;
   skos:altLabel "보존과학"@ko ;
+  skos:scopeNote "'예술·인문학' 가운데 문화재 보존 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1206> ;
   skos:prefLabel "문화재 보존"@ko , "Conservation of cultural property"@en .
 
@@ -429,6 +483,7 @@ subject:history-and-philosophy-of-science a skos:Concept ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1207" ;
   skos:altLabel "과학사"@ko , "과학철학"@ko ;
+  skos:scopeNote "'예술·인문학' 가운데 과학사·과학철학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1207> ;
   skos:prefLabel "과학사·과학철학"@ko , "History and philosophy of science"@en .
 
@@ -437,6 +492,7 @@ subject:literature-and-literary-theory a skos:Concept ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1208" ;
   skos:altLabel "문예이론"@ko , "literary studies"@en ;
+  skos:scopeNote "'예술·인문학' 가운데 문학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1208> ;
   skos:prefLabel "문학"@ko , "Literature and literary theory"@en .
 
@@ -445,6 +501,7 @@ subject:museology a skos:Concept ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1209" ;
   skos:altLabel "museum studies"@en ;
+  skos:scopeNote "'예술·인문학' 가운데 박물관학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1209> ;
   skos:prefLabel "박물관학"@ko , "Museology"@en .
 
@@ -453,6 +510,7 @@ subject:music a skos:Concept ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1210" ;
   skos:altLabel "musicology"@en ;
+  skos:scopeNote "'예술·인문학' 가운데 음악학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1210> ;
   skos:prefLabel "음악학"@ko , "Music"@en .
 
@@ -460,6 +518,7 @@ subject:philosophy a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1211" ;
+  skos:scopeNote "'예술·인문학' 가운데 철학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1211> ;
   skos:prefLabel "철학"@ko , "Philosophy"@en .
 
@@ -467,6 +526,7 @@ subject:religious-studies a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1212" ;
+  skos:scopeNote "'예술·인문학' 가운데 종교학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1212> ;
   skos:prefLabel "종교학"@ko , "Religious studies"@en .
 
@@ -475,6 +535,7 @@ subject:visual-arts-and-performing-arts a skos:Concept ;
   skos:broader subject:arts-and-humanities ;
   skos:notation "1213" ;
   skos:altLabel "미술"@ko , "공연예술"@ko , "performing arts"@en ;
+  skos:scopeNote "'예술·인문학' 가운데 시각·공연예술 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1213> ;
   skos:prefLabel "시각·공연예술"@ko , "Visual arts and performing arts"@en .
 
@@ -484,6 +545,7 @@ subject:business-management-and-accounting a skos:Concept ;
   skos:narrower subject:accounting-studies , subject:business-and-international-management , subject:management-information-systems , subject:management-of-technology-and-innovation , subject:marketing-studies , subject:organizational-behavior-and-human-resource-management , subject:strategy-and-management , subject:tourism-leisure-and-hospitality-management , subject:industrial-relations ;
   skos:notation "14" ;
   skos:altLabel "business administration"@en ;
+  skos:scopeNote "'사회과학 분야' 가운데 경영학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/14> ;
   skos:prefLabel "경영학"@ko , "Business, management and accounting"@en .
 
@@ -491,6 +553,7 @@ subject:accounting-studies a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:business-management-and-accounting ;
   skos:notation "1402" ;
+  skos:scopeNote "'경영학' 가운데 회계학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1402> ;
   skos:prefLabel "회계학"@ko , "Accounting studies"@en .
 
@@ -499,6 +562,7 @@ subject:business-and-international-management a skos:Concept ;
   skos:broader subject:business-management-and-accounting ;
   skos:notation "1403" ;
   skos:altLabel "international business"@en ;
+  skos:scopeNote "'경영학' 가운데 국제경영학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1403> ;
   skos:prefLabel "국제경영학"@ko , "Business and international management"@en .
 
@@ -507,6 +571,7 @@ subject:management-information-systems a skos:Concept ;
   skos:broader subject:business-management-and-accounting ;
   skos:notation "1404" ;
   skos:altLabel "경영정보시스템"@ko ;
+  skos:scopeNote "'경영학' 가운데 경영정보학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1404> ;
   skos:prefLabel "경영정보학"@ko , "Management information systems"@en .
 
@@ -515,6 +580,7 @@ subject:management-of-technology-and-innovation a skos:Concept ;
   skos:broader subject:business-management-and-accounting ;
   skos:notation "1405" ;
   skos:altLabel "기술경영"@ko , "technology management"@en ;
+  skos:scopeNote "'경영학' 가운데 기술경영·혁신 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1405> ;
   skos:prefLabel "기술경영·혁신"@ko , "Management of technology and innovation"@en .
 
@@ -522,6 +588,7 @@ subject:marketing-studies a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:business-management-and-accounting ;
   skos:notation "1406" ;
+  skos:scopeNote "'경영학' 가운데 마케팅학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1406> ;
   skos:prefLabel "마케팅학"@ko , "Marketing studies"@en .
 
@@ -530,6 +597,7 @@ subject:organizational-behavior-and-human-resource-management a skos:Concept ;
   skos:broader subject:business-management-and-accounting ;
   skos:notation "1407" ;
   skos:altLabel "조직행동론"@ko , "organizational behavior"@en ;
+  skos:scopeNote "'경영학' 가운데 조직행동·인적자원학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1407> ;
   skos:prefLabel "조직행동·인적자원학"@ko , "Organizational behavior and human resource management"@en .
 
@@ -538,6 +606,7 @@ subject:strategy-and-management a skos:Concept ;
   skos:broader subject:business-management-and-accounting ;
   skos:notation "1408" ;
   skos:altLabel "strategic management"@en ;
+  skos:scopeNote "'경영학' 가운데 경영전략학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1408> ;
   skos:prefLabel "경영전략학"@ko , "Strategy and management"@en .
 
@@ -546,6 +615,7 @@ subject:tourism-leisure-and-hospitality-management a skos:Concept ;
   skos:broader subject:business-management-and-accounting ;
   skos:notation "1409" ;
   skos:altLabel "관광학"@ko , "tourism studies"@en ;
+  skos:scopeNote "'경영학' 가운데 관광·호스피탈리티 경영 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1409> ;
   skos:prefLabel "관광·호스피탈리티 경영"@ko , "Tourism, leisure and hospitality management"@en .
 
@@ -554,6 +624,7 @@ subject:industrial-relations a skos:Concept ;
   skos:broader subject:business-management-and-accounting ;
   skos:notation "1410" ;
   skos:altLabel "labor relations"@en ;
+  skos:scopeNote "'경영학' 가운데 노사관계 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1410> ;
   skos:prefLabel "노사관계"@ko , "Industrial relations"@en .
 
@@ -562,6 +633,7 @@ subject:decision-sciences a skos:Concept ;
   skos:broader subject:social-sciences-domain ;
   skos:narrower subject:information-systems-and-management , subject:management-science-and-operations-research , subject:statistics-probability-and-uncertainty ;
   skos:notation "18" ;
+  skos:scopeNote "'사회과학 분야' 가운데 의사결정과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/18> ;
   skos:prefLabel "의사결정과학"@ko , "Decision sciences"@en .
 
@@ -569,6 +641,7 @@ subject:information-systems-and-management a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:decision-sciences ;
   skos:notation "1802" ;
+  skos:scopeNote "'의사결정과학' 가운데 정보시스템 관리 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1802> ;
   skos:prefLabel "정보시스템 관리"@ko , "Information systems and management"@en .
 
@@ -577,6 +650,7 @@ subject:management-science-and-operations-research a skos:Concept ;
   skos:broader subject:decision-sciences ;
   skos:notation "1803" ;
   skos:altLabel "경영과학"@ko , "운용과학"@ko , "operations research"@en ;
+  skos:scopeNote "'의사결정과학' 가운데 경영과학·운용과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1803> ;
   skos:prefLabel "경영과학·운용과학"@ko , "Management science and operations research"@en .
 
@@ -584,6 +658,7 @@ subject:statistics-probability-and-uncertainty a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:decision-sciences ;
   skos:notation "1804" ;
+  skos:scopeNote "'의사결정과학' 가운데 불확실성·확률 의사결정 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1804> ;
   skos:prefLabel "불확실성·확률 의사결정"@ko , "Statistics, probability and uncertainty"@en .
 
@@ -592,6 +667,7 @@ subject:economics-econometrics-and-finance a skos:Concept ;
   skos:broader subject:social-sciences-domain ;
   skos:narrower subject:economics-and-econometrics , subject:finance-studies ;
   skos:notation "20" ;
+  skos:scopeNote "'사회과학 분야' 가운데 경제학·재무학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/20> ;
   skos:prefLabel "경제학·재무학"@ko , "Economics, econometrics and finance"@en .
 
@@ -600,6 +676,7 @@ subject:economics-and-econometrics a skos:Concept ;
   skos:broader subject:economics-econometrics-and-finance ;
   skos:notation "2002" ;
   skos:altLabel "계량경제학"@ko , "economics"@en , "econometrics"@en ;
+  skos:scopeNote "'경제학·재무학' 가운데 경제학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2002> ;
   skos:prefLabel "경제학"@ko , "Economics and econometrics"@en .
 
@@ -608,6 +685,7 @@ subject:finance-studies a skos:Concept ;
   skos:broader subject:economics-econometrics-and-finance ;
   skos:notation "2003" ;
   skos:altLabel "금융학"@ko ;
+  skos:scopeNote "'경제학·재무학' 가운데 재무학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2003> ;
   skos:prefLabel "재무학"@ko , "Finance studies"@en .
 
@@ -616,6 +694,7 @@ subject:psychology a skos:Concept ;
   skos:broader subject:social-sciences-domain ;
   skos:narrower subject:applied-psychology , subject:clinical-psychology , subject:developmental-and-educational-psychology , subject:experimental-and-cognitive-psychology , subject:neuropsychology-and-physiological-psychology , subject:social-psychology ;
   skos:notation "32" ;
+  skos:scopeNote "'사회과학 분야' 가운데 심리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/32> ;
   skos:prefLabel "심리학"@ko , "Psychology"@en .
 
@@ -623,6 +702,7 @@ subject:applied-psychology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:psychology ;
   skos:notation "3202" ;
+  skos:scopeNote "'심리학' 가운데 응용심리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3202> ;
   skos:prefLabel "응용심리학"@ko , "Applied psychology"@en .
 
@@ -630,6 +710,7 @@ subject:clinical-psychology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:psychology ;
   skos:notation "3203" ;
+  skos:scopeNote "'심리학' 가운데 임상심리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3203> ;
   skos:prefLabel "임상심리학"@ko , "Clinical psychology"@en .
 
@@ -638,6 +719,7 @@ subject:developmental-and-educational-psychology a skos:Concept ;
   skos:broader subject:psychology ;
   skos:notation "3204" ;
   skos:altLabel "발달심리학"@ko , "교육심리학"@ko ;
+  skos:scopeNote "'심리학' 가운데 발달·교육심리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3204> ;
   skos:prefLabel "발달·교육심리학"@ko , "Developmental and educational psychology"@en .
 
@@ -646,6 +728,7 @@ subject:experimental-and-cognitive-psychology a skos:Concept ;
   skos:broader subject:psychology ;
   skos:notation "3205" ;
   skos:altLabel "인지심리학"@ko , "cognitive psychology"@en ;
+  skos:scopeNote "'심리학' 가운데 실험·인지심리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3205> ;
   skos:prefLabel "실험·인지심리학"@ko , "Experimental and cognitive psychology"@en .
 
@@ -654,6 +737,7 @@ subject:neuropsychology-and-physiological-psychology a skos:Concept ;
   skos:broader subject:psychology ;
   skos:notation "3206" ;
   skos:altLabel "neuropsychology"@en ;
+  skos:scopeNote "'심리학' 가운데 신경심리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3206> ;
   skos:prefLabel "신경심리학"@ko , "Neuropsychology and physiological psychology"@en .
 
@@ -661,6 +745,7 @@ subject:social-psychology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:psychology ;
   skos:notation "3207" ;
+  skos:scopeNote "'심리학' 가운데 사회심리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3207> ;
   skos:prefLabel "사회심리학"@ko , "Social psychology"@en .
 
@@ -669,6 +754,7 @@ subject:social-sciences a skos:Concept ;
   skos:broader subject:social-sciences-domain ;
   skos:narrower subject:development-studies , subject:education-studies , subject:geography-planning-and-development , subject:health-social-science , subject:human-factors-and-ergonomics , subject:law-studies , subject:library-and-information-sciences , subject:safety-research , subject:sociology-and-political-science , subject:transportation-studies , subject:anthropology , subject:communication-studies , subject:cultural-studies , subject:demography , subject:gender-studies , subject:life-span-and-life-course-studies , subject:political-science-and-international-relations , subject:public-administration-studies , subject:urban-studies ;
   skos:notation "33" ;
+  skos:scopeNote "'사회과학 분야' 가운데 사회과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/33> ;
   skos:prefLabel "사회과학"@ko , "Social sciences"@en .
 
@@ -677,6 +763,7 @@ subject:development-studies a skos:Concept ;
   skos:broader subject:social-sciences ;
   skos:notation "3303" ;
   skos:altLabel "국제개발"@ko ;
+  skos:scopeNote "'사회과학' 가운데 개발학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3303> ;
   skos:prefLabel "개발학"@ko , "Development studies"@en .
 
@@ -685,6 +772,7 @@ subject:education-studies a skos:Concept ;
   skos:broader subject:social-sciences ;
   skos:notation "3304" ;
   skos:altLabel "pedagogy"@en ;
+  skos:scopeNote "'사회과학' 가운데 교육학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3304> ;
   skos:prefLabel "교육학"@ko , "Education studies"@en .
 
@@ -693,6 +781,7 @@ subject:geography-planning-and-development a skos:Concept ;
   skos:broader subject:social-sciences ;
   skos:notation "3305" ;
   skos:altLabel "지리학"@ko , "geography"@en ;
+  skos:scopeNote "'사회과학' 가운데 지리학·지역계획 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3305> ;
   skos:prefLabel "지리학·지역계획"@ko , "Geography, planning and development"@en .
 
@@ -700,6 +789,7 @@ subject:health-social-science a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:social-sciences ;
   skos:notation "3306" ;
+  skos:scopeNote "'사회과학' 가운데 보건사회학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3306> ;
   skos:prefLabel "보건사회학"@ko , "Health (social science)"@en .
 
@@ -708,6 +798,7 @@ subject:human-factors-and-ergonomics a skos:Concept ;
   skos:broader subject:social-sciences ;
   skos:notation "3307" ;
   skos:altLabel "ergonomics"@en ;
+  skos:scopeNote "'사회과학' 가운데 인간공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3307> ;
   skos:prefLabel "인간공학"@ko , "Human factors and ergonomics"@en .
 
@@ -715,6 +806,7 @@ subject:law-studies a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:social-sciences ;
   skos:notation "3308" ;
+  skos:scopeNote "'사회과학' 가운데 법학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3308> ;
   skos:prefLabel "법학"@ko , "Law studies"@en .
 
@@ -723,6 +815,7 @@ subject:library-and-information-sciences a skos:Concept ;
   skos:broader subject:social-sciences ;
   skos:notation "3309" ;
   skos:altLabel "library science"@en ;
+  skos:scopeNote "'사회과학' 가운데 문헌정보학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3309> ;
   skos:prefLabel "문헌정보학"@ko , "Library and information sciences"@en .
 
@@ -730,6 +823,7 @@ subject:safety-research a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:social-sciences ;
   skos:notation "3311" ;
+  skos:scopeNote "'사회과학' 가운데 안전 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3311> ;
   skos:prefLabel "안전 연구"@ko , "Safety research"@en .
 
@@ -738,6 +832,7 @@ subject:sociology-and-political-science a skos:Concept ;
   skos:broader subject:social-sciences ;
   skos:notation "3312" ;
   skos:altLabel "sociology"@en ;
+  skos:scopeNote "'사회과학' 가운데 사회학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3312> ;
   skos:prefLabel "사회학"@ko , "Sociology and political science"@en .
 
@@ -745,6 +840,7 @@ subject:transportation-studies a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:social-sciences ;
   skos:notation "3313" ;
+  skos:scopeNote "'사회과학' 가운데 교통학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3313> ;
   skos:prefLabel "교통학"@ko , "Transportation studies"@en .
 
@@ -752,6 +848,7 @@ subject:anthropology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:social-sciences ;
   skos:notation "3314" ;
+  skos:scopeNote "'사회과학' 가운데 인류학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3314> ;
   skos:prefLabel "인류학"@ko , "Anthropology"@en .
 
@@ -760,6 +857,7 @@ subject:communication-studies a skos:Concept ;
   skos:broader subject:social-sciences ;
   skos:notation "3315" ;
   skos:altLabel "언론정보학"@ko , "media studies"@en ;
+  skos:scopeNote "'사회과학' 가운데 커뮤니케이션학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3315> ;
   skos:prefLabel "커뮤니케이션학"@ko , "Communication studies"@en .
 
@@ -767,6 +865,7 @@ subject:cultural-studies a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:social-sciences ;
   skos:notation "3316" ;
+  skos:scopeNote "'사회과학' 가운데 문화연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3316> ;
   skos:prefLabel "문화연구"@ko , "Cultural studies"@en .
 
@@ -774,6 +873,7 @@ subject:demography a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:social-sciences ;
   skos:notation "3317" ;
+  skos:scopeNote "'사회과학' 가운데 인구학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3317> ;
   skos:prefLabel "인구학"@ko , "Demography"@en .
 
@@ -782,6 +882,7 @@ subject:gender-studies a skos:Concept ;
   skos:broader subject:social-sciences ;
   skos:notation "3318" ;
   skos:altLabel "여성학"@ko ;
+  skos:scopeNote "'사회과학' 가운데 젠더 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3318> ;
   skos:prefLabel "젠더 연구"@ko , "Gender studies"@en .
 
@@ -789,6 +890,7 @@ subject:life-span-and-life-course-studies a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:social-sciences ;
   skos:notation "3319" ;
+  skos:scopeNote "'사회과학' 가운데 생애주기 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3319> ;
   skos:prefLabel "생애주기 연구"@ko , "Life-span and life-course studies"@en .
 
@@ -797,6 +899,7 @@ subject:political-science-and-international-relations a skos:Concept ;
   skos:broader subject:social-sciences ;
   skos:notation "3320" ;
   skos:altLabel "정치학"@ko , "국제관계학"@ko , "political science"@en , "international relations"@en ;
+  skos:scopeNote "'사회과학' 가운데 정치학·국제관계학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3320> ;
   skos:prefLabel "정치학·국제관계학"@ko , "Political science and international relations"@en .
 
@@ -804,6 +907,7 @@ subject:public-administration-studies a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:social-sciences ;
   skos:notation "3321" ;
+  skos:scopeNote "'사회과학' 가운데 행정학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3321> ;
   skos:prefLabel "행정학"@ko , "Public administration studies"@en .
 
@@ -811,6 +915,7 @@ subject:urban-studies a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:social-sciences ;
   skos:notation "3322" ;
+  skos:scopeNote "'사회과학' 가운데 도시학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3322> ;
   skos:prefLabel "도시학"@ko , "Urban studies"@en .
 
@@ -820,6 +925,7 @@ subject:physical-sciences a skos:Concept ;
   skos:narrower subject:chemical-engineering , subject:chemistry , subject:computer-science , subject:earth-and-planetary-sciences , subject:energy-science , subject:engineering , subject:environmental-science , subject:materials-science , subject:mathematics , subject:physics-and-astronomy ;
   skos:notation "3" ;
   skos:altLabel "이공계 분야"@ko ;
+  skos:scopeNote "자연과학·공학 분야 전반을 다루는 자료"@ko ;
   skos:exactMatch <https://openalex.org/domains/3> ;
   skos:prefLabel "자연과학·공학 분야"@ko , "Physical sciences"@en .
 
@@ -828,6 +934,7 @@ subject:chemical-engineering a skos:Concept ;
   skos:broader subject:physical-sciences ;
   skos:narrower subject:bioengineering , subject:catalysis , subject:chemical-health-and-safety , subject:filtration-and-separation , subject:fluid-flow-and-transfer-processes , subject:process-chemistry-and-technology ;
   skos:notation "15" ;
+  skos:scopeNote "'자연과학·공학 분야' 가운데 화학공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/15> ;
   skos:prefLabel "화학공학"@ko , "Chemical engineering"@en .
 
@@ -835,6 +942,7 @@ subject:bioengineering a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:chemical-engineering ;
   skos:notation "1502" ;
+  skos:scopeNote "'화학공학' 가운데 생물공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1502> ;
   skos:prefLabel "생물공학"@ko , "Bioengineering"@en .
 
@@ -842,6 +950,7 @@ subject:catalysis a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:chemical-engineering ;
   skos:notation "1503" ;
+  skos:scopeNote "'화학공학' 가운데 촉매 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1503> ;
   skos:prefLabel "촉매"@ko , "Catalysis"@en .
 
@@ -849,6 +958,7 @@ subject:chemical-health-and-safety a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:chemical-engineering ;
   skos:notation "1504" ;
+  skos:scopeNote "'화학공학' 가운데 화학 안전 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1504> ;
   skos:prefLabel "화학 안전"@ko , "Chemical health and safety"@en .
 
@@ -857,6 +967,7 @@ subject:filtration-and-separation a skos:Concept ;
   skos:broader subject:chemical-engineering ;
   skos:notation "1506" ;
   skos:altLabel "분리공정"@ko ;
+  skos:scopeNote "'화학공학' 가운데 여과·분리 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1506> ;
   skos:prefLabel "여과·분리"@ko , "Filtration and separation"@en .
 
@@ -865,6 +976,7 @@ subject:fluid-flow-and-transfer-processes a skos:Concept ;
   skos:broader subject:chemical-engineering ;
   skos:notation "1507" ;
   skos:altLabel "이동현상"@ko ;
+  skos:scopeNote "'화학공학' 가운데 유체 이동 공정 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1507> ;
   skos:prefLabel "유체 이동 공정"@ko , "Fluid flow and transfer processes"@en .
 
@@ -872,6 +984,7 @@ subject:process-chemistry-and-technology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:chemical-engineering ;
   skos:notation "1508" ;
+  skos:scopeNote "'화학공학' 가운데 공정화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1508> ;
   skos:prefLabel "공정화학"@ko , "Process chemistry and technology"@en .
 
@@ -880,6 +993,7 @@ subject:chemistry a skos:Concept ;
   skos:broader subject:physical-sciences ;
   skos:narrower subject:analytical-chemistry , subject:electrochemistry , subject:inorganic-chemistry , subject:organic-chemistry , subject:physical-and-theoretical-chemistry , subject:spectroscopy ;
   skos:notation "16" ;
+  skos:scopeNote "'자연과학·공학 분야' 가운데 화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/16> ;
   skos:prefLabel "화학"@ko , "Chemistry"@en .
 
@@ -887,6 +1001,7 @@ subject:analytical-chemistry a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:chemistry ;
   skos:notation "1602" ;
+  skos:scopeNote "'화학' 가운데 분석화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1602> ;
   skos:prefLabel "분석화학"@ko , "Analytical chemistry"@en .
 
@@ -894,6 +1009,7 @@ subject:electrochemistry a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:chemistry ;
   skos:notation "1603" ;
+  skos:scopeNote "'화학' 가운데 전기화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1603> ;
   skos:prefLabel "전기화학"@ko , "Electrochemistry"@en .
 
@@ -901,6 +1017,7 @@ subject:inorganic-chemistry a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:chemistry ;
   skos:notation "1604" ;
+  skos:scopeNote "'화학' 가운데 무기화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1604> ;
   skos:prefLabel "무기화학"@ko , "Inorganic chemistry"@en .
 
@@ -908,6 +1025,7 @@ subject:organic-chemistry a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:chemistry ;
   skos:notation "1605" ;
+  skos:scopeNote "'화학' 가운데 유기화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1605> ;
   skos:prefLabel "유기화학"@ko , "Organic chemistry"@en .
 
@@ -916,6 +1034,7 @@ subject:physical-and-theoretical-chemistry a skos:Concept ;
   skos:broader subject:chemistry ;
   skos:notation "1606" ;
   skos:altLabel "physical chemistry"@en ;
+  skos:scopeNote "'화학' 가운데 물리화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1606> ;
   skos:prefLabel "물리화학"@ko , "Physical and theoretical chemistry"@en .
 
@@ -923,6 +1042,7 @@ subject:spectroscopy a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:chemistry ;
   skos:notation "1607" ;
+  skos:scopeNote "'화학' 가운데 분광학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1607> ;
   skos:prefLabel "분광학"@ko , "Spectroscopy"@en .
 
@@ -940,6 +1060,7 @@ subject:artificial-intelligence-discipline a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:computer-science ;
   skos:notation "1702" ;
+  skos:scopeNote "'컴퓨터과학' 가운데 인공지능학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1702> ;
   skos:prefLabel "인공지능학"@ko , "Artificial intelligence (discipline)"@en .
 
@@ -947,6 +1068,7 @@ subject:computational-theory-and-mathematics a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:computer-science ;
   skos:notation "1703" ;
+  skos:scopeNote "'컴퓨터과학' 가운데 계산이론·계산수학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1703> ;
   skos:prefLabel "계산이론·계산수학"@ko , "Computational theory and mathematics"@en .
 
@@ -954,6 +1076,7 @@ subject:computer-graphics-and-computer-aided-design a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:computer-science ;
   skos:notation "1704" ;
+  skos:scopeNote "'컴퓨터과학' 가운데 컴퓨터 그래픽스·CAD 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1704> ;
   skos:prefLabel "컴퓨터 그래픽스·CAD 연구"@ko , "Computer graphics and computer-aided design"@en .
 
@@ -961,6 +1084,7 @@ subject:computer-networks-and-communications a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:computer-science ;
   skos:notation "1705" ;
+  skos:scopeNote "'컴퓨터과학' 가운데 컴퓨터 네트워크·통신 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1705> ;
   skos:prefLabel "컴퓨터 네트워크·통신 연구"@ko , "Computer networks and communications"@en .
 
@@ -968,6 +1092,7 @@ subject:computer-science-applications a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:computer-science ;
   skos:notation "1706" ;
+  skos:scopeNote "'컴퓨터과학' 가운데 컴퓨터 응용 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1706> ;
   skos:prefLabel "컴퓨터 응용 연구"@ko , "Computer science applications"@en .
 
@@ -975,6 +1100,7 @@ subject:computer-vision-and-pattern-recognition a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:computer-science ;
   skos:notation "1707" ;
+  skos:scopeNote "'컴퓨터과학' 가운데 컴퓨터 비전·패턴 인식 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1707> ;
   skos:prefLabel "컴퓨터 비전·패턴 인식 연구"@ko , "Computer vision and pattern recognition"@en .
 
@@ -982,6 +1108,7 @@ subject:hardware-and-architecture a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:computer-science ;
   skos:notation "1708" ;
+  skos:scopeNote "'컴퓨터과학' 가운데 하드웨어·컴퓨터 구조 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1708> ;
   skos:prefLabel "하드웨어·컴퓨터 구조 연구"@ko , "Hardware and architecture"@en .
 
@@ -989,6 +1116,7 @@ subject:human-computer-interaction-discipline a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:computer-science ;
   skos:notation "1709" ;
+  skos:scopeNote "'컴퓨터과학' 가운데 인간-컴퓨터 상호작용 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1709> ;
   skos:prefLabel "인간-컴퓨터 상호작용 연구"@ko , "Human-computer interaction (discipline)"@en .
 
@@ -996,6 +1124,7 @@ subject:information-systems-discipline a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:computer-science ;
   skos:notation "1710" ;
+  skos:scopeNote "'컴퓨터과학' 가운데 정보시스템학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1710> ;
   skos:prefLabel "정보시스템학"@ko , "Information systems (discipline)"@en .
 
@@ -1003,6 +1132,7 @@ subject:signal-processing a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:computer-science ;
   skos:notation "1711" ;
+  skos:scopeNote "'컴퓨터과학' 가운데 신호처리 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1711> ;
   skos:prefLabel "신호처리"@ko , "Signal processing"@en .
 
@@ -1010,6 +1140,7 @@ subject:software-discipline a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:computer-science ;
   skos:notation "1712" ;
+  skos:scopeNote "'컴퓨터과학' 가운데 소프트웨어학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1712> ;
   skos:prefLabel "소프트웨어학"@ko , "Software (discipline)"@en .
 
@@ -1019,6 +1150,7 @@ subject:earth-and-planetary-sciences a skos:Concept ;
   skos:narrower subject:atmospheric-science , subject:earth-surface-processes , subject:geochemistry-and-petrology , subject:geology , subject:geophysics , subject:oceanography , subject:paleontology , subject:space-and-planetary-science ;
   skos:notation "19" ;
   skos:altLabel "지구과학"@ko , "earth science"@en ;
+  skos:scopeNote "'자연과학·공학 분야' 가운데 지구·행성과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/19> ;
   skos:prefLabel "지구·행성과학"@ko , "Earth and planetary sciences"@en .
 
@@ -1027,6 +1159,7 @@ subject:atmospheric-science a skos:Concept ;
   skos:broader subject:earth-and-planetary-sciences ;
   skos:notation "1902" ;
   skos:altLabel "기상학"@ko , "meteorology"@en ;
+  skos:scopeNote "'지구·행성과학' 가운데 대기과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1902> ;
   skos:prefLabel "대기과학"@ko , "Atmospheric science"@en .
 
@@ -1035,6 +1168,7 @@ subject:earth-surface-processes a skos:Concept ;
   skos:broader subject:earth-and-planetary-sciences ;
   skos:notation "1904" ;
   skos:altLabel "지형학"@ko , "geomorphology"@en ;
+  skos:scopeNote "'지구·행성과학' 가운데 지표 과정 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1904> ;
   skos:prefLabel "지표 과정"@ko , "Earth-surface processes"@en .
 
@@ -1043,6 +1177,7 @@ subject:geochemistry-and-petrology a skos:Concept ;
   skos:broader subject:earth-and-planetary-sciences ;
   skos:notation "1906" ;
   skos:altLabel "지구화학"@ko , "geochemistry"@en ;
+  skos:scopeNote "'지구·행성과학' 가운데 지구화학·암석학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1906> ;
   skos:prefLabel "지구화학·암석학"@ko , "Geochemistry and petrology"@en .
 
@@ -1050,6 +1185,7 @@ subject:geology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:earth-and-planetary-sciences ;
   skos:notation "1907" ;
+  skos:scopeNote "'지구·행성과학' 가운데 지질학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1907> ;
   skos:prefLabel "지질학"@ko , "Geology"@en .
 
@@ -1057,6 +1193,7 @@ subject:geophysics a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:earth-and-planetary-sciences ;
   skos:notation "1908" ;
+  skos:scopeNote "'지구·행성과학' 가운데 지구물리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1908> ;
   skos:prefLabel "지구물리학"@ko , "Geophysics"@en .
 
@@ -1064,6 +1201,7 @@ subject:oceanography a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:earth-and-planetary-sciences ;
   skos:notation "1910" ;
+  skos:scopeNote "'지구·행성과학' 가운데 해양학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1910> ;
   skos:prefLabel "해양학"@ko , "Oceanography"@en .
 
@@ -1071,6 +1209,7 @@ subject:paleontology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:earth-and-planetary-sciences ;
   skos:notation "1911" ;
+  skos:scopeNote "'지구·행성과학' 가운데 고생물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1911> ;
   skos:prefLabel "고생물학"@ko , "Paleontology"@en .
 
@@ -1079,6 +1218,7 @@ subject:space-and-planetary-science a skos:Concept ;
   skos:broader subject:earth-and-planetary-sciences ;
   skos:notation "1912" ;
   skos:altLabel "행성과학"@ko , "planetary science"@en ;
+  skos:scopeNote "'지구·행성과학' 가운데 우주·행성과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/1912> ;
   skos:prefLabel "우주·행성과학"@ko , "Space and planetary science"@en .
 
@@ -1087,6 +1227,7 @@ subject:energy-science a skos:Concept ;
   skos:broader subject:physical-sciences ;
   skos:narrower subject:energy-engineering-and-power-technology , subject:fuel-technology , subject:nuclear-energy-and-engineering , subject:renewable-energy-sustainability-and-the-environment ;
   skos:notation "21" ;
+  skos:scopeNote "'자연과학·공학 분야' 가운데 에너지 과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/21> ;
   skos:prefLabel "에너지 과학"@ko , "Energy science"@en .
 
@@ -1095,6 +1236,7 @@ subject:energy-engineering-and-power-technology a skos:Concept ;
   skos:broader subject:energy-science ;
   skos:notation "2102" ;
   skos:altLabel "전력공학"@ko , "power engineering"@en ;
+  skos:scopeNote "'에너지 과학' 가운데 에너지·전력공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2102> ;
   skos:prefLabel "에너지·전력공학"@ko , "Energy engineering and power technology"@en .
 
@@ -1102,6 +1244,7 @@ subject:fuel-technology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:energy-science ;
   skos:notation "2103" ;
+  skos:scopeNote "'에너지 과학' 가운데 연료 기술 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2103> ;
   skos:prefLabel "연료 기술"@ko , "Fuel technology"@en .
 
@@ -1110,6 +1253,7 @@ subject:nuclear-energy-and-engineering a skos:Concept ;
   skos:broader subject:energy-science ;
   skos:notation "2104" ;
   skos:altLabel "nuclear engineering"@en ;
+  skos:scopeNote "'에너지 과학' 가운데 원자력공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2104> ;
   skos:prefLabel "원자력공학"@ko , "Nuclear energy and engineering"@en .
 
@@ -1118,6 +1262,7 @@ subject:renewable-energy-sustainability-and-the-environment a skos:Concept ;
   skos:broader subject:energy-science ;
   skos:notation "2105" ;
   skos:altLabel "재생에너지"@ko , "신재생에너지"@ko , "renewable energy"@en ;
+  skos:scopeNote "'에너지 과학' 가운데 재생에너지·지속가능성 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2105> ;
   skos:prefLabel "재생에너지·지속가능성"@ko , "Renewable energy, sustainability and the environment"@en .
 
@@ -1126,6 +1271,7 @@ subject:engineering a skos:Concept ;
   skos:broader subject:physical-sciences ;
   skos:narrower subject:aerospace-engineering , subject:automotive-engineering , subject:biomedical-engineering , subject:civil-and-structural-engineering , subject:computational-mechanics , subject:control-and-systems-engineering , subject:electrical-and-electronic-engineering , subject:industrial-and-manufacturing-engineering , subject:mechanical-engineering , subject:mechanics-of-materials , subject:ocean-engineering , subject:safety-risk-reliability-and-quality , subject:media-technology , subject:building-and-construction , subject:architecture ;
   skos:notation "22" ;
+  skos:scopeNote "'자연과학·공학 분야' 가운데 공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/22> ;
   skos:prefLabel "공학"@ko , "Engineering"@en .
 
@@ -1133,6 +1279,7 @@ subject:aerospace-engineering a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:engineering ;
   skos:notation "2202" ;
+  skos:scopeNote "'공학' 가운데 항공우주공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2202> ;
   skos:prefLabel "항공우주공학"@ko , "Aerospace engineering"@en .
 
@@ -1140,6 +1287,7 @@ subject:automotive-engineering a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:engineering ;
   skos:notation "2203" ;
+  skos:scopeNote "'공학' 가운데 자동차공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2203> ;
   skos:prefLabel "자동차공학"@ko , "Automotive engineering"@en .
 
@@ -1148,6 +1296,7 @@ subject:biomedical-engineering a skos:Concept ;
   skos:broader subject:engineering ;
   skos:notation "2204" ;
   skos:altLabel "생체의공학"@ko ;
+  skos:scopeNote "'공학' 가운데 의공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2204> ;
   skos:prefLabel "의공학"@ko , "Biomedical engineering"@en .
 
@@ -1156,6 +1305,7 @@ subject:civil-and-structural-engineering a skos:Concept ;
   skos:broader subject:engineering ;
   skos:notation "2205" ;
   skos:altLabel "토목공학"@ko ;
+  skos:scopeNote "'공학' 가운데 토목·구조공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2205> ;
   skos:prefLabel "토목·구조공학"@ko , "Civil and structural engineering"@en .
 
@@ -1163,6 +1313,7 @@ subject:computational-mechanics a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:engineering ;
   skos:notation "2206" ;
+  skos:scopeNote "'공학' 가운데 전산역학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2206> ;
   skos:prefLabel "전산역학"@ko , "Computational mechanics"@en .
 
@@ -1171,6 +1322,7 @@ subject:control-and-systems-engineering a skos:Concept ;
   skos:broader subject:engineering ;
   skos:notation "2207" ;
   skos:altLabel "제어공학"@ko , "control engineering"@en ;
+  skos:scopeNote "'공학' 가운데 제어·시스템공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2207> ;
   skos:prefLabel "제어·시스템공학"@ko , "Control and systems engineering"@en .
 
@@ -1179,6 +1331,7 @@ subject:electrical-and-electronic-engineering a skos:Concept ;
   skos:broader subject:engineering ;
   skos:notation "2208" ;
   skos:altLabel "전기공학"@ko , "전자공학"@ko , "electrical engineering"@en ;
+  skos:scopeNote "'공학' 가운데 전기·전자공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2208> ;
   skos:prefLabel "전기·전자공학"@ko , "Electrical and electronic engineering"@en .
 
@@ -1187,6 +1340,7 @@ subject:industrial-and-manufacturing-engineering a skos:Concept ;
   skos:broader subject:engineering ;
   skos:notation "2209" ;
   skos:altLabel "industrial engineering"@en ;
+  skos:scopeNote "'공학' 가운데 산업공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2209> ;
   skos:prefLabel "산업공학"@ko , "Industrial and manufacturing engineering"@en .
 
@@ -1194,6 +1348,7 @@ subject:mechanical-engineering a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:engineering ;
   skos:notation "2210" ;
+  skos:scopeNote "'공학' 가운데 기계공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2210> ;
   skos:prefLabel "기계공학"@ko , "Mechanical engineering"@en .
 
@@ -1201,6 +1356,7 @@ subject:mechanics-of-materials a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:engineering ;
   skos:notation "2211" ;
+  skos:scopeNote "'공학' 가운데 재료역학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2211> ;
   skos:prefLabel "재료역학"@ko , "Mechanics of materials"@en .
 
@@ -1208,6 +1364,7 @@ subject:ocean-engineering a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:engineering ;
   skos:notation "2212" ;
+  skos:scopeNote "'공학' 가운데 해양공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2212> ;
   skos:prefLabel "해양공학"@ko , "Ocean engineering"@en .
 
@@ -1216,6 +1373,7 @@ subject:safety-risk-reliability-and-quality a skos:Concept ;
   skos:broader subject:engineering ;
   skos:notation "2213" ;
   skos:altLabel "신뢰성공학"@ko , "reliability engineering"@en ;
+  skos:scopeNote "'공학' 가운데 안전·신뢰성공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2213> ;
   skos:prefLabel "안전·신뢰성공학"@ko , "Safety, risk, reliability and quality"@en .
 
@@ -1223,6 +1381,7 @@ subject:media-technology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:engineering ;
   skos:notation "2214" ;
+  skos:scopeNote "'공학' 가운데 미디어 기술 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2214> ;
   skos:prefLabel "미디어 기술"@ko , "Media technology"@en .
 
@@ -1230,6 +1389,7 @@ subject:building-and-construction a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:engineering ;
   skos:notation "2215" ;
+  skos:scopeNote "'공학' 가운데 건축시공 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2215> ;
   skos:prefLabel "건축시공"@ko , "Building and construction"@en .
 
@@ -1237,6 +1397,7 @@ subject:architecture a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:engineering ;
   skos:notation "2216" ;
+  skos:scopeNote "'공학' 가운데 건축학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2216> ;
   skos:prefLabel "건축학"@ko , "Architecture"@en .
 
@@ -1245,6 +1406,7 @@ subject:environmental-science a skos:Concept ;
   skos:broader subject:physical-sciences ;
   skos:narrower subject:ecological-modeling , subject:ecology , subject:environmental-chemistry , subject:environmental-engineering , subject:global-and-planetary-change , subject:health-toxicology-and-mutagenesis , subject:management-monitoring-policy-and-law , subject:nature-and-landscape-conservation , subject:pollution , subject:waste-management-and-disposal , subject:water-science-and-technology ;
   skos:notation "23" ;
+  skos:scopeNote "'자연과학·공학 분야' 가운데 환경과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/23> ;
   skos:prefLabel "환경과학"@ko , "Environmental science"@en .
 
@@ -1252,6 +1414,7 @@ subject:ecological-modeling a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:environmental-science ;
   skos:notation "2302" ;
+  skos:scopeNote "'환경과학' 가운데 생태 모델링 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2302> ;
   skos:prefLabel "생태 모델링"@ko , "Ecological modeling"@en .
 
@@ -1259,6 +1422,7 @@ subject:ecology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:environmental-science ;
   skos:notation "2303" ;
+  skos:scopeNote "'환경과학' 가운데 생태학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2303> ;
   skos:prefLabel "생태학"@ko , "Ecology"@en .
 
@@ -1266,6 +1430,7 @@ subject:environmental-chemistry a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:environmental-science ;
   skos:notation "2304" ;
+  skos:scopeNote "'환경과학' 가운데 환경화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2304> ;
   skos:prefLabel "환경화학"@ko , "Environmental chemistry"@en .
 
@@ -1273,6 +1438,7 @@ subject:environmental-engineering a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:environmental-science ;
   skos:notation "2305" ;
+  skos:scopeNote "'환경과학' 가운데 환경공학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2305> ;
   skos:prefLabel "환경공학"@ko , "Environmental engineering"@en .
 
@@ -1281,6 +1447,7 @@ subject:global-and-planetary-change a skos:Concept ;
   skos:broader subject:environmental-science ;
   skos:notation "2306" ;
   skos:altLabel "기후변화"@ko , "climate change"@en ;
+  skos:scopeNote "'환경과학' 가운데 지구 환경 변화 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2306> ;
   skos:prefLabel "지구 환경 변화"@ko , "Global and planetary change"@en .
 
@@ -1289,6 +1456,7 @@ subject:health-toxicology-and-mutagenesis a skos:Concept ;
   skos:broader subject:environmental-science ;
   skos:notation "2307" ;
   skos:altLabel "환경독성학"@ko ;
+  skos:scopeNote "'환경과학' 가운데 환경보건·환경독성 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2307> ;
   skos:prefLabel "환경보건·환경독성"@ko , "Health, toxicology and mutagenesis"@en .
 
@@ -1297,6 +1465,7 @@ subject:management-monitoring-policy-and-law a skos:Concept ;
   skos:broader subject:environmental-science ;
   skos:notation "2308" ;
   skos:altLabel "환경정책"@ko , "environmental policy"@en ;
+  skos:scopeNote "'환경과학' 가운데 환경정책·환경법 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2308> ;
   skos:prefLabel "환경정책·환경법"@ko , "Management, monitoring, policy and law"@en .
 
@@ -1305,6 +1474,7 @@ subject:nature-and-landscape-conservation a skos:Concept ;
   skos:broader subject:environmental-science ;
   skos:notation "2309" ;
   skos:altLabel "경관 보전"@ko ;
+  skos:scopeNote "'환경과학' 가운데 자연 보전 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2309> ;
   skos:prefLabel "자연 보전"@ko , "Nature and landscape conservation"@en .
 
@@ -1312,6 +1482,7 @@ subject:pollution a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:environmental-science ;
   skos:notation "2310" ;
+  skos:scopeNote "'환경과학' 가운데 환경오염 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2310> ;
   skos:prefLabel "환경오염"@ko , "Pollution"@en .
 
@@ -1320,6 +1491,7 @@ subject:waste-management-and-disposal a skos:Concept ;
   skos:broader subject:environmental-science ;
   skos:notation "2311" ;
   skos:altLabel "waste management"@en ;
+  skos:scopeNote "'환경과학' 가운데 폐기물 관리 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2311> ;
   skos:prefLabel "폐기물 관리"@ko , "Waste management and disposal"@en .
 
@@ -1328,6 +1500,7 @@ subject:water-science-and-technology a skos:Concept ;
   skos:broader subject:environmental-science ;
   skos:notation "2312" ;
   skos:altLabel "수자원"@ko ;
+  skos:scopeNote "'환경과학' 가운데 수자원 과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2312> ;
   skos:prefLabel "수자원 과학"@ko , "Water science and technology"@en .
 
@@ -1337,6 +1510,7 @@ subject:materials-science a skos:Concept ;
   skos:narrower subject:biomaterials , subject:ceramics-and-composites , subject:electronic-optical-and-magnetic-materials , subject:materials-chemistry , subject:metals-and-alloys , subject:polymers-and-plastics , subject:surfaces-coatings-and-films ;
   skos:notation "25" ;
   skos:altLabel "신소재공학"@ko ;
+  skos:scopeNote "'자연과학·공학 분야' 가운데 재료과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/25> ;
   skos:prefLabel "재료과학"@ko , "Materials science"@en .
 
@@ -1344,6 +1518,7 @@ subject:biomaterials a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:materials-science ;
   skos:notation "2502" ;
+  skos:scopeNote "'재료과학' 가운데 생체재료 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2502> ;
   skos:prefLabel "생체재료"@ko , "Biomaterials"@en .
 
@@ -1352,6 +1527,7 @@ subject:ceramics-and-composites a skos:Concept ;
   skos:broader subject:materials-science ;
   skos:notation "2503" ;
   skos:altLabel "복합재료"@ko , "composite materials"@en ;
+  skos:scopeNote "'재료과학' 가운데 세라믹·복합재료 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2503> ;
   skos:prefLabel "세라믹·복합재료"@ko , "Ceramics and composites"@en .
 
@@ -1359,6 +1535,7 @@ subject:electronic-optical-and-magnetic-materials a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:materials-science ;
   skos:notation "2504" ;
+  skos:scopeNote "'재료과학' 가운데 전자·광·자성 재료 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2504> ;
   skos:prefLabel "전자·광·자성 재료"@ko , "Electronic, optical and magnetic materials"@en .
 
@@ -1366,6 +1543,7 @@ subject:materials-chemistry a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:materials-science ;
   skos:notation "2505" ;
+  skos:scopeNote "'재료과학' 가운데 재료화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2505> ;
   skos:prefLabel "재료화학"@ko , "Materials chemistry"@en .
 
@@ -1374,6 +1552,7 @@ subject:metals-and-alloys a skos:Concept ;
   skos:broader subject:materials-science ;
   skos:notation "2506" ;
   skos:altLabel "금속공학"@ko , "metallurgy"@en ;
+  skos:scopeNote "'재료과학' 가운데 금속·합금 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2506> ;
   skos:prefLabel "금속·합금"@ko , "Metals and alloys"@en .
 
@@ -1382,6 +1561,7 @@ subject:polymers-and-plastics a skos:Concept ;
   skos:broader subject:materials-science ;
   skos:notation "2507" ;
   skos:altLabel "고분자공학"@ko , "polymer science"@en ;
+  skos:scopeNote "'재료과학' 가운데 고분자·플라스틱 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2507> ;
   skos:prefLabel "고분자·플라스틱"@ko , "Polymers and plastics"@en .
 
@@ -1389,6 +1569,7 @@ subject:surfaces-coatings-and-films a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:materials-science ;
   skos:notation "2508" ;
+  skos:scopeNote "'재료과학' 가운데 표면·코팅·박막 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2508> ;
   skos:prefLabel "표면·코팅·박막"@ko , "Surfaces, coatings and films"@en .
 
@@ -1397,6 +1578,7 @@ subject:mathematics a skos:Concept ;
   skos:broader subject:physical-sciences ;
   skos:narrower subject:algebra-and-number-theory , subject:applied-mathematics , subject:computational-mathematics , subject:discrete-mathematics-and-combinatorics , subject:geometry-and-topology , subject:mathematical-physics , subject:modeling-and-simulation , subject:numerical-analysis , subject:statistics-and-probability , subject:theoretical-computer-science ;
   skos:notation "26" ;
+  skos:scopeNote "'자연과학·공학 분야' 가운데 수학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/26> ;
   skos:prefLabel "수학"@ko , "Mathematics"@en .
 
@@ -1405,6 +1587,7 @@ subject:algebra-and-number-theory a skos:Concept ;
   skos:broader subject:mathematics ;
   skos:notation "2602" ;
   skos:altLabel "대수학"@ko , "정수론"@ko , "algebra"@en , "number theory"@en ;
+  skos:scopeNote "'수학' 가운데 대수학·정수론 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2602> ;
   skos:prefLabel "대수학·정수론"@ko , "Algebra and number theory"@en .
 
@@ -1412,6 +1595,7 @@ subject:applied-mathematics a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:mathematics ;
   skos:notation "2604" ;
+  skos:scopeNote "'수학' 가운데 응용수학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2604> ;
   skos:prefLabel "응용수학"@ko , "Applied mathematics"@en .
 
@@ -1419,6 +1603,7 @@ subject:computational-mathematics a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:mathematics ;
   skos:notation "2605" ;
+  skos:scopeNote "'수학' 가운데 계산수학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2605> ;
   skos:prefLabel "계산수학"@ko , "Computational mathematics"@en .
 
@@ -1427,6 +1612,7 @@ subject:discrete-mathematics-and-combinatorics a skos:Concept ;
   skos:broader subject:mathematics ;
   skos:notation "2607" ;
   skos:altLabel "이산수학"@ko , "discrete mathematics"@en ;
+  skos:scopeNote "'수학' 가운데 이산수학·조합론 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2607> ;
   skos:prefLabel "이산수학·조합론"@ko , "Discrete mathematics and combinatorics"@en .
 
@@ -1435,6 +1621,7 @@ subject:geometry-and-topology a skos:Concept ;
   skos:broader subject:mathematics ;
   skos:notation "2608" ;
   skos:altLabel "기하학"@ko , "위상수학"@ko , "geometry"@en , "topology"@en ;
+  skos:scopeNote "'수학' 가운데 기하학·위상수학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2608> ;
   skos:prefLabel "기하학·위상수학"@ko , "Geometry and topology"@en .
 
@@ -1442,6 +1629,7 @@ subject:mathematical-physics a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:mathematics ;
   skos:notation "2610" ;
+  skos:scopeNote "'수학' 가운데 수리물리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2610> ;
   skos:prefLabel "수리물리학"@ko , "Mathematical physics"@en .
 
@@ -1449,6 +1637,7 @@ subject:modeling-and-simulation a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:mathematics ;
   skos:notation "2611" ;
+  skos:scopeNote "'수학' 가운데 모델링·시뮬레이션 연구 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2611> ;
   skos:prefLabel "모델링·시뮬레이션 연구"@ko , "Modeling and simulation"@en .
 
@@ -1456,6 +1645,7 @@ subject:numerical-analysis a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:mathematics ;
   skos:notation "2612" ;
+  skos:scopeNote "'수학' 가운데 수치해석 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2612> ;
   skos:prefLabel "수치해석"@ko , "Numerical analysis"@en .
 
@@ -1464,6 +1654,7 @@ subject:statistics-and-probability a skos:Concept ;
   skos:broader subject:mathematics ;
   skos:notation "2613" ;
   skos:altLabel "통계학"@ko , "확률론"@ko , "statistics"@en ;
+  skos:scopeNote "'수학' 가운데 통계학·확률론 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2613> ;
   skos:prefLabel "통계학·확률론"@ko , "Statistics and probability"@en .
 
@@ -1471,6 +1662,7 @@ subject:theoretical-computer-science a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:mathematics ;
   skos:notation "2614" ;
+  skos:scopeNote "'수학' 가운데 이론컴퓨터과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2614> ;
   skos:prefLabel "이론컴퓨터과학"@ko , "Theoretical computer science"@en .
 
@@ -1480,6 +1672,7 @@ subject:physics-and-astronomy a skos:Concept ;
   skos:narrower subject:acoustics-and-ultrasonics , subject:astronomy-and-astrophysics , subject:condensed-matter-physics , subject:instrumentation , subject:nuclear-and-high-energy-physics , subject:atomic-and-molecular-physics-and-optics , subject:radiation , subject:statistical-and-nonlinear-physics ;
   skos:notation "31" ;
   skos:altLabel "물리학"@ko , "physics"@en ;
+  skos:scopeNote "'자연과학·공학 분야' 가운데 물리학·천문학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/31> ;
   skos:prefLabel "물리학·천문학"@ko , "Physics and astronomy"@en .
 
@@ -1488,6 +1681,7 @@ subject:acoustics-and-ultrasonics a skos:Concept ;
   skos:broader subject:physics-and-astronomy ;
   skos:notation "3102" ;
   skos:altLabel "acoustics"@en ;
+  skos:scopeNote "'물리학·천문학' 가운데 음향학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3102> ;
   skos:prefLabel "음향학"@ko , "Acoustics and ultrasonics"@en .
 
@@ -1496,6 +1690,7 @@ subject:astronomy-and-astrophysics a skos:Concept ;
   skos:broader subject:physics-and-astronomy ;
   skos:notation "3103" ;
   skos:altLabel "천문학"@ko , "천체물리학"@ko , "astronomy"@en , "astrophysics"@en ;
+  skos:scopeNote "'물리학·천문학' 가운데 천문학·천체물리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3103> ;
   skos:prefLabel "천문학·천체물리학"@ko , "Astronomy and astrophysics"@en .
 
@@ -1504,6 +1699,7 @@ subject:condensed-matter-physics a skos:Concept ;
   skos:broader subject:physics-and-astronomy ;
   skos:notation "3104" ;
   skos:altLabel "고체물리학"@ko , "solid-state physics"@en ;
+  skos:scopeNote "'물리학·천문학' 가운데 응집물질물리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3104> ;
   skos:prefLabel "응집물질물리학"@ko , "Condensed matter physics"@en .
 
@@ -1511,6 +1707,7 @@ subject:instrumentation a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:physics-and-astronomy ;
   skos:notation "3105" ;
+  skos:scopeNote "'물리학·천문학' 가운데 계측 기기 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3105> ;
   skos:prefLabel "계측 기기"@ko , "Instrumentation"@en .
 
@@ -1519,6 +1716,7 @@ subject:nuclear-and-high-energy-physics a skos:Concept ;
   skos:broader subject:physics-and-astronomy ;
   skos:notation "3106" ;
   skos:altLabel "핵물리학"@ko , "입자물리학"@ko , "particle physics"@en ;
+  skos:scopeNote "'물리학·천문학' 가운데 핵·고에너지 물리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3106> ;
   skos:prefLabel "핵·고에너지 물리학"@ko , "Nuclear and high energy physics"@en .
 
@@ -1527,6 +1725,7 @@ subject:atomic-and-molecular-physics-and-optics a skos:Concept ;
   skos:broader subject:physics-and-astronomy ;
   skos:notation "3107" ;
   skos:altLabel "광학"@ko , "optics"@en ;
+  skos:scopeNote "'물리학·천문학' 가운데 원자·분자물리학·광학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3107> ;
   skos:prefLabel "원자·분자물리학·광학"@ko , "Atomic and molecular physics, and optics"@en .
 
@@ -1534,6 +1733,7 @@ subject:radiation a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:physics-and-astronomy ;
   skos:notation "3108" ;
+  skos:scopeNote "'물리학·천문학' 가운데 방사선 과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3108> ;
   skos:prefLabel "방사선 과학"@ko , "Radiation"@en .
 
@@ -1542,6 +1742,7 @@ subject:statistical-and-nonlinear-physics a skos:Concept ;
   skos:broader subject:physics-and-astronomy ;
   skos:notation "3109" ;
   skos:altLabel "통계물리학"@ko , "statistical physics"@en ;
+  skos:scopeNote "'물리학·천문학' 가운데 통계·비선형 물리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3109> ;
   skos:prefLabel "통계·비선형 물리학"@ko , "Statistical and nonlinear physics"@en .
 
@@ -1551,6 +1752,7 @@ subject:health-sciences a skos:Concept ;
   skos:narrower subject:medicine , subject:nursing , subject:veterinary-science , subject:dentistry , subject:health-professions ;
   skos:notation "4" ;
   skos:altLabel "의약학 분야"@ko ;
+  skos:scopeNote "보건의료 분야 전반을 다루는 자료"@ko ;
   skos:exactMatch <https://openalex.org/domains/4> ;
   skos:prefLabel "보건의료 분야"@ko , "Health sciences"@en .
 
@@ -1559,6 +1761,7 @@ subject:medicine a skos:Concept ;
   skos:broader subject:health-sciences ;
   skos:narrower subject:anatomy , subject:anesthesiology-and-pain-medicine , subject:biochemistry-medical , subject:cardiology-and-cardiovascular-medicine , subject:critical-care-and-intensive-care-medicine , subject:complementary-and-alternative-medicine , subject:dermatology , subject:emergency-medicine , subject:endocrinology-diabetes-and-metabolism , subject:epidemiology , subject:family-practice , subject:gastroenterology , subject:genetics-clinical , subject:geriatrics-and-gerontology , subject:health-informatics , subject:hematology , subject:hepatology , subject:immunology-and-allergy , subject:internal-medicine , subject:infectious-diseases , subject:microbiology-medical , subject:nephrology , subject:clinical-neurology , subject:obstetrics-and-gynecology , subject:oncology , subject:ophthalmology , subject:orthopedics-and-sports-medicine , subject:otorhinolaryngology , subject:pathology-and-forensic-medicine , subject:pediatrics-perinatology-and-child-health , subject:pharmacology-medical , subject:physiology-medical , subject:psychiatry-and-mental-health , subject:public-health-environmental-and-occupational-health , subject:pulmonary-and-respiratory-medicine , subject:radiology-nuclear-medicine-and-imaging , subject:rehabilitation , subject:reproductive-medicine , subject:rheumatology , subject:surgery , subject:transplantation , subject:urology ;
   skos:notation "27" ;
+  skos:scopeNote "'보건의료 분야' 가운데 의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/27> ;
   skos:prefLabel "의학"@ko , "Medicine"@en .
 
@@ -1566,6 +1769,7 @@ subject:anatomy a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2702" ;
+  skos:scopeNote "'의학' 가운데 해부학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2702> ;
   skos:prefLabel "해부학"@ko , "Anatomy"@en .
 
@@ -1574,6 +1778,7 @@ subject:anesthesiology-and-pain-medicine a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2703" ;
   skos:altLabel "마취과학"@ko , "anesthesiology"@en ;
+  skos:scopeNote "'의학' 가운데 마취통증의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2703> ;
   skos:prefLabel "마취통증의학"@ko , "Anesthesiology and pain medicine"@en .
 
@@ -1581,6 +1786,7 @@ subject:biochemistry-medical a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2704" ;
+  skos:scopeNote "'의학' 가운데 의화학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2704> ;
   skos:prefLabel "의화학"@ko , "Biochemistry (medical)"@en .
 
@@ -1589,6 +1795,7 @@ subject:cardiology-and-cardiovascular-medicine a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2705" ;
   skos:altLabel "심장학"@ko , "순환기내과"@ko , "cardiology"@en ;
+  skos:scopeNote "'의학' 가운데 심장학·순환기학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2705> ;
   skos:prefLabel "심장학·순환기학"@ko , "Cardiology and cardiovascular medicine"@en .
 
@@ -1597,6 +1804,7 @@ subject:critical-care-and-intensive-care-medicine a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2706" ;
   skos:altLabel "intensive care medicine"@en ;
+  skos:scopeNote "'의학' 가운데 중환자의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2706> ;
   skos:prefLabel "중환자의학"@ko , "Critical care and intensive care medicine"@en .
 
@@ -1605,6 +1813,7 @@ subject:complementary-and-alternative-medicine a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2707" ;
   skos:altLabel "대체의학"@ko , "alternative medicine"@en ;
+  skos:scopeNote "'의학' 가운데 보완대체의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2707> ;
   skos:prefLabel "보완대체의학"@ko , "Complementary and alternative medicine"@en .
 
@@ -1612,6 +1821,7 @@ subject:dermatology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2708" ;
+  skos:scopeNote "'의학' 가운데 피부과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2708> ;
   skos:prefLabel "피부과학"@ko , "Dermatology"@en .
 
@@ -1619,6 +1829,7 @@ subject:emergency-medicine a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2711" ;
+  skos:scopeNote "'의학' 가운데 응급의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2711> ;
   skos:prefLabel "응급의학"@ko , "Emergency medicine"@en .
 
@@ -1627,6 +1838,7 @@ subject:endocrinology-diabetes-and-metabolism a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2712" ;
   skos:altLabel "당뇨병학"@ko , "diabetology"@en ;
+  skos:scopeNote "'의학' 가운데 내분비대사학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2712> ;
   skos:prefLabel "내분비대사학"@ko , "Endocrinology, diabetes and metabolism"@en .
 
@@ -1644,6 +1856,7 @@ subject:family-practice a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2714" ;
   skos:altLabel "family medicine"@en ;
+  skos:scopeNote "'의학' 가운데 가정의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2714> ;
   skos:prefLabel "가정의학"@ko , "Family practice"@en .
 
@@ -1652,6 +1865,7 @@ subject:gastroenterology a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2715" ;
   skos:altLabel "소화기내과"@ko ;
+  skos:scopeNote "'의학' 가운데 소화기학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2715> ;
   skos:prefLabel "소화기학"@ko , "Gastroenterology"@en .
 
@@ -1660,6 +1874,7 @@ subject:genetics-clinical a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2716" ;
   skos:altLabel "clinical genetics"@en ;
+  skos:scopeNote "'의학' 가운데 임상유전학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2716> ;
   skos:prefLabel "임상유전학"@ko , "Genetics (clinical)"@en .
 
@@ -1668,6 +1883,7 @@ subject:geriatrics-and-gerontology a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2717" ;
   skos:altLabel "노년학"@ko , "geriatrics"@en , "gerontology"@en ;
+  skos:scopeNote "'의학' 가운데 노인의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2717> ;
   skos:prefLabel "노인의학"@ko , "Geriatrics and gerontology"@en .
 
@@ -1676,6 +1892,7 @@ subject:health-informatics a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2718" ;
   skos:altLabel "medical informatics"@en ;
+  skos:scopeNote "'의학' 가운데 의료정보학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2718> ;
   skos:prefLabel "의료정보학"@ko , "Health informatics"@en .
 
@@ -1683,6 +1900,7 @@ subject:hematology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2720" ;
+  skos:scopeNote "'의학' 가운데 혈액학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2720> ;
   skos:prefLabel "혈액학"@ko , "Hematology"@en .
 
@@ -1690,6 +1908,7 @@ subject:hepatology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2721" ;
+  skos:scopeNote "'의학' 가운데 간학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2721> ;
   skos:prefLabel "간학"@ko , "Hepatology"@en .
 
@@ -1698,6 +1917,7 @@ subject:immunology-and-allergy a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2723" ;
   skos:altLabel "알레르기학"@ko ;
+  skos:scopeNote "'의학' 가운데 임상면역·알레르기학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2723> ;
   skos:prefLabel "임상면역·알레르기학"@ko , "Immunology and allergy"@en .
 
@@ -1705,6 +1925,7 @@ subject:internal-medicine a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2724" ;
+  skos:scopeNote "'의학' 가운데 내과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2724> ;
   skos:prefLabel "내과학"@ko , "Internal medicine"@en .
 
@@ -1713,6 +1934,7 @@ subject:infectious-diseases a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2725" ;
   skos:altLabel "감염내과"@ko ;
+  skos:scopeNote "'의학' 가운데 감염병학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2725> ;
   skos:prefLabel "감염병학"@ko , "Infectious diseases"@en .
 
@@ -1721,6 +1943,7 @@ subject:microbiology-medical a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2726" ;
   skos:altLabel "medical microbiology"@en ;
+  skos:scopeNote "'의학' 가운데 의학미생물학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2726> ;
   skos:prefLabel "의학미생물학"@ko , "Microbiology (medical)"@en .
 
@@ -1729,6 +1952,7 @@ subject:nephrology a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2727" ;
   skos:altLabel "신장내과"@ko ;
+  skos:scopeNote "'의학' 가운데 신장학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2727> ;
   skos:prefLabel "신장학"@ko , "Nephrology"@en .
 
@@ -1737,6 +1961,7 @@ subject:clinical-neurology a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2728" ;
   skos:altLabel "신경과"@ko ;
+  skos:scopeNote "'의학' 가운데 임상신경학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2728> ;
   skos:prefLabel "임상신경학"@ko , "Clinical neurology"@en .
 
@@ -1744,6 +1969,7 @@ subject:obstetrics-and-gynecology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2729" ;
+  skos:scopeNote "'의학' 가운데 산부인과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2729> ;
   skos:prefLabel "산부인과학"@ko , "Obstetrics and gynecology"@en .
 
@@ -1751,6 +1977,7 @@ subject:oncology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2730" ;
+  skos:scopeNote "'의학' 가운데 종양학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2730> ;
   skos:prefLabel "종양학"@ko , "Oncology"@en .
 
@@ -1758,6 +1985,7 @@ subject:ophthalmology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2731" ;
+  skos:scopeNote "'의학' 가운데 안과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2731> ;
   skos:prefLabel "안과학"@ko , "Ophthalmology"@en .
 
@@ -1766,6 +1994,7 @@ subject:orthopedics-and-sports-medicine a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2732" ;
   skos:altLabel "정형외과학"@ko , "스포츠의학"@ko , "orthopedics"@en , "sports medicine"@en ;
+  skos:scopeNote "'의학' 가운데 정형외과·스포츠의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2732> ;
   skos:prefLabel "정형외과·스포츠의학"@ko , "Orthopedics and sports medicine"@en .
 
@@ -1774,6 +2003,7 @@ subject:otorhinolaryngology a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2733" ;
   skos:altLabel "otolaryngology"@en ;
+  skos:scopeNote "'의학' 가운데 이비인후과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2733> ;
   skos:prefLabel "이비인후과학"@ko , "Otorhinolaryngology"@en .
 
@@ -1782,6 +2012,7 @@ subject:pathology-and-forensic-medicine a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2734" ;
   skos:altLabel "병리학"@ko , "법의학"@ko , "pathology"@en , "forensic medicine"@en ;
+  skos:scopeNote "'의학' 가운데 병리학·법의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2734> ;
   skos:prefLabel "병리학·법의학"@ko , "Pathology and forensic medicine"@en .
 
@@ -1790,6 +2021,7 @@ subject:pediatrics-perinatology-and-child-health a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2735" ;
   skos:altLabel "소아과학"@ko , "pediatrics"@en ;
+  skos:scopeNote "'의학' 가운데 소아청소년과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2735> ;
   skos:prefLabel "소아청소년과학"@ko , "Pediatrics, perinatology and child health"@en .
 
@@ -1798,6 +2030,7 @@ subject:pharmacology-medical a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2736" ;
   skos:altLabel "clinical pharmacology"@en ;
+  skos:scopeNote "'의학' 가운데 임상약리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2736> ;
   skos:prefLabel "임상약리학"@ko , "Pharmacology (medical)"@en .
 
@@ -1806,6 +2039,7 @@ subject:physiology-medical a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2737" ;
   skos:altLabel "medical physiology"@en ;
+  skos:scopeNote "'의학' 가운데 의학생리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2737> ;
   skos:prefLabel "의학생리학"@ko , "Physiology (medical)"@en .
 
@@ -1814,6 +2048,7 @@ subject:psychiatry-and-mental-health a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2738" ;
   skos:altLabel "정신건강"@ko , "psychiatry"@en , "mental health"@en ;
+  skos:scopeNote "'의학' 가운데 정신의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2738> ;
   skos:prefLabel "정신의학"@ko , "Psychiatry and mental health"@en .
 
@@ -1822,6 +2057,7 @@ subject:public-health-environmental-and-occupational-health a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2739" ;
   skos:altLabel "보건학"@ko , "예방의학"@ko , "public health"@en ;
+  skos:scopeNote "'의학' 가운데 공중보건학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2739> ;
   skos:prefLabel "공중보건학"@ko , "Public health, environmental and occupational health"@en .
 
@@ -1830,6 +2066,7 @@ subject:pulmonary-and-respiratory-medicine a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2740" ;
   skos:altLabel "호흡기내과"@ko , "pulmonology"@en ;
+  skos:scopeNote "'의학' 가운데 호흡기학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2740> ;
   skos:prefLabel "호흡기학"@ko , "Pulmonary and respiratory medicine"@en .
 
@@ -1838,6 +2075,7 @@ subject:radiology-nuclear-medicine-and-imaging a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2741" ;
   skos:altLabel "영상의학"@ko , "핵의학"@ko , "radiology"@en , "nuclear medicine"@en ;
+  skos:scopeNote "'의학' 가운데 영상의학·핵의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2741> ;
   skos:prefLabel "영상의학·핵의학"@ko , "Radiology, nuclear medicine and imaging"@en .
 
@@ -1846,6 +2084,7 @@ subject:rehabilitation a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2742" ;
   skos:altLabel "rehabilitation medicine"@en ;
+  skos:scopeNote "'의학' 가운데 재활의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2742> ;
   skos:prefLabel "재활의학"@ko , "Rehabilitation"@en .
 
@@ -1853,6 +2092,7 @@ subject:reproductive-medicine a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2743" ;
+  skos:scopeNote "'의학' 가운데 생식의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2743> ;
   skos:prefLabel "생식의학"@ko , "Reproductive medicine"@en .
 
@@ -1860,6 +2100,7 @@ subject:rheumatology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2745" ;
+  skos:scopeNote "'의학' 가운데 류마티스학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2745> ;
   skos:prefLabel "류마티스학"@ko , "Rheumatology"@en .
 
@@ -1867,6 +2108,7 @@ subject:surgery a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2746" ;
+  skos:scopeNote "'의학' 가운데 외과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2746> ;
   skos:prefLabel "외과학"@ko , "Surgery"@en .
 
@@ -1874,6 +2116,7 @@ subject:transplantation a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:medicine ;
   skos:notation "2747" ;
+  skos:scopeNote "'의학' 가운데 이식의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2747> ;
   skos:prefLabel "이식의학"@ko , "Transplantation"@en .
 
@@ -1882,6 +2125,7 @@ subject:urology a skos:Concept ;
   skos:broader subject:medicine ;
   skos:notation "2748" ;
   skos:altLabel "비뇨기과학"@ko ;
+  skos:scopeNote "'의학' 가운데 비뇨의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2748> ;
   skos:prefLabel "비뇨의학"@ko , "Urology"@en .
 
@@ -1890,6 +2134,7 @@ subject:nursing a skos:Concept ;
   skos:broader subject:health-sciences ;
   skos:narrower subject:issues-ethics-and-legal-aspects , subject:leadership-and-management , subject:nutrition-and-dietetics , subject:research-and-theory ;
   skos:notation "29" ;
+  skos:scopeNote "'보건의료 분야' 가운데 간호학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/29> ;
   skos:prefLabel "간호학"@ko , "Nursing"@en .
 
@@ -1898,6 +2143,7 @@ subject:issues-ethics-and-legal-aspects a skos:Concept ;
   skos:broader subject:nursing ;
   skos:notation "2910" ;
   skos:altLabel "nursing ethics"@en ;
+  skos:scopeNote "'간호학' 가운데 간호윤리·간호법 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2910> ;
   skos:prefLabel "간호윤리·간호법"@ko , "Issues, ethics and legal aspects"@en .
 
@@ -1906,6 +2152,7 @@ subject:leadership-and-management a skos:Concept ;
   skos:broader subject:nursing ;
   skos:notation "2911" ;
   skos:altLabel "nursing management"@en ;
+  skos:scopeNote "'간호학' 가운데 간호관리학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2911> ;
   skos:prefLabel "간호관리학"@ko , "Leadership and management"@en .
 
@@ -1914,6 +2161,7 @@ subject:nutrition-and-dietetics a skos:Concept ;
   skos:broader subject:nursing ;
   skos:notation "2916" ;
   skos:altLabel "dietetics"@en ;
+  skos:scopeNote "'간호학' 가운데 영양학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2916> ;
   skos:prefLabel "영양학"@ko , "Nutrition and dietetics"@en .
 
@@ -1922,6 +2170,7 @@ subject:research-and-theory a skos:Concept ;
   skos:broader subject:nursing ;
   skos:notation "2922" ;
   skos:altLabel "nursing theory"@en ;
+  skos:scopeNote "'간호학' 가운데 간호연구·간호이론 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/2922> ;
   skos:prefLabel "간호연구·간호이론"@ko , "Research and theory"@en .
 
@@ -1931,6 +2180,7 @@ subject:veterinary-science a skos:Concept ;
   skos:narrower subject:equine-medicine , subject:small-animal-medicine ;
   skos:notation "34" ;
   skos:altLabel "veterinary medicine"@en ;
+  skos:scopeNote "'보건의료 분야' 가운데 수의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/34> ;
   skos:prefLabel "수의학"@ko , "Veterinary science"@en .
 
@@ -1938,6 +2188,7 @@ subject:equine-medicine a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:veterinary-science ;
   skos:notation "3402" ;
+  skos:scopeNote "'수의학' 가운데 말 의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3402> ;
   skos:prefLabel "말 의학"@ko , "Equine medicine"@en .
 
@@ -1946,6 +2197,7 @@ subject:small-animal-medicine a skos:Concept ;
   skos:broader subject:veterinary-science ;
   skos:notation "3404" ;
   skos:altLabel "반려동물 의학"@ko ;
+  skos:scopeNote "'수의학' 가운데 소동물 의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3404> ;
   skos:prefLabel "소동물 의학"@ko , "Small animal medicine"@en .
 
@@ -1955,6 +2207,7 @@ subject:dentistry a skos:Concept ;
   skos:narrower subject:oral-surgery , subject:orthodontics , subject:periodontics ;
   skos:notation "35" ;
   skos:altLabel "치과학"@ko ;
+  skos:scopeNote "'보건의료 분야' 가운데 치의학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/35> ;
   skos:prefLabel "치의학"@ko , "Dentistry"@en .
 
@@ -1962,6 +2215,7 @@ subject:oral-surgery a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:dentistry ;
   skos:notation "3504" ;
+  skos:scopeNote "'치의학' 가운데 구강외과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3504> ;
   skos:prefLabel "구강외과학"@ko , "Oral surgery"@en .
 
@@ -1969,6 +2223,7 @@ subject:orthodontics a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:dentistry ;
   skos:notation "3505" ;
+  skos:scopeNote "'치의학' 가운데 치과교정학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3505> ;
   skos:prefLabel "치과교정학"@ko , "Orthodontics"@en .
 
@@ -1976,6 +2231,7 @@ subject:periodontics a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:dentistry ;
   skos:notation "3506" ;
+  skos:scopeNote "'치의학' 가운데 치주과학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3506> ;
   skos:prefLabel "치주과학"@ko , "Periodontics"@en .
 
@@ -1984,6 +2240,7 @@ subject:health-professions a skos:Concept ;
   skos:broader subject:health-sciences ;
   skos:narrower subject:complementary-and-manual-therapy , subject:emergency-medical-services , subject:health-information-management , subject:medical-laboratory-technology , subject:medical-terminology , subject:occupational-therapy , subject:pharmacy , subject:physical-therapy-sports-therapy-and-rehabilitation , subject:radiological-and-ultrasound-technology , subject:speech-and-hearing ;
   skos:notation "36" ;
+  skos:scopeNote "'보건의료 분야' 가운데 보건 전문직 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/fields/36> ;
   skos:prefLabel "보건 전문직"@ko , "Health professions"@en .
 
@@ -1991,6 +2248,7 @@ subject:complementary-and-manual-therapy a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:health-professions ;
   skos:notation "3603" ;
+  skos:scopeNote "'보건 전문직' 가운데 수기요법·보완요법 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3603> ;
   skos:prefLabel "수기요법·보완요법"@ko , "Complementary and manual therapy"@en .
 
@@ -1998,6 +2256,7 @@ subject:emergency-medical-services a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:health-professions ;
   skos:notation "3604" ;
+  skos:scopeNote "'보건 전문직' 가운데 응급의료서비스 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3604> ;
   skos:prefLabel "응급의료서비스"@ko , "Emergency medical services"@en .
 
@@ -2006,6 +2265,7 @@ subject:health-information-management a skos:Concept ;
   skos:broader subject:health-professions ;
   skos:notation "3605" ;
   skos:altLabel "의무기록 관리"@ko ;
+  skos:scopeNote "'보건 전문직' 가운데 보건정보관리 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3605> ;
   skos:prefLabel "보건정보관리"@ko , "Health information management"@en .
 
@@ -2013,6 +2273,7 @@ subject:medical-laboratory-technology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:health-professions ;
   skos:notation "3607" ;
+  skos:scopeNote "'보건 전문직' 가운데 임상병리 기술 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3607> ;
   skos:prefLabel "임상병리 기술"@ko , "Medical laboratory technology"@en .
 
@@ -2020,6 +2281,7 @@ subject:medical-terminology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:health-professions ;
   skos:notation "3608" ;
+  skos:scopeNote "'보건 전문직' 가운데 의학용어 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3608> ;
   skos:prefLabel "의학용어"@ko , "Medical terminology"@en .
 
@@ -2027,6 +2289,7 @@ subject:occupational-therapy a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:health-professions ;
   skos:notation "3609" ;
+  skos:scopeNote "'보건 전문직' 가운데 작업치료 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3609> ;
   skos:prefLabel "작업치료"@ko , "Occupational therapy"@en .
 
@@ -2034,6 +2297,7 @@ subject:pharmacy a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:health-professions ;
   skos:notation "3611" ;
+  skos:scopeNote "'보건 전문직' 가운데 약학 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3611> ;
   skos:prefLabel "약학"@ko , "Pharmacy"@en .
 
@@ -2042,6 +2306,7 @@ subject:physical-therapy-sports-therapy-and-rehabilitation a skos:Concept ;
   skos:broader subject:health-professions ;
   skos:notation "3612" ;
   skos:altLabel "물리치료"@ko , "physical therapy"@en ;
+  skos:scopeNote "'보건 전문직' 가운데 물리치료·운동재활 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3612> ;
   skos:prefLabel "물리치료·운동재활"@ko , "Physical therapy, sports therapy and rehabilitation"@en .
 
@@ -2049,6 +2314,7 @@ subject:radiological-and-ultrasound-technology a skos:Concept ;
   skos:inScheme subject: ;
   skos:broader subject:health-professions ;
   skos:notation "3614" ;
+  skos:scopeNote "'보건 전문직' 가운데 방사선·초음파 기술 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3614> ;
   skos:prefLabel "방사선·초음파 기술"@ko , "Radiological and ultrasound technology"@en .
 
@@ -2057,5 +2323,6 @@ subject:speech-and-hearing a skos:Concept ;
   skos:broader subject:health-professions ;
   skos:notation "3616" ;
   skos:altLabel "언어치료"@ko , "speech therapy"@en ;
+  skos:scopeNote "'보건 전문직' 가운데 언어·청각 치료 관련 자료"@ko ;
   skos:exactMatch <https://openalex.org/subfields/3616> ;
   skos:prefLabel "언어·청각 치료"@ko , "Speech and hearing"@en .

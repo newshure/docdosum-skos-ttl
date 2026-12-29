@@ -21,7 +21,7 @@
       = | scikit-learn | w | 사이킷런
       = | XGBoost | w
       = | LightGBM | w
-    기계학습 운영 | MLOps | - | 엠엘옵스
+    기계학습 운영 | Machine learning operations | - | 엠엘옵스
       = | MLflow | -
       = | Kubeflow | w
   생성형 AI | Generative AI | cso:generative_ai | 생성형 인공지능;generative artificial intelligence
@@ -81,7 +81,7 @@
       = | Protégé | w:Protégé (software)
   추천 시스템 | Recommender systems
 데이터 기술 | Data technology | -
-  데이터베이스 기술 | Database technology | cso:database_systems
+  데이터베이스 기술 | Database technology | cso:database_systems | 데이터베이스 제품
     관계형 데이터베이스 | Relational databases | cso:relational_database_systems | RDBMS
       공개 관계형 데이터베이스 | Open-source relational databases | -
         = | PostgreSQL | w | 포스트그레스;Postgres
@@ -157,7 +157,7 @@
   데이터 거버넌스 | Data governance | - | 데이터 관리 체계
   마스터 데이터 관리 | Master data management | | MDM
   메타데이터 | Metadata
-  비즈니스 인텔리전스 | Business intelligence
+  비즈니스 인텔리전스 도구 | Business intelligence tools | cso:business_intelligence
     = | Tableau | ~w:Tableau Software | 태블로
     = | Microsoft Power BI | w | Power BI
     = | Apache Superset | w
@@ -177,27 +177,27 @@
     = | SAS | w:SAS (software)
     = | SPSS | w
 소프트웨어 공학 | Software engineering
-  프로그래밍 언어 | Programming languages | cso:programming_languages
+  프로그래밍 언어 | Programming languages | cso:programming_languages | 개발 언어
     시스템 프로그래밍 언어 | Systems programming languages | -
-      C 언어 | C programming language | w:C (programming language)
+      C 언어 | C programming language | w:C (programming language) | C
       = | C++ | w | 씨플러스플러스
       러스트 언어 | Rust programming language | w:Rust (programming language) | Rust
       Go 언어 | Go programming language | w:Go (programming language) | 고랭;Golang
       Zig 언어 | Zig programming language | w:Zig (programming language)
       어셈블리어 | Assembly language | w
     범용 응용 프로그래밍 언어 | General-purpose application languages | -
-      자바 언어 | Java programming language | w:Java (programming language)
+      자바 언어 | Java programming language | w:Java (programming language) | Java
       코틀린 언어 | Kotlin programming language | w:Kotlin (programming language) | Kotlin
       스칼라 언어 | Scala programming language | w:Scala (programming language)
       = | C# | w:C Sharp (programming language) | 씨샵;C Sharp
-      스위프트 언어 | Swift programming language | w:Swift (programming language)
+      스위프트 언어 | Swift programming language | w:Swift (programming language) | Swift
       다트 언어 | Dart programming language | w:Dart (programming language)
     스크립트 언어 | Scripting languages
       파이썬 | Python | w:Python (programming language)
       자바스크립트 언어 | JavaScript programming language | w:JavaScript
       타입스크립트 | TypeScript | w
       = | PHP | w
-      루비 언어 | Ruby programming language | w:Ruby (programming language)
+      루비 언어 | Ruby programming language | w:Ruby (programming language) | Ruby
       펄 언어 | Perl | w
       루아 언어 | Lua programming language | w:Lua (programming language)
       = | Bash | w:Bash (Unix shell) | 배시 셸
@@ -343,7 +343,7 @@
       서비스형 플랫폼 | Platform as a service | cso:platform_as_a_service_%28paas%29 | PaaS
       서비스형 소프트웨어 | Software as a service | cso:software_as_a_service | SaaS
       서버리스 컴퓨팅 | Serverless computing | -
-    공용 클라우드 | Public clouds | - | 퍼블릭 클라우드
+    공용 클라우드 | Public clouds | - | 퍼블릭 클라우드;클라우드 플랫폼
       = | Amazon Web Services | w | AWS;아마존 웹 서비스
         = | Amazon EC2 | w:Amazon Elastic Compute Cloud
         = | Amazon S3 | w
@@ -409,7 +409,7 @@
       = | ZFS | w
       = | Btrfs | w
       = | NTFS | w
-    백업·복구 | Backup and recovery | -
+    백업·복구 도구 | Backup and recovery tools | -
       = | Veeam | ~w
       = | Bacula | w
   고성능 컴퓨팅 | High performance computing | ~cso:high_performance_computing_systems | HPC;슈퍼컴퓨팅
@@ -529,7 +529,7 @@
     전송 구간 암호화 | Transport encryption | -
       = | Transport Layer Security | w | TLS
       = | OpenSSL | w
-  신원·접근 관리 | Identity and access management | - | IAM
+  신원·접근 관리 기술 | Identity and access technology | - | IAM
     접근 통제 | Access control | | 접근 제어
     다중 요소 인증 | Multi-factor authentication | - | MFA;2단계 인증
     통합 인증 | Single sign-on | - | SSO
@@ -545,8 +545,8 @@
       = | Active Directory | w | 액티브 디렉터리
       = | Keycloak | w
       = | Okta | ~w:Okta, Inc.
-  네트워크 보안 | Network security
-    방화벽 | Firewalls | cso:firewalls
+  네트워크 보안 기술 | Network security technology | cso:network_security
+    방화벽 기술 | Firewalls | cso:firewalls
     웹 방화벽 | Web application firewalls | - | WAF
     침입 탐지 | Intrusion detection | | IDS;침입 탐지 시스템
       = | Snort | w:Snort (software)
@@ -624,7 +624,7 @@
     = | Adobe Photoshop | w | 포토샵
     = | AutoCAD | w | 오토캐드
 업무용 정보시스템 | Enterprise information systems | cso:enterprise_information_system
-  전사적 자원 관리 | Enterprise resource planning | cso:enterprise_resource_planning | ERP
+  전사적 자원 관리 제품 | Enterprise resource planning products | cso:enterprise_resource_planning | ERP
     = | SAP S/4HANA | w
     = | Odoo | w
   고객 관계 관리 시스템 | CRM systems | -
@@ -650,7 +650,7 @@
     = | Google Workspace | w
   업무 처리 관리 | Business process management | cso:business_process_management | BPM
     로봇 프로세스 자동화 | Robotic process automation | - | RPA
-  제품 수명 주기 관리 | Product lifecycle management | - | PLM
+  제품 수명 주기 관리 | Product lifecycle management technology | - | PLM
   제조 실행 시스템 | Manufacturing execution systems | - | MES
   지리정보시스템 | Geographic information systems | cso:geographic_information_system | GIS
     = | QGIS | w

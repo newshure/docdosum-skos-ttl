@@ -107,7 +107,7 @@
     브라우저 자동화 | Browser automation | oss:function/browser-automation
   보안 기능 | Security function
     사용자 인증 | Authentication | oss:function/authentication
-    암호화 | Encryption | oss:function/encryption
+    데이터 암호화 | Encryption | oss:function/encryption
     암호학적 해시 | Cryptographic hashing | oss:function/cryptographic-hashing | 해싱
     메시지 인증 | Message authentication | oss:function/message-authentication
     키 관리 | Key management | oss:function/key-management

@@ -70,13 +70,13 @@
   연구 노트 | Laboratory notebook | coar:H41Y-FW7B | 실험 노트;lab notebook | 연구의 과정과 결과를 날짜별로 적은 기록
 시각 자료 | Visual resource | coar:c_c513 ~dcmi:Image | 이미지 자료 | 보는 것이 중심인 자료
   정지 영상 자료 | Still image | coar:c_ecc8 dcmi:StillImage | | 사진·그림처럼 움직이지 않는 자료
-  동영상 자료 | Moving image | coar:c_8a7e dcmi:MovingImage | 영상 자료 | 움직이는 장면을 담은 자료
+  동영상·영화 자료 | Moving image | coar:c_8a7e dcmi:MovingImage | 영상 자료 | 움직이는 장면을 담은 자료
     비디오 녹화물 | Video recording | coar:c_12ce | | 비디오로 찍거나 저장한 자료
 지도 자료 | Cartographic material | coar:c_12cc | 지도학 자료 | 지도·지도첩·지구본처럼 공간을 나타낸 자료
   낱장 지도 | Single map | coar:c_12cd | | 한 장으로 된 지도
 음향 자료 | Audio resource | coar:c_18cc ~dcmi:Sound | 소리 자료 | 듣는 것이 중심인 자료
   음악 작품 | Musical composition | coar:c_18cd | 악곡 | 작곡한 음악
-소프트웨어 자료 | Software resource | coar:c_5ce6 ~dcmi:Software | | 프로그램 자체를 자료로 다룰 때
+소프트웨어 저작물 | Software resource | coar:c_5ce6 ~dcmi:Software | | 프로그램 자체를 자료로 다룰 때
   연구용 소프트웨어 | Research software | coar:c_c950 | | 연구 과정에서 만들거나 쓴 소프트웨어
   프로그램 원본 코드 | Program source code | coar:QH80-2R4E | | 사람이 읽고 고칠 수 있는 프로그램 원본
 상호작용 자료 | Interactive resource | coar:c_e9a0 dcmi:InteractiveResource | 인터랙티브 자료 | 사용자가 조작해야 하는 자료

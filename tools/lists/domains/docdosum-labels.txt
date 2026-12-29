@@ -1,0 +1,464 @@
+# 독도섬 배포 체계의 이름 (소문자): doc-type system-type std-media-type std-resource-type (2026-12-29). 분야별 체계는 이 이름을 쓰지 않는다
+7z 압축
+7-zip
+aac
+aac 오디오
+accounting system
+agreement documents
+ai platform
+ai 플랫폼
+apm
+application
+application files
+audio
+avi
+avi 비디오
+backup and recovery
+benchmark test report
+bi
+binary stream
+bmp
+bmp 이미지
+bmt
+business document types
+business intelligence
+business plan
+business trip report
+certificate
+ci/cd
+cloud
+cms
+collaboration and communication
+collaboration tool
+collection
+contact center
+content management system
+contract
+correspondence and notices
+crm
+css
+csv
+cti
+customer and sales systems
+customer relationship management
+cv
+data and analytics systems
+data integration (etl)
+data protection
+data warehouse
+database management system
+dataset
+db
+dbms
+delivery note
+devops and ci/cd
+dlp
+dr
+drm
+dw
+ecm
+edms
+edr
+electronic approval
+email system
+endpoint security
+enterprise content management
+enterprise management systems
+enterprise resource planning
+ep
+erp
+etl
+event
+excel (ooxml)
+excel 통합문서(.xlsx)
+flac
+flac 오디오
+font
+form template
+gif
+gif 이미지
+groupware
+gzip
+gzip 압축
+hancom hwp
+hancom hwpx
+heic
+heic 이미지
+hr 시스템
+hrm
+html
+html 문서
+human resource management
+hwp
+hwpx
+iaas
+iam
+identity and access management
+image
+image files
+information and content management
+interactive resource
+invoice
+ips
+it infrastructure and operations
+it service management
+it system and solution types
+it 서비스관리(itsm)
+it 시스템·솔루션 종류
+it 인프라·운영
+itsm
+jd
+job description
+jpeg
+jpeg 이미지
+jpg
+json
+json 데이터
+kms
+knowledge management system
+letter
+ma
+manual
+manufacturing execution system
+markdown
+marketing automation
+md
+media types
+meeting and report documents
+memo
+memorandum of understanding
+mes
+message
+minutes
+mlops
+model
+monitoring
+mou
+moving image
+mp3
+mp3 오디오
+mp4
+mp4 비디오
+mpeg
+mpeg 비디오
+ms word (legacy)
+ms word 문서
+multipart
+nda
+network security
+non-disclosure agreement
+notice
+official letter
+ogg
+ogg 오디오
+opentype
+opentype 폰트
+paas
+pdf
+pdf 문서
+periodic report
+personnel and certificate documents
+physical object
+plain text
+plan
+planning and approval documents
+plm
+png
+png 이미지
+portal system
+power of attorney
+powerpoint (ooxml)
+powerpoint(.pptx)
+press release
+product lifecycle management
+proposal
+purchase order
+qualification certificate
+quicktime
+quicktime 비디오
+quotation
+receipt
+regulation
+report
+request for approval
+request for proposal
+requirements specification
+research report
+resource types
+résumé
+rfp
+rich text format
+rtf
+rules and reference documents
+saas
+scm
+security monitoring (siem)
+security solutions
+service
+siem
+soc
+software
+sop
+sound
+specification
+srs
+sso
+standard operating procedure
+still image
+supply chain and manufacturing systems
+supply chain management
+svg
+svg 이미지
+tar
+tar 묶음
+tax invoice
+technical documentation
+text
+text files
+tiff
+tiff 이미지
+transaction documents
+truetype
+truetype 폰트
+txt
+video
+video conferencing
+virtualization and containers
+vpn
+warehouse management system
+wav
+wav 오디오
+webm
+webm 비디오
+webp
+webp 이미지
+wms
+woff
+woff 폰트
+woff2
+woff2 폰트
+word (ooxml)
+word 문서(.docx)
+work log
+xml
+xml 데이터
+zip
+zip 압축
+가상머신
+가상화·컨테이너
+가이드
+개발·배포(devops)
+거래 문서
+거래명세서
+검토 보고서
+견적
+견적서
+결과 보고서
+결재 문서
+결재 시스템
+경력 기술서
+경영관리 시스템
+계약 문서
+계약 서류
+계약서
+계획서
+고객·영업 시스템
+고객관계관리(crm)
+고시
+공급망·생산 시스템
+공급망관리(scm)
+공문
+공문서
+공지
+공지사항
+관제
+구매 주문서
+국가자격
+규격서
+규정
+규정 · 설명 문서
+그룹메일
+그룹웨어
+글
+급여 시스템
+기간계 시스템
+기술 문서
+기안문
+기업 포털
+기획 · 결재 문서
+기획서
+기획안
+납품서
+내규
+네트워크 보안
+단말 보안
+대시보드
+대외 · 알림 문서
+대화형 자료
+데이터 보호
+데이터 통합(etl)
+데이터 파이프라인
+데이터·분석 시스템
+데이터레이크
+데이터베이스(dbms)
+데이터셋
+데이터웨어하우스
+동영상 자료
+마케팅 자동화
+마크다운
+매뉴얼
+머신러닝 플랫폼
+멀티파트
+메모
+메시지
+메일 시스템
+면허증
+명세서
+명세표
+모니터링
+모델 파일
+모음
+문서관리(ecm)
+발주서
+방화벽
+백신
+백업·복구
+벡터 이미지
+벤치마크 테스트 보고서
+보고서
+보도자료
+보안 솔루션
+보안관제(siem)
+분석 도구
+분석 보고서
+비디오 파일
+비망록
+비밀유지 서약서
+비밀유지계약서
+비즈니스 인텔리전스(bi)
+사규
+사양서
+사업계획서
+사용 설명서
+사용법
+생산관리(mes)
+서비스
+서식
+서식 있는 텍스트(rtf)
+서신
+설계서
+설명서
+성능 시험 결과
+성능 평가 보고서
+세금계산서
+소리 자료
+소프트웨어 자료
+송장
+쉼표 구분 값
+스펙
+시행문
+신청서
+실물
+안내문
+안내서
+암호화
+약정서
+양식
+양해각서
+업무 메신저
+업무 문서 종류
+업무 보고
+업무 연락
+업무 일지
+업무 절차서
+업무포털
+영상회의
+영수증
+영수증빙
+오디오 파일
+옥텟 스트림
+요건 정의서
+요구사항 명세서
+요구사항 정의서
+요청서
+월간 보고
+위임장
+응용 파일
+이력서
+이미지 자료
+이미지 파일
+이진 파일
+인보이스
+인사 · 증빙 문서
+인사관리 시스템(hrm)
+인증·접근관리(iam)
+인프라
+일반 텍스트
+일일 보고
+입찰 제안요청
+자격 인증서
+자격증
+자료 형태
+작업 일지
+재무회계 시스템
+재직증명서
+재해복구
+전사자원관리(erp)
+전자결재
+전자세금계산서
+정기 보고
+정보·콘텐츠 관리
+정보보안 시스템
+정지 이미지
+제안 요청서 응답
+제안서
+제안요청서
+제품수명주기관리(plm)
+조사 보고서
+주간 보고
+주문서
+증명서
+증서
+지식관리(kms)
+지원서
+지침
+직무 상세
+직무 설명
+직무기술서
+창고관리(wms)
+청구서
+출장 결과
+출장 보고서
+컨택센터
+콘텐츠관리(cms)
+콜센터 시스템
+클라우드
+텍스트 파일
+템플릿
+통합인증
+파일 형식(미디어 유형)
+편지
+포털 시스템
+폰트 파일
+표준 운영 절차
+품의
+품의서
+프레스 릴리스
+하이퍼바이저
+한글 문서(.hwp)
+한글 문서(.hwpx)
+행사
+헬프데스크
+협약서
+협업 도구
+협업 메신저
+협업·커뮤니케이션
+협정서
+형상관리
+홈페이지 관리
+화상회의
+확인서
+회계 시스템
+회의 · 보고 문서
+회의 결과
+회의록

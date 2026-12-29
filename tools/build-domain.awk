@@ -27,8 +27,8 @@ BEGIN{split("document-type:doctype it-technology:ittech software-function:swfn s
 FNR==1{S=FILENAME;sub(/.*\//,"",S);sub(/\.txt$/,"",S);delete ST}
 /^#/||/^[ \t]*$/{next}
 { match($0,/^ */);d=RLENGTH/2;n=split($0,c,"|");for(i=1;i<=6;i++)c[i]=trim(c[i])
-  if(S=="industry"){code=c[1];if(!(code in NE)){die("NACE 없음 "code);next};en=NE[code];if(code~/^[A-Z]$/){en=tolower(en);en=toupper(substr(en,1,1))substr(en,2);gsub(/goods - and/,"goods- and",en)}
-    id=code;gsub(/\./,"-",id);id="n"tolower(id);p=NP[code];while(p!=""&&!((S":n"tolower(gensub(/\./,"-","g",p))) in KO))p=NP[p];pid=p==""?"":"n"tolower(gensub(/\./,"-","g",p))
+  if(S=="industry"){code=c[1];if(code~/^\+/){pid="n"tolower(gensub(/\./,"-","g",substr(code,2)));if(!((S":"pid) in KO)){die("상위 없음 "code);next};add(slug(c[4]),c[2],c[4],pid,c[3],"","");next};if(!(code in NE)){die("NACE 없음 "code);next};en=NE[code];if(code~/^[A-Z]$/){en=tolower(en);en=toupper(substr(en,1,1))substr(en,2);gsub(/goods - and/,"goods- and",en)}
+    id=code;gsub(/\./,"-",id);id="n"tolower(id);p=NP[code];while(p!=""&&!((S":n"tolower(gensub(/\./,"-","g",p))) in KO))p=NP[p];pid=p==""?"":"n"tolower(gensub(/\./,"-","g",p));if(pid!=""&&tolower(EN[S":"pid])==tolower(en))en=en" (division "code")"
     add(id,c[2],en,pid,c[3],"",code);iid=code;gsub(/\./,"",iid);link(S":"id,"http://data.europa.eu/ux2/nace2.1/"iid,0);next}
   if(c[1]=="=")c[1]=c[2];if(c[1]==""||c[2]==""){die("이름 빔: "$0);next}
   id=slug(c[2]);if(d>0&&!((d-1) in ST)){die("들여쓰기 오류: "$0);next}
@@ -45,6 +45,8 @@ END{ for(s in KO)PKK[s]=1
       if(NOT[k]!="")print "  skos:notation \""NOT[k]"\" ;" >> f
       o="";n=split(AL[k],a,";");delete dup;for(i=1;i<=n;i++){t=trim(a[i]);if(t=="")continue;lt=tolower(t);if((lt in TAKEN)||length(USE[lt])>1||lt==tolower(KO[k])||lt==tolower(EN[k])||(lt in dup)){print "alias "k" "t > report;continue};dup[lt]=1;o=o (o?" , ":"") "\"" esc(t) "\"" (t~/[가-힣]/?"@ko":"@en");nal[S]++}
       if(o)print "  skos:altLabel "o" ;" >> f
+      if(NOTE[k]=="")NOTE[k]=PAR[k]==""?KO[k]" 전반을 다루는 자료":"'"KO[S":"PAR[k]]"' 가운데 "KO[k]" 관련 자료";
+      if(length(USE[tolower(EN[k])])>1)print "en-dup "k" "EN[k] > report
       if(NOTE[k])print "  skos:scopeNote \""esc(NOTE[k])"\"@ko ;" >> f
       printf "%s",MAP[k] >> f
       print "  skos:prefLabel \""esc(KO[k])"\"@ko , \""esc(EN[k])"\"@en ." >> f
