@@ -10,7 +10,7 @@
 ittech: a skos:ConceptScheme ;
   skos:prefLabel "정보기술 분류"@ko , "Information technology classification"@en ;
   dct:title "정보기술 분류"@ko , "Information technology classification"@en ;
-  dct:description "기술 분야에서 제품명까지 내려가는 체계. 기술 분야는 Computer Science Ontology 3.5(CC BY 4.0, 고쳐 씀)를, 제품은 Wikidata(CC0)를 참고했다. 상하위 구조와 한국어 이름은 새로 만들었다. 제품명은 각 소유자의 상표일 수 있다."@ko , "Technology fields down to product names. Fields refer to the Computer Science Ontology 3.5 (CC BY 4.0; modified) and products to Wikidata (CC0). The hierarchy and Korean labels are new. Product names may be trademarks of their owners."@en ;
+  dct:description "기술 분야에서 제품명까지 내려가는 체계. 회사는 제품에 이어진 연관 개념으로만 둔다. 기술 분야는 Computer Science Ontology 3.5(CC BY 4.0, 고쳐 씀)를, 제품은 Wikidata(CC0)를 참고했다. 상하위 구조와 한국어 이름은 새로 만들었다. 제품명은 각 소유자의 상표일 수 있다."@ko , "Technology fields down to product names. Companies appear only as concepts related to products. Fields refer to the Computer Science Ontology 3.5 (CC BY 4.0; modified) and products to Wikidata (CC0). The hierarchy and Korean labels are new. Product names may be trademarks of their owners."@en ;
   dct:license <http://creativecommons.org/licenses/by/4.0/> ;
   dct:created "__DATE__"^^xsd:date ;
   owl:versionInfo "__VERSION__" ;

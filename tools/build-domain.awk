@@ -7,6 +7,7 @@ function die(m){print "ERROR " m > "/dev/stderr";bad=1}
 function add(id,ko,en,par,al,note,no,  k){k=S":"id;if(k in KO){die(S": 같은 id "id);return};N[S]++;ORD[S,N[S]]=id;KO[k]=ko;EN[k]=en;PAR[k]=par;AL[k]=al;NOTE[k]=note;NOT[k]=no;KID[S":"par]=KID[S":"par] (KID[S":"par]?" , ":"") P[S]":"id
   if(tolower(ko) in PK)die("같은 한국어 이름 "ko" ("PK[tolower(ko)]" / "k")");PK[tolower(ko)]=k;USE[tolower(ko)][k]=1;USE[tolower(en)][k]=1}
 function link(k,iri,close_){MAP[k]=MAP[k] sprintf("  skos:%s <%s> ;\n",close_?"closeMatch":"exactMatch",iri);nmap[S]++; if(!close_){if((S,iri) in SEEN)die("같은 원본에 exactMatch 두 번 "iri" "k" "SEEN[S,iri]);SEEN[S,iri]=k}}
+function anc(x,y,  s){s=substr(x,1,index(x,":"));while(PAR[x]!=""){x=s PAR[x];if(x==y)return 1};return 0}
 function maps(k,m,en,  a,n,i,t,c,x){
   if(S=="it-technology"&&m==""){x=tolower(en);gsub(/ /,"_",x);if(x in CSO)m="cso:"x;else noauto=noauto "\n  " en}
   if(m~/^~?w:/){c=sub(/^~/,"",m);t=substr(m,3);if(t in WD)link(k,"http://www.wikidata.org/entity/"WD[t],c);else die("Wikidata 없음 "t);return}
@@ -32,16 +33,20 @@ FNR==1{S=FILENAME;sub(/.*\//,"",S);sub(/\.txt$/,"",S);delete ST}
     add(id,c[2],en,pid,c[3],"",code);iid=code;gsub(/\./,"",iid);link(S":"id,"http://data.europa.eu/ux2/nace2.1/"iid,0);next}
   if(c[1]=="=")c[1]=c[2];if(c[1]==""||c[2]==""){die("이름 빔: "$0);next}
   id=slug(c[2]);if(d>0&&!((d-1) in ST)){die("들여쓰기 오류: "$0);next}
-  ST[d]=id;for(i in ST)if(i+0>d)delete ST[i];add(id,c[1],c[2],d?ST[d-1]:"",c[4],c[5],"");maps(S":"id,c[3],c[2])}
+  ST[d]=id;for(i in ST)if(i+0>d)delete ST[i];add(id,c[1],c[2],d?ST[d-1]:"",c[4],c[5],"");if(c[6]!="")REL[S":"id]=c[6];maps(S":"id,c[3],c[2])}
 END{ for(s in KO)PKK[s]=1
   # 별칭: 이미 쓰는 이름·다른 개념 이름과 겹치면 뺀다 (순서와 무관)
   for(k in AL){n=split(AL[k],a,";");for(i=1;i<=n;i++){t=trim(a[i]);if(t!="")USE[tolower(t)][k]=1}}
+  # 연관(여섯째 칸): 영어 이름으로 같은 체계의 개념을 찾아 양쪽에 적는다. 조상·자손과는 이을 수 없다 (SKOS S27)
+  for(k in REL){S=substr(k,1,index(k,":")-1);n=split(REL[k],a,";");for(i=1;i<=n;i++){t=S":"slug(trim(a[i]));if(!(t in KO)){die("연관 없음 "a[i]" ("k")");continue};if(t==k||anc(k,t)||anc(t,k)){die("조상·자손과 연관 "a[i]" ("k")");continue};RL[k][t]=1;RL[t][k]=1}}
+  PROCINFO["sorted_in"]="@ind_str_asc"
   for(q=1;q<=5;q++){S=SL[q];f=outdir"/"S".ttl";p=P[S];h=headdir"/"S".ttl";printf "" > f
     while((getline l<h)>0){gsub(/__DATE__/,date,l);gsub(/__VERSION__/,ver,l);print l >> f}
     print "\n" p ": skos:hasTopConcept " KID[S":"] " ." >> f
     for(j=1;j<=N[S];j++){id=ORD[S,j];k=S":"id;print "\n"p":"id" a skos:Concept ;\n  skos:inScheme "p": ;" >> f
       if(PAR[k]=="")print "  skos:topConceptOf "p": ;" >> f;else print "  skos:broader "p":"PAR[k]" ;" >> f
       if(KID[k])print "  skos:narrower "KID[k]" ;" >> f
+      if(k in RL){o="";for(t in RL[k]){o=o (o?" , ":"") p":"substr(t,index(t,":")+1);nrel[S]++};print "  skos:related "o" ;" >> f}
       if(NOT[k]!="")print "  skos:notation \""NOT[k]"\" ;" >> f
       o="";n=split(AL[k],a,";");delete dup;for(i=1;i<=n;i++){t=trim(a[i]);if(t=="")continue;lt=tolower(t);if((lt in TAKEN)||length(USE[lt])>1||lt==tolower(KO[k])||lt==tolower(EN[k])||(lt in dup)){print "alias "k" "t > report;continue};dup[lt]=1;o=o (o?" , ":"") "\"" esc(t) "\"" (t~/[가-힣]/?"@ko":"@en");nal[S]++}
       if(o)print "  skos:altLabel "o" ;" >> f
@@ -52,6 +57,6 @@ END{ for(s in KO)PKK[s]=1
       print "  skos:prefLabel \""esc(KO[k])"\"@ko , \""esc(EN[k])"\"@en ." >> f
       if(tolower(KO[k]) in TAKEN)print "pref "k" "KO[k] > report}
       if(tolower(EN[k]) in TAKEN)print "pref-en "k" "EN[k] > report
-    close(f);printf "%-18s 개념 %4d  연결 %4d  별칭 %4d\n",S,N[S],nmap[S],nal[S]}
+    close(f);printf "%-18s 개념 %4d  연결 %4d  별칭 %4d  연관 %4d\n",S,N[S],nmap[S],nal[S],nrel[S]/2}
   if(noauto)print "CSO 자동 연결 없음:" noauto > report
   exit bad}

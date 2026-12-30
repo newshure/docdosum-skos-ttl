@@ -1,30 +1,57 @@
-# 영어 위키백과 제목 -> Wikidata 항목 (2026-12-29 조회, 다른 문서로 넘어간 잘못된 항목은 뺌)
+# 영어 위키백과 제목 -> Wikidata 항목 (2026-12-29·30 조회, 다른 문서로 넘어간 잘못된 항목은 뺌)
 .NET	Q21622213
 5G	Q1363408
 6G	Q59324875
 ABAP	Q380523
+ABBYY FineReader	Q1416880
+AMD	Q128896
+AMD Instinct	Q28406632
 ARIA (cipher)	Q840633
 ARM architecture family	Q16980
+ATT&CK	Q104434300
+AUTOSAR	Q300113
 AWS Lambda	Q21462856
+Abaqus	Q728658
+Acronis	Q342813
 Active Directory	Q55692
+Adaptive Server Enterprise	Q2576415
+Adobe Acrobat	Q207902
+Adobe After Effects	Q83380
+Adobe Illustrator	Q215016
+Adobe InDesign	Q218924
+Adobe Inc.	Q11463
 Adobe Photoshop	Q129793
+Adobe Premiere Pro	Q104840615
 Advanced Encryption Standard	Q190746
 Akamai Technologies	Q415598
+Alfresco Software	Q946976
+Alibaba Cloud	Q17062154
 AlmaLinux	Q106601457
 Alpine Linux	Q4033826
+Alteryx	Q73883753
 Altibase	Q4736682
+Altium Designer	Q441778
+Amazon Aurora	Q18754151
 Amazon DynamoDB	Q15731832
 Amazon Elastic Compute Cloud	Q2072356
 Amazon Redshift	Q17012109
 Amazon S3	Q2593067
+Amazon Simple Queue Service	Q4033880
 Amazon Web Services	Q456157
 Android (operating system)	Q94
 Android Studio	Q13233410
 Angular (web framework)	Q28925578
 Ansible (software)	Q2852503
+Ansys	Q295774
+Anthropic	Q116758847
 Apache ActiveMQ	Q773135
 Apache Airflow	Q28915062
+Apache Arrow	Q28915121
+Apache Avro	Q616580
+Apache Beam	Q27926168
+Apache Camel	Q616626
 Apache Cassandra	Q616639
+Apache CloudStack	Q2496860
 Apache CouchDB	Q1136882
 Apache Druid	Q3715530
 Apache Flink	Q20714460
@@ -33,85 +60,179 @@ Apache HTTP Server	Q11354
 Apache Hadoop	Q29120
 Apache Hive	Q4778914
 Apache Iceberg	Q89693825
+Apache Impala	Q16043862
 Apache JMeter	Q616885
 Apache Jena	Q1686799
 Apache Kafka	Q16235208
+Apache Kylin	Q22681945
 Apache Lucene	Q773196
 Apache Maven	Q139941
 Apache NiFi	Q23691642
+Apache ORC	Q60767426
+Apache Oozie	Q7095477
 Apache Parquet	Q28915683
+Apache Phoenix	Q19646047
+Apache Pig	Q7193204
 Apache Solr	Q2858103
 Apache Spark	Q7573619
+Apache Storm	Q7620099
 Apache Subversion	Q46794
 Apache Superset	Q68705831
 Apache Tomcat	Q507430
+Apache ZooKeeper	Q4778968
+Apigee	Q28155573
+AppDynamics	Q4780783
+Appian Corporation	Q56273983
+Appium	Q27208114
+Apple Vision Pro	Q117715451
+Aras Corp	Q626351
 ArcGIS	Q513297
 Arch Linux	Q185576
+Archicad	Q506636
 Arduino	Q175957
+Arista Networks	Q2861324
+Asana, Inc.	Q111411592
 Assembly language	Q165436
+Atlassian	Q757307
 AutoCAD	Q83570
+Autodesk	Q628051
+Autodesk Inventor	Q735441
+Autodesk Revit	Q1457492
+Automation Anywhere	Q4826627
+Avaloq	Q790110
+Avaya	Q212433
+Azure DevOps Server	Q1799814
+BERT (language model)	Q61726893
+BIND	Q41540
+BMC Software	Q796309
 Bacula	Q591063
 Bash (Unix shell)	Q189248
 Bazel (software)	Q25345982
 BigQuery	Q4904867
+Bigtable	Q72237
 Bitbucket	Q2493781
 Bitcoin	Q131723
+Blackboard Learn	Q15933979
 Blender (software)	Q173136
+Bloomberg Terminal	Q2349604
+Blue Prism	Q30324186
+Blue Yonder	Q6107934
 Bluetooth	Q39531
 Bootstrap (front-end framework)	Q893195
 Border Gateway Protocol	Q11155
+Box (company)	Q4951483
+Braze, Inc.	Q20880554
+Broadcom	Q790060
 Btrfs	Q283820
 Bugzilla	Q55671
 Bun (software)	Q113048518
 Burp Suite	Q2324584
+BusinessObjects	Q1017587
 C (programming language)	Q15777
 C Sharp (programming language)	Q2370
 C++	Q2407
+CATIA	Q467731
+CICS	Q1146247
 CMake	Q1023904
 COBOL	Q131140
+COMSOL Multiphysics	Q1024008
 CSS	Q46441
+CUBRID	Q484935
 CUDA	Q477690
+Cadence Design Systems	Q608776
+Camunda	Q15790886
+Canva	Q23498528
+CatBoost	Q55656976
 CentOS	Q207542
+Central bank digital currency	Q39086217
 Ceph (software)	Q4035967
 ChatGPT	Q115564437
+Check Point	Q176587
+Checkmarx	Q99546157
 Chroma (vector database)	Q129164544
+Cirq	Q65079041
+Cisco	Q173395
+Cisco IOS	Q753576
+Cisco Unified Computing System	Q5122175
+Citrix Systems	Q916196
+Citrix Virtual Apps	Q1093482
 Claude (language model)	Q118876059
 ClickHouse	Q27825826
 Clojure	Q51798
+Cloudera	Q2979728
 Cloudflare	Q4778915
+Cobot	Q5138951
 CockroachDB	Q98731903
+Common Criteria	Q1116124
 Common Platform Enumeration	Q1116184
 Common Vulnerabilities and Exposures	Q94950995
 Common Vulnerability Scoring System	Q1024582
+Commvault	Q5152058
 Confluence (software)	Q1125400
+Contentful	Q18348837
+Cosmos DB	Q20707889
+Couchbase Server	Q10858568
+Coupa	Q5177980
+CrowdStrike	Q24890758
+Cursor (code editor)	Q135683783
+CyberArk	Q5197666
+Cypress (software)	Q115978662
 DALL-E	Q105078662
+DICOM	Q81095
 Dart (programming language)	Q406009
+Dask (software)	Q65065147
+Dassault Systèmes	Q1172038
+Data Version Control (software)	Q115519393
+Data build tool	Q107610347
 Databricks	Q18350420
 Datadog	Q16248637
+Dataiku	Q24940442
 Debian	Q7715973
+Decentralized identifier	Q95350968
+DeepL Translator	Q43968444
 DeepSeek	Q131577453
+DeepSpeed	Q97354185
+Dell EMC Isilon	Q5323381
+Dell PowerEdge	Q2829749
+Dell Technologies	Q27500963
 Deno (software)	Q65070939
 Django (web framework)	Q842014
 Docker (software)	Q15206305
+Docusign	Q5287613
 Domain Name System	Q8767
+Dropbox	Q142539
 Drupal	Q170855
 DuckDB	Q111343643
 Dynamic Host Configuration Protocol	Q11166
 Dynamic random-access memory	Q189396
+Dynatrace	Q25048844
+ERPNext	Q5324065
 ESLint	Q55452824
 Eclipse (software)	Q82268
 Elasticsearch	Q3050461
+ElevenLabs	Q116798355
 Elixir (programming language)	Q5362035
+Epic Systems	Q5382468
+Epicor	Q1346969
 Erlang (programming language)	Q334879
 Etcd	Q96324273
+EtherCAT	Q144985
 Ethereum	Q16783523
+Ethics of artificial intelligence	Q12727779
+Explainable artificial intelligence	Q40890078
 Express.js	Q16878131
 Ext4	Q283827
+F5, Inc.	Q3029296
 FIDO Alliance	Q15731702
+FIPS 140	Q5425847
+Fast Healthcare Interoperability Resources	Q19597236
 FastAPI	Q101119404
 Fedora Linux	Q48267
 Figma	Q96186334
 File Transfer Protocol	Q42283
+FileNet	Q1412574
+Finacle	Q5449339
+Financial Information eXchange	Q1388733
 Firebird (database server)	Q261744
 Firefox	Q698
 Flash memory	Q174077
@@ -119,68 +240,132 @@ Flask (web framework)	Q289281
 Fluentd	Q22096657
 Flutter (software)	Q39072787
 Forgejo	Q115962387
+Fortify Software	Q5472655
+Fortinet	Q2749364
 Fortran	Q83303
 FreeBSD	Q34236
+FreeCAD	Q251322
 FreeRTOS	Q1186761
+GLPI	Q3104570
 GNU Emacs	Q1252773
+GPFS	Q2389927
 Gemini (language model)	Q123688361
+Gemma (language model)	Q124629757
+Generative pre-trained transformer	Q116777014
+Genesys (company)	Q5532852
 Gentoo Linux	Q170378
+GeoServer	Q1502779
 Git	Q186055
 GitHub	Q364
+GitHub Copilot	Q107435063
 GitLab	Q16639197
 Gitea	Q28714270
+GlassFish	Q68847
 Gluster	Q12014467
 Go (programming language)	Q37227
 Godot (game engine)	Q16972633
+Google	Q95
+Google Analytics	Q220577
 Google Chrome	Q777
 Google Cloud Platform	Q17054505
+Google Drive	Q9340
+Google Earth	Q42274
+Google Meet	Q56669074
+Google Translate	Q135622
 Google Workspace	Q509284
 Gradle	Q965596
 Grafana	Q43399271
 GraphQL	Q25104949
+Greenplum	Q4039706
+Grok (chatbot)	Q123361035
+H2O (software)	Q16972732
 HAProxy	Q5628948
+HCL Notes	Q60198
 HP-UX	Q847593
 HTML	Q8811
 HTTP	Q8777
 HTTPS	Q44484
+Hallucination (artificial intelligence)	Q116197048
+Hancom	Q482665
 Hard disk drive	Q4439
+HashiCorp	Q21463167
 Haskell	Q34010
+Health Level 7	Q327718
 Helm (package manager)	Q125398382
+Hewlett Packard Enterprise	Q19923099
 High Bandwidth Memory	Q20723936
+Home Assistant	Q28957018
+HubSpot	Q5926631
+Hue (software)	Q16253265
 Hugging Face	Q108943604
+Humanoid robot	Q584529
+Hybris (company)	Q17086983
 Hyper-V	Q11278
+IBM	Q37156
 IBM AIX	Q269856
+IBM Cloud	Q96381605
+IBM Cognos Analytics	Q5968799
 IBM Db2	Q431195
+IBM Granite	Q124693286
+IBM InfoSphere DataStage	Q5968866
+IBM Informix	Q1050734
+IBM MQ	Q528294
+IBM Power Systems	Q2040857
+IBM Quantum Platform	Q30686704
 IBM WebSphere Application Server	Q81612
+IBM Z	Q2141460
+IFS AB	Q261375
 IPsec	Q210214
 IPv4	Q11103
 IPv6	Q2551624
+ISO 20022	Q682633
+ISO/IEC 27001	Q852641
+Industrial robot	Q1128980
 InfluxDB	Q28127110
+Infor	Q266087
+Informatica	Q941392
+Instructure	Q3019900
+Intel	Q248
 IntelliJ IDEA	Q1206660
 Internet Information Services	Q11341
 JAX (software)	Q107382149
+JBoss Enterprise Application Platform	Q1099067
+JD Edwards	Q2456368
 JSON	Q2063
 JUnit	Q847675
 JanusGraph	Q56856628
 Java (programming language)	Q251
 JavaScript	Q2005
 Jenkins (software)	Q7491312
+Jetty (web server)	Q1085688
 Jira (software)	Q1359246
 Joomla	Q13167
 Julia (programming language)	Q2613697
+Juniper Networks	Q1049080
+Junos OS	Q4041744
+KNIME	Q639194
+Kakao	Q17684312
 Kali Linux	Q8364850
+Kaspersky Lab	Q489943
 Keras	Q28470421
 Kerberos (protocol)	Q506053
 Kernel-based Virtual Machine	Q377539
 Keycloak	Q42916195
+KiCad	Q942363
 Kibana	Q21156460
+Kimi (chatbot)	Q131993396
+Kinaxis	Q48801264
+Knowledge distillation	Q74253442
 Kotlin (programming language)	Q3816639
 Kubeflow	Q65048974
 Kubernetes	Q22661306
+LG CNS	Q10854619
 LTE (telecommunication)	Q79703
+LabVIEW	Q746261
 LangChain	Q117340550
 Laravel	Q13634357
 LibreOffice	Q10135
+Liferay	Q254211
 LightGBM	Q57267665
 Lightweight Directory Access Protocol	Q188816
 Linux	Q388
@@ -188,22 +373,47 @@ Linux Mint	Q2027
 Llama (language model)	Q116894231
 LlamaIndex	Q125446413
 LoRa	Q50552023
+LoadRunner	Q2975892
+Looker (company)	Q20714775
 Lua (programming language)	Q207316
+Lustre (file system)	Q1877782
 MATLAB	Q169478
+MISP Threat Sharing	Q63017823
 MQTT	Q10322548
+Magento	Q1884012
+Mailchimp	Q6735673
+Mainframe computer	Q177234
+MapR	Q6753728
+MapReduce	Q567759
 MariaDB	Q787177
+Marketo	Q6770934
 Matplotlib	Q2985668
+Matter (standard)	Q79106566
 Mattermost	Q55478510
 MediaWiki	Q83
 Memcached	Q306661
+Mendix	Q17090130
 Message Passing Interface	Q127879
+Meta Platforms	Q380
+Meta Quest	Q130378643
 Metasploit	Q1147445
+MicroStrategy	Q1192211
+Microsoft	Q2283
+Microsoft Access	Q80689
 Microsoft Azure	Q725967
+Microsoft BizTalk Server	Q904150
+Microsoft Copilot	Q116793893
+Microsoft Defender Antivirus	Q243269
+Microsoft Dynamics 365	Q27556059
 Microsoft Edge	Q133247080
+Microsoft Entra ID	Q24833870
 Microsoft Excel	Q11272
+Microsoft Exchange Server	Q223653
 Microsoft Office	Q11255
+Microsoft Power Automate	Q28502244
 Microsoft Power BI	Q23542287
 Microsoft PowerPoint	Q11266
+Microsoft Project	Q80336
 Microsoft SQL Server	Q215819
 Microsoft Teams	Q28406404
 Microsoft Windows	Q1406
@@ -212,60 +422,127 @@ Midjourney	Q113070628
 Milvus (vector database)	Q131309655
 MinIO	Q28956397
 Mistral AI	Q119718658
+ModSecurity	Q3122672
+Modbus	Q1135322
 Model Context Protocol	Q133436854
+Monday.com	Q65073369
 MongoDB	Q1165204
+Moodle	Q190434
+MuleSoft	Q6933868
+Multiprotocol Label Switching	Q677023
+Murex (financial software)	Q3328078
 MySQL	Q850
+N8n	Q130305687
 NATS Messaging	Q25327044
+NIST Cybersecurity Framework	Q27628045
 NTFS	Q183205
 Nagios	Q1134360
 Natural Language Toolkit	Q1635410
+Naver Corporation	Q489247
+Naver Papago	Q27952352
+Navisworks	Q6188767
 Near-field communication	Q273353
 Neo4j	Q1628290
 Neovim	Q28975246
+Nessus (software)	Q1070329
+NetApp	Q727883
+NetBeans	Q264456
+NetScaler	Q12040775
+NetSuite	Q4045248
+Netezza	Q3874960
+New Relic	Q7011152
 Next.js	Q56062435
 Nextcloud	Q25874683
 Nginx	Q306144
+NixOS	Q21998874
 Nmap	Q623332
 Node.js	Q756100
+Non-fungible token	Q55648452
+NotebookLM	Q124559107
 Notepad++	Q2033
 Notion (productivity software)	Q60747998
 NumPy	Q197520
+Nutanix	Q16959629
+Nvidia	Q182477
+Nvidia DGX	Q24883926
+Nvidia Omniverse	Q112144378
 OAuth	Q743238
+ONTAP	Q48988760
+OPC Unified Architecture	Q623244
+OSIsoft	Q7073023
+OWASP	Q379297
 Obsidian (software)	Q103994532
 Odoo	Q832300
 Okta, Inc.	Q55627388
 Ollama	Q124636097
+OneDrive	Q864889
+Open Neural Network Exchange	Q55080116
+Open RAN	Q116923275
 Open Shortest Path First	Q220169
 Open vSwitch	Q4045912
+OpenAI	Q21708200
+OpenAI Codex (AI agent)	Q138940795
 OpenAPI Specification	Q18393146
 OpenBSD	Q34215
 OpenCV	Q165277
+OpenFOAM	Q1972504
 OpenGL	Q178570
 OpenID	Q244371
 OpenMP	Q496579
+OpenMRS	Q7095826
 OpenSSL	Q1052790
 OpenSearch (software)	Q106497646
 OpenShift	Q2912272
 OpenStack	Q1470293
+OpenText	Q2025791
 OpenTofu	Q122779433
 OpenVAS	Q1810573
+OpenVINO	Q85790839
 OpenVPN	Q509075
+Oracle Cloud	Q43401211
+Oracle Cloud Enterprise Resource Planning	Q39025401
+Oracle Corporation	Q19900
 Oracle Database	Q185524
+Oracle Exadata	Q4038419
+Oracle Health	Q1055390
 Oracle Linux	Q46094
 Oracle Solaris	Q14646
+OutSystems	Q7111411
 PHP	Q59
+PTC (software company)	Q1760641
+PTC Creo	Q4299727
+Paessler PRTG	Q545856
+Palo Alto Networks	Q7128508
 Pandas (software)	Q15967387
+PayPal	Q483959
+Payment Card Industry Data Security Standard	Q2065387
+Pegasystems	Q7160600
+Pentaho	Q644841
+PeopleSoft	Q1928814
+Perforce	Q20063746
 Perl	Q42478
+Perplexity AI	Q124333951
+Ping Identity	Q85793376
+Platform engineering	Q130239811
+Playwright (software)	Q123162820
 Podman	Q70876440
+Polaris Office	Q2101059
 PostGIS	Q1569955
 PostgreSQL	Q192490
+Postman (software)	Q105538901
 PowerShell	Q840410
+Presto (SQL query engine)	Q22328598
+ProLiant	Q4047395
+Profinet	Q1633963
 Progress Chef	Q24479
 Project Jupyter	Q55630549
 Prometheus (software)	Q52534999
+Prompt injection	Q116737628
+Protocol Buffers	Q1645574
 Protégé (software)	Q2066865
 Proxmox Virtual Environment	Q344376
 Puppet (software)	Q2095962
+Pure Storage	Q7261135
 PyCharm	Q1484375
 PyTorch	Q47509047
 Python (programming language)	Q28865
@@ -275,115 +552,201 @@ QNX	Q676052
 QUIC	Q7265601
 Qdrant	Q118396004
 Qiskit	Q70490607
+Qlik	Q923062
+Qualys	Q7268802
 Qwen	Q130234299
 R (programming language)	Q206904
 RAID	Q179299
 REST	Q749568
 RISC-V	Q17637401
+ROCm	Q110612569
 RSA cryptosystem	Q181551
 RabbitMQ	Q2081413
 Radio-frequency identification	Q104954
+RapidMiner	Q965395
 Raspberry Pi	Q245
 React (software)	Q19399674
 React Native	Q55774523
+Red Hat	Q485593
 Red Hat Enterprise Linux	Q215273
 Redis	Q2136322
 Redmine	Q1149365
+Reinforcement learning from human feedback	Q115570683
 Resource Description Framework	Q54872
 Robot Operating System	Q2160077
+Rockwell Automation	Q1529234
 Rocky Linux	Q104102686
+Rubrik	Q55632076
 Ruby (programming language)	Q161053
 Ruby on Rails	Q190478
+Runway (company)	Q123367593
 Rust (programming language)	Q575650
+SAP	Q552581
+SAP Ariba	Q4790268
+SAP ERP	Q167533
+SAP HANA	Q951374
 SAP S/4HANA	Q21480303
 SAS (software)	Q2003932
 SEED	Q1061548
 SHA-2	Q1968605
 SHA-3	Q1190947
+SHACL	Q29377821
+SNOMED CT	Q1753883
 SOAP	Q189620
+SONiC (operating system)	Q104868759
 SPARQL	Q54871
 SPSS	Q181596
 SQL	Q47607
+SQL Server Integration Services	Q1231051
 SQLite	Q319417
 SUSE Linux Enterprise	Q1759786
+SWIFT	Q257597
 Safari (web browser)	Q35773
 Salesforce	Q941127
+Salt (software)	Q7405800
+Samsung SDS	Q7410538
+Satellite (software)	Q7426007
 Scala (programming language)	Q460584
 SciPy	Q197492
 Scrum (software development)	Q460387
+ScyllaDB	Q28957065
 Secure Shell	Q170460
 Security Assertion Markup Language	Q1758048
 Selenium (software)	Q752522
+SentinelOne	Q104844406
+ServiceNow	Q7455653
+SharePoint	Q18833
+Shopify	Q7501150
+Siebel Systems	Q2143512
+Siemens	Q81230
+Siemens NX	Q1465654
+Simatic	Q1466038
 Simple Knowledge Organization System	Q2288360
 Simple Mail Transfer Protocol	Q160453
 Simple Network Management Protocol	Q184230
+Simulink	Q606550
+SingleStore	Q15275385
+Site reliability engineering	Q56351687
+Sitecore	Q2663195
+SketchUp	Q79604
 Slack (software)	Q17130715
 Slurm Workload Manager	Q3459703
+Small language model	Q123759530
+SmartThings	Q18378737
 Snort (software)	Q1332255
 Snowflake Inc.	Q22078063
+Snyk	Q108282404
+Solana (blockchain platform)	Q108695872
+SolarWinds	Q7555837
 Solid-state drive	Q487343
+SolidWorks	Q751281
 SonarQube	Q541691
+Sora (text-to-video model)	Q124544998
+Spanner (database)	Q4049850
 Splunk	Q1835753
+Spotfire	Q1770325
 Spring Boot	Q98731994
 Spring Framework	Q720314
+Sqoop	Q773220
 Stable Diffusion	Q113660857
+Stablecoin	Q55582088
+Stata	Q1204300
+Stripe, Inc.	Q7624104
+SuccessFactors	Q7632539
+SugarCRM	Q1544974
+Suno (platform)	Q124313865
 Suricata (software)	Q1095830
 Svelte	Q16863097
+Swagger (software)	Q39069667
 Swift (programming language)	Q17118377
+Symantec Endpoint Protection	Q1055444
+Synology	Q3508871
+Synopsys	Q2303478
+TIBCO	Q513861
 Tableau Software	Q7673435
 Tailwind CSS	Q102173844
+TeamCity	Q4050768
+Tencent Cloud	Q17500218
+Tensor Processing Unit	Q25106376
 TensorFlow	Q21447895
+Teradata	Q430745
 Terraform (software)	Q28957072
 Tesseract (software)	Q945242
 TiDB	Q56375088
 TimescaleDB	Q111012643
 Tizen	Q609306
+TmaxSoft	Q7810767
 Transmission Control Protocol	Q8803
 Transport Layer Security	Q206494
 Travis CI	Q73134
 Trello	Q7838011
 Trino (SQL query engine)	Q110808774
+TrueNAS	Q1328132
+Trustworthy AI	Q115805554
+Tuxedo (software)	Q2190596
 TypeScript	Q978185
 Ubuntu	Q381
+UiPath	Q55080120
+Unbound (DNS server)	Q4004510
 Unity (game engine)	Q63966
 Unix	Q11368
 Unreal Engine	Q608276
 User Datagram Protocol	Q11163
+VLAN	Q16452
+VMware	Q11407
 VMware ESXi	Q179116
+VMware Horizon	Q4052548
+VMware vSphere	Q7881459
 Valkey	Q125195483
 Veeam	Q7918048
+Veo (text-to-video model)	Q133141215
+Vertica	Q250477
 Vim (text editor)	Q131382
+Virtual Extensible LAN	Q7934957
 VirtualBox	Q11393
+Virtuoso Universal Server	Q7935239
 Visual Studio	Q134067
 Visual Studio Code	Q19841877
 Vite (software)	Q111590996
+Vivado	Q25220741
 Vue.js	Q24589705
 Vulkan	Q19407678
 VxWorks	Q757165
 Web Ontology Language	Q826165
 WebAssembly	Q20155677
+WebMethods	Q288038
 WebSocket	Q859938
+Webex	Q498944
 Webpack	Q22909730
 Whisper (speech recognition system)	Q120759195
 Wi-Fi	Q29643
 WildFly	Q68850
+WinCC	Q1761498
+Windchill (software)	Q8024086
 Windows 10	Q18168774
 Windows 11	Q107269746
+Windows 7	Q11215
 Windows Server	Q11219
 WireGuard	Q28975568
 Wireshark	Q403539
+WooCommerce	Q15855099
 WordPress	Q13166
+Workday, Inc.	Q8034666
 XFS	Q394011
 XGBoost	Q23793561
 XML	Q2115
 Xcode	Q250328
 Xen	Q863957
 YAML	Q281876
+You Only Look Once	Q97732222
 YugabyteDB	Q97187861
 ZFS	Q136113
 Zabbix	Q136722
+Zendesk	Q15401349
+Zephyr (operating system)	Q22909895
 Zig (programming language)	Q51885456
 Zigbee	Q199324
+Zoho Corporation	Q8063247
 Zoom (software)	Q94979732
 gRPC	Q26356541
 iOS	Q48493
@@ -391,6 +754,8 @@ jQuery	Q230036
 llama.cpp	Q125998452
 macOS	Q14116
 npm	Q7067518
+openSUSE	Q16691
+pfSense	Q310946
 scikit-learn	Q1026367
 spaCy	Q28406945
 x86-64	Q272629

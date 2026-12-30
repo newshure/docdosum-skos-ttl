@@ -1,6 +1,7 @@
 # 들여쓰기 2칸 = 하위. 칸: 한국어(= 는 영어와 같음) | 영어 | 연결 | 별칭(;) | 쓰는 때
 # 연결: w = 영어 위키백과 제목이 영어 이름과 같은 Wikidata 항목(제품), w:<제목> = 제목 지정
 #       cso:<주제> = CSO 3.5 주제 지정, 빈칸 = 영어 이름과 같은 CSO 주제가 있으면 자동 연결, - = 연결 안 함
+# 여섯째 칸: 연관 개념(;) - 같은 파일 안의 영어 이름. 기술 아래에 제품을 두고, 회사는 마지막 '관련 회사'에 두고 제품과 연관으로만 잇는다. 사명이 제품 이름이기도 하면 제품이 본 개념, 사명은 '이름(회사)'
 인공지능 | Artificial intelligence | | AI | 인공지능 기술과 제품
   기계학습 | Machine learning | | 머신러닝
     지도 학습 | Supervised learning
@@ -12,6 +13,7 @@
       순환 신경망 | Recurrent neural networks | cso:recurrent_neural_networks
       그래프 신경망 | Graph neural networks | cso:graph_neural_networks
       트랜스포머 모델 | Transformer models | -
+        = | BERT | w:BERT (language model) | 버트 모델
       딥러닝 프레임워크 | Deep learning frameworks | -
         = | PyTorch | w | 파이토치
         = | TensorFlow | w | 텐서플로
@@ -21,33 +23,111 @@
       = | scikit-learn | w | 사이킷런
       = | XGBoost | w
       = | LightGBM | w
+      = | CatBoost | w
+      = | H2O | w:H2O (software)
+      = | RAPIDS | -
     기계학습 운영 | Machine learning operations | - | 엠엘옵스
       = | MLflow | -
       = | Kubeflow | w
+      기계학습 관리형 플랫폼 | Managed machine learning platforms | -
+        = | Amazon SageMaker | - | | | Amazon Web Services
+        = | Google Vertex AI | - | Vertex AI | | Google Cloud
+        = | Azure Machine Learning | - | | | Microsoft Azure
+        = | Amazon Bedrock | - | | | Amazon Web Services
+        = | IBM watsonx | -
+      = | Weights & Biases | - | wandb
+      = | Langfuse | -
+      = | Ray | - | Ray Serve
+      = | DVC | w:Data Version Control (software)
   생성형 AI | Generative AI | cso:generative_ai | 생성형 인공지능;generative artificial intelligence
     대규모 언어 모델 | Large language models | cso:large_language_models | LLM;거대 언어 모델
-      = | ChatGPT | w | 챗GPT
       = | Claude | w:Claude (language model) | 클로드
       = | Gemini | w:Gemini (language model) | 제미나이
       = | Llama | w:Llama (language model) | 라마 언어 모델
       = | Mistral AI | ~w | 미스트랄
       = | DeepSeek | ~w | 딥시크
       = | Qwen | w | 큐원
+      하이퍼클로바X | HyperCLOVA X | - | 하이퍼클로바
+      엑사원 | EXAONE | -
+      카나나 | Kanana | -
+      에이닷엑스 | A.X | - | SK텔레콤 A.X
+      바르코 | VARCO | -
+      = | Grok | w:Grok (chatbot)
+      = | GPT | w:Generative pre-trained transformer | GPT 모델 | | ChatGPT
+      = | Gemma | w:Gemma (language model) | |  | Gemini
+      = | Phi | - | 마이크로소프트 파이 모델
+      = | IBM Granite | w
+      = | Command R | -
+      = | Kimi | w:Kimi (chatbot) | 키미 모델
+      = | GLM | - | ChatGLM
+      업스테이지 솔라 | Upstage Solar | -
     거대 언어 모델 실행 도구 | LLM serving tools | -
       = | Ollama | w | 올라마
       = | llama.cpp | w
       = | vLLM | -
+      = | SGLang | -
+      = | LM Studio | -
+      = | Text Generation Inference | - | | | Hugging Face
+      = | Open WebUI | - | | | Ollama
+      = | LiteLLM | -
+      = | NVIDIA NIM | -
     검색 증강 생성 | Retrieval-augmented generation | cso:retrieval-augmented_generation | RAG
       = | LangChain | w | 랭체인
       = | LlamaIndex | ~w
+      = | Haystack | -
+      = | GraphRAG | -
     프롬프트 엔지니어링 | Prompt engineering | | 프롬프트 설계
     AI 에이전트 | AI agents | - | 인공지능 에이전트
+      에이전트 개발 틀 | Agent frameworks | - | 에이전트 프레임워크
+        = | LangGraph | - | 랭그래프 | | LangChain
+        = | AutoGen | -
+        = | CrewAI | -
+        = | Semantic Kernel | -
+      에이전트 작업 흐름 도구 | Agent workflow builders | -
+        = | Dify | -
+        = | n8n | ~w:N8n
+        = | Flowise | -
+      에이전트 연동 규약 | Agent protocols | -
+        = | Agent2Agent | - | A2A
+        = | Model Context Protocol | w | MCP
     이미지 생성 모델 | Image generation models | - | text-to-image model
       = | Stable Diffusion | w | 스테이블 디퓨전
       = | Midjourney | w | 미드저니
       = | DALL-E | w
+    모델 학습·조정 | Model training and tuning | - | 파인튜닝;fine-tuning;미세 조정
+      저순위 적응 | Low-rank adaptation | - | QLoRA
+      인간 피드백 강화 학습 | Reinforcement learning from human feedback | w | RLHF
+      지식 증류 | Knowledge distillation | w
+      모델 양자화 | Model quantization | - | 모델 경량화
+      = | DeepSpeed | w
+      = | Hugging Face Transformers | - | | | Hugging Face
+      = | Unsloth | -
+    AI 코딩 도구 | AI coding tools | - | AI 코딩 도우미;AI coding assistant | 코드 작성을 돕는 AI 도구 | Integrated development environments
+      = | GitHub Copilot | w | 깃허브 코파일럿 | | GitHub
+      = | Cursor | ~w:Cursor (code editor) | 커서 편집기
+      = | Claude Code | - | 클로드 코드 | | Claude
+      = | OpenAI Codex | w:OpenAI Codex (AI agent)
+      = | Gemini CLI | - | | | Gemini
+      = | Windsurf | -
+    AI 검색·조사 도구 | AI search and research tools | - | AI 검색
+      = | Perplexity | ~w:Perplexity AI | 퍼플렉시티
+      = | NotebookLM | w | 노트북LM;Gemini Notebook
+    영상 생성 모델 | Video generation models | - | text-to-video model
+      = | Sora | w:Sora (text-to-video model)
+      = | Runway | ~w:Runway (company)
+      = | Veo | w:Veo (text-to-video model)
+    음악 생성 모델 | Music generation models | -
+      = | Suno | ~w:Suno (platform)
+    소형 언어 모델 | Small language models | w:Small language model | SLM
+    멀티모달 모델 | Multimodal models | - | 다중 양식 모델;vision-language model
+    AI 대화 서비스 | AI assistants | - | AI 챗봇;AI chatbot | 언어 모델을 대화 화면으로 쓰는 서비스. 모델 자체는 '대규모 언어 모델'을 쓴다
+      = | ChatGPT | w | 챗GPT
+      = | Microsoft Copilot | w | 마이크로소프트 코파일럿
   자연어 처리 | Natural language processing | cso:natural_language_processing | NLP
     기계 번역 | Machine translation
+      = | DeepL | ~w:DeepL Translator | 딥엘
+      = | Google Translate | w | 구글 번역
+      파파고 | Papago | w:Naver Papago
     감성 분석 | Sentiment analysis
     개체명 인식 | Named entity recognition
     문서 요약 | Text summarization
@@ -56,18 +136,26 @@
       = | spaCy | w
       = | Natural Language Toolkit | w | NLTK
       = | Hugging Face | ~w | 허깅 페이스
+    임베딩 모델 | Embedding models | - | 문장 임베딩;text embedding
+      = | BGE-M3 | -
   음성 기술 | Speech technology | -
     음성 인식 | Speech recognition | | STT;speech-to-text
       = | Whisper | w:Whisper (speech recognition system)
     음성 합성 | Speech synthesis | | TTS;text-to-speech
+      = | ElevenLabs | ~w
   컴퓨터 비전 | Computer vision
     객체 탐지 | Object detection
     얼굴 인식 | Face recognition
     영상 분할 | Image segmentation
     광학 문자 인식 | Optical character recognition | | OCR
       = | Tesseract | w:Tesseract (software)
+      = | PaddleOCR | -
+      = | ABBYY FineReader | w
+      네이버 클로바 OCR | CLOVA OCR | -
     컴퓨터 비전 라이브러리 | Computer vision libraries | -
       = | OpenCV | w
+      = | YOLO | w:You Only Look Once | 욜로 객체 탐지
+      = | MediaPipe | -
   지식 표현 | Knowledge representation
     온톨로지 | Ontology | cso:ontology
     지식 그래프 | Knowledge graphs | cso:knowledge_graphs
@@ -79,7 +167,22 @@
       = | SKOS | w:Simple Knowledge Organization System | Simple Knowledge Organization System
       = | Apache Jena | w
       = | Protégé | w:Protégé (software)
+      = | GraphDB | -
+      = | OpenLink Virtuoso | w:Virtuoso Universal Server | Virtuoso
+      = | SHACL | w
   추천 시스템 | Recommender systems
+  AI 모델 실행·배포 | AI model deployment | - | 모델 배포
+    = | ONNX | w:Open Neural Network Exchange
+    = | NVIDIA Triton Inference Server | - | Triton
+    = | TensorRT | -
+    = | OpenVINO | w
+  AI 신뢰성·안전 | Trustworthy AI | w:Trustworthy AI | AI 안전;AI safety
+    AI 거버넌스 | AI governance | - | 인공지능 거버넌스
+    AI 윤리 | AI ethics | w:Ethics of artificial intelligence | 인공지능 윤리
+    설명 가능한 AI | Explainable AI | w:Explainable artificial intelligence | XAI
+    환각 현상 | AI hallucination | w:Hallucination (artificial intelligence) | 할루시네이션
+    프롬프트 주입 공격 | Prompt injection | w
+    AI 가드레일 | AI guardrails | -
 데이터 기술 | Data technology | -
   데이터베이스 기술 | Database technology | cso:database_systems | 데이터베이스 제품
     관계형 데이터베이스 | Relational databases | cso:relational_database_systems | RDBMS
@@ -89,20 +192,32 @@
         = | MariaDB | w | 마리아디비
         = | SQLite | w
         = | Firebird | w:Firebird (database server)
+        큐브리드 | CUBRID | w
       상용 관계형 데이터베이스 | Commercial relational databases | -
-        = | Oracle Database | w | 오라클 데이터베이스
+        = | Oracle Database | w | 오라클 데이터베이스;오라클;Oracle
         = | Microsoft SQL Server | w | MSSQL
         = | IBM Db2 | w | DB2
         티베로 | Tibero | -
         알티베이스 | Altibase | w
+        = | SAP HANA | w
+        = | SAP Adaptive Server Enterprise | w:Adaptive Server Enterprise | Sybase ASE;사이베이스
+        = | IBM Informix | w | Informix
+        = | Microsoft Access | w
+        = | Amazon Aurora | w | | | Amazon Web Services
+        = | EDB Postgres Advanced Server | - | EnterpriseDB | | PostgreSQL
       분산 관계형 데이터베이스 | Distributed SQL databases | -
         = | CockroachDB | w
         = | YugabyteDB | w
         = | TiDB | w
+        = | Google Cloud Spanner | w:Spanner (database) | | | Google Cloud
+        = | SingleStore | ~w
     비관계형 데이터베이스 | NoSQL databases | cso:nosql | NoSQL
       문서 저장 데이터베이스 | Document databases | -
         = | MongoDB | w | 몽고디비
         = | Apache CouchDB | w | CouchDB
+        = | Couchbase Server | w
+        = | Azure Cosmos DB | w:Cosmos DB | | | Microsoft Azure
+        = | Cloud Firestore | - | | | Google Cloud
       키-값 데이터베이스 | Key-value databases | -
         = | Redis | w | 레디스
         = | Valkey | w
@@ -112,6 +227,8 @@
       열 지향 분산 데이터베이스 | Wide-column databases | -
         = | Apache Cassandra | w | 카산드라
         = | Apache HBase | w | HBase
+        = | ScyllaDB | w
+        = | Google Cloud Bigtable | w:Bigtable
       그래프 데이터베이스 | Graph databases | cso:graph_databases
         = | Neo4j | w
         = | JanusGraph | w
@@ -122,24 +239,68 @@
         = | Milvus | w:Milvus (vector database)
         = | Qdrant | w
         = | Chroma | w:Chroma (vector database)
+        = | Pinecone | -
+        = | Weaviate | -
+        = | pgvector | - | | | PostgreSQL
     질의 언어 | Query languages
       SQL 언어 | Structured Query Language | w:SQL
     트랜잭션 처리 | Transaction processing
   빅데이터 | Big data
     분산 데이터 처리 | Distributed data processing | -
-      = | Apache Hadoop | w | 하둡
       = | Apache Spark | w | 스파크 엔진
       = | Apache Flink | w
-      = | Apache Hive | w
       = | Trino | w:Trino (SQL query engine)
+      = | Presto | w:Presto (SQL query engine)
+      = | Apache Beam | w
+      = | Apache Kylin | w
+      = | Dask | w:Dask (software)
     스트림 처리 | Stream processing | -
       = | Apache Kafka | w | 카프카
       = | Apache Pulsar | -
+      = | Apache Storm | w
+      = | Confluent Platform | - | | | Apache Kafka
+      = | Amazon Kinesis | - | | | Amazon Web Services
     데이터 수집·통합 | Data integration | cso:data_integration | ETL
       = | Apache NiFi | w
       = | Apache Airflow | w | 에어플로
       = | Logstash | -
       = | Fluentd | w
+      = | Informatica PowerCenter | -
+      = | IBM InfoSphere DataStage | w | DataStage;데이터스테이지
+      = | Talend | - | 탈렌드
+      = | SQL Server Integration Services | w | SSIS | | Microsoft SQL Server
+      = | Oracle GoldenGate | - | 골든게이트
+      = | Debezium | -
+      = | dbt | w:Data build tool
+      = | Fivetran | -
+      = | Airbyte | -
+      = | Pentaho | ~w | 펜타호
+    하둡 에코시스템 | Hadoop ecosystem | - | 하둡 생태계 | 하둡과 그 위에서만 쓰이는 도구. HBase·Spark·ZooKeeper처럼 따로도 쓰는 것은 각 기술 아래에 있다 | Apache HBase;Apache Spark
+      = | Apache Hadoop YARN | - | YARN
+      = | MapReduce | w | 맵리듀스
+      = | Apache Impala | w | 임팔라 질의 엔진
+      = | Apache Kudu | -
+      = | Apache Pig | w
+      = | Apache Oozie | w
+      = | Apache Sqoop | w:Sqoop | 스쿱 데이터 이관
+      = | Apache Ambari | -
+      = | Apache Ranger | -
+      = | Apache Knox | -
+      = | Apache Tez | -
+      = | Cloudera Hue | w:Hue (software)
+      = | Apache Phoenix | w
+      하둡 배포판 | Hadoop distributions | - | | 하둡과 주변 도구를 묶어 내놓은 제품이나 서비스
+        = | Hortonworks Data Platform | - | HDP;호튼웍스
+        = | MapR | ~w
+        = | Amazon EMR | - | Amazon Elastic MapReduce | | Amazon Web Services
+        = | Azure HDInsight | - | | | Microsoft Azure
+        = | Google Cloud Dataproc | - | Dataproc | | Google Cloud
+        = | Cloudera | - | 클라우데라 | 클라우데라 배포판을 통틀어 다루는 자료. 회사 자체는 '클라우데라(회사)'를 쓴다
+          = | Cloudera Data Platform | - | CDP Private Cloud
+          = | Cloudera Distribution Including Apache Hadoop | - | CDH
+      = | Apache Hadoop | w | 하둡
+      = | Hadoop Distributed File System | - | HDFS
+      = | Apache Hive | w
   데이터 웨어하우스 | Data warehouses | cso:data_warehouses
     = | Snowflake | ~w:Snowflake Inc.
     = | BigQuery | w
@@ -147,14 +308,25 @@
     = | ClickHouse | w
     = | DuckDB | w
     = | Apache Druid | w
+    = | Teradata Vantage | ~w:Teradata | Teradata;테라데이타
+    = | Vertica | ~w
+    = | Greenplum Database | ~w:Greenplum | Greenplum;그린플럼
+    = | IBM Netezza | ~w:Netezza | 네티자
+    = | SAP BW | - | SAP Business Warehouse;SAP BW/4HANA
+    = | Azure Synapse Analytics | - | | | Microsoft Azure
+    = | Oracle Exadata | w | 엑사데이타
   데이터 레이크 | Data lakes | -
     = | Apache Iceberg | w
     = | Delta Lake | -
-    = | Apache Parquet | w
-    = | Databricks | ~w | 데이터브릭스
+    = | Apache Hudi | -
   데이터 마이닝 | Data mining
   데이터 품질 | Data quality
   데이터 거버넌스 | Data governance | - | 데이터 관리 체계
+    데이터 거버넌스 제품 | Data governance products | -
+      = | Collibra | -
+      = | Apache Atlas | - | | | Hadoop ecosystem
+      = | DataHub | -
+      = | Microsoft Purview | -
   마스터 데이터 관리 | Master data management | | MDM
   메타데이터 | Metadata
   비즈니스 인텔리전스 도구 | Business intelligence tools | cso:business_intelligence
@@ -162,6 +334,13 @@
     = | Microsoft Power BI | w | Power BI
     = | Apache Superset | w
     = | Metabase | -
+    = | Qlik Sense | ~w:Qlik | Qlik;QlikView
+    = | MicroStrategy | ~w | 마이크로스트래티지
+    = | SAP BusinessObjects | ~w:BusinessObjects | BusinessObjects
+    = | IBM Cognos Analytics | w | Cognos;코그너스
+    = | Looker | ~w:Looker (company) | | | Google Cloud
+    = | TIBCO Spotfire | w:Spotfire | Spotfire;스팟파이어
+    = | Oracle Analytics | - | OBIEE;Oracle Business Intelligence
   검색 엔진 | Search engines
     = | Elasticsearch | w | 엘라스틱서치
     = | OpenSearch | w:OpenSearch (software)
@@ -176,6 +355,19 @@
     = | MATLAB | w | 매트랩
     = | SAS | w:SAS (software)
     = | SPSS | w
+    = | Stata | w
+    = | KNIME | w
+    = | RapidMiner | w
+    = | Alteryx | ~w
+    = | Dataiku | ~w
+  데이터 형식 | Data formats | -
+    = | Apache Avro | w
+    = | Apache ORC | w
+    = | Apache Arrow | w
+    = | Protocol Buffers | w | protobuf
+    = | Apache Parquet | w
+  레이크하우스 | Data lakehouse | - | 데이터 레이크하우스 | | Data lakes;Data warehouses
+    = | Databricks | ~w | 데이터브릭스
 소프트웨어 공학 | Software engineering
   프로그래밍 언어 | Programming languages | cso:programming_languages | 개발 언어
     시스템 프로그래밍 언어 | Systems programming languages | -
@@ -220,6 +412,10 @@
     데브옵스 | DevOps | cso:devops | 개발 운영 통합
     테스트 주도 개발 | Test-driven development | - | TDD
     도메인 주도 설계 | Domain-driven design | - | DDD
+    플랫폼 엔지니어링 | Platform engineering | w
+    사이트 신뢰성 공학 | Site reliability engineering | w | SRE
+    깃옵스 | GitOps | - | | | Argo CD
+    개발·보안 통합 | DevSecOps | - | 데브섹옵스
   소프트웨어 구조 | Software architecture | | 소프트웨어 아키텍처
     마이크로서비스 | Microservices | cso:microservices | MSA;마이크로서비스 아키텍처
     서비스 지향 구조 | Service-oriented architecture | cso:service-oriented_architecture | SOA
@@ -236,6 +432,7 @@
       = | PyCharm | w
       = | Android Studio | w
       = | Xcode | w
+      = | NetBeans | w
     문서 편집형 개발 도구 | Text editors for development | -
       = | Vim | w:Vim (text editor)
       = | Neovim | w
@@ -249,11 +446,19 @@
       = | Gitea | w
       = | Bitbucket | w
       = | Apache Subversion | w | SVN;Subversion
+      = | Perforce Helix Core | ~w:Perforce | Perforce;퍼포스
     통합·배포 자동화 도구 | CI/CD tools | -
       = | Jenkins | w:Jenkins (software) | 젠킨스
       = | GitHub Actions | -
       = | Argo CD | -
       = | Travis CI | w
+      = | Azure DevOps | w:Azure DevOps Server | Team Foundation Server
+      = | TeamCity | w
+      = | CircleCI | -
+      = | Atlassian Bamboo | -
+      = | Flux CD | -
+      = | Tekton | -
+      = | Harness | -
     빌드 자동화 도구 | Build automation tools | -
       = | Apache Maven | w | 메이븐
       = | Gradle | w | 그레이들
@@ -263,14 +468,35 @@
     코드 품질 도구 | Code quality tools | -
       = | SonarQube | w
       = | ESLint | w
-      = | Selenium | w:Selenium (software) | 셀레늄 도구
-      = | JUnit | w
-      = | Apache JMeter | w
     과제 추적 도구 | Issue tracking tools | -
       = | Jira | w:Jira (software) | 지라
       = | Redmine | w | 레드마인
       = | Bugzilla | w
       = | Trello | w
+      = | Asana | ~w:Asana, Inc.
+      = | monday.com | ~w:Monday.com
+      = | Microsoft Project | w
+    산출물 저장소 도구 | Artifact repository tools | -
+      = | Sonatype Nexus Repository | - | Nexus Repository
+      = | JFrog Artifactory | - | Artifactory
+    시험 자동화 도구 | Test automation tools | -
+      = | Playwright | w:Playwright (software)
+      = | Cypress | w:Cypress (software)
+      = | Appium | w
+      = | LoadRunner | w | 로드러너
+      = | Selenium | w:Selenium (software) | 셀레늄 도구
+      = | JUnit | w
+      = | Apache JMeter | w
+    API 개발 도구 | API development tools | -
+      = | Postman | ~w:Postman (software)
+      = | Swagger | w:Swagger (software) | 스웨거
+    로코드 개발 플랫폼 | Low-code development platforms | - | 로우코드;low-code;노코드;no-code
+      = | OutSystems | ~w
+      = | Mendix | ~w
+      = | Microsoft Power Apps | - | Power Apps;Microsoft Power Platform
+    기업용 화면 개발 도구 | Enterprise UI development tools | - | UI 플랫폼
+      넥사크로 | Nexacro | -
+      웹스퀘어 | WebSquare | -
   응용 프로그램 틀 | Application frameworks | -
     = | Spring Framework | w | 스프링 프레임워크
     = | Spring Boot | w | 스프링 부트
@@ -296,7 +522,10 @@
     = | gRPC | w
     = | OpenAPI Specification | w | OpenAPI
     = | SOAP | w
-    = | Model Context Protocol | w | MCP
+    API 게이트웨이 | API gateways | - | API gateway;API management
+      = | Kong Gateway | -
+      = | Apigee | ~w | | | Google Cloud
+      = | MuleSoft Anypoint Platform | ~w:MuleSoft | MuleSoft;뮬소프트 | | Salesforce
   웹 화면 개발 | Web front-end development | -
     = | React | w:React (software) | 리액트
     = | Vue.js | w | 뷰제이에스
@@ -316,14 +545,16 @@
     = | Nginx | w | 엔진엑스
     = | Apache HTTP Server | w | 아파치 웹 서버
     = | Internet Information Services | w | IIS
-    = | HAProxy | w
-    = | Traefik | -
+    웹투비 | WebtoB | -
   웹 애플리케이션 서버 | Web application servers | - | WAS
     = | Apache Tomcat | w | 톰캣
     = | WildFly | w
     = | Oracle WebLogic Server | - | WebLogic
     = | IBM WebSphere Application Server | w | WebSphere
     제우스 WAS | JEUS | -
+    = | JBoss Enterprise Application Platform | w | JBoss EAP
+    = | GlassFish | w
+    = | Eclipse Jetty | w:Jetty (web server) | Jetty
   웹 브라우저 | Web browsers | -
     = | Google Chrome | w | 크롬 브라우저
     = | Firefox | w | 파이어폭스
@@ -333,6 +564,10 @@
     = | WordPress | w | 워드프레스
     = | Drupal | w | 드루팔
     = | Joomla | w
+    = | Adobe Experience Manager | - | AEM
+    = | Sitecore | ~w
+    = | Liferay | ~w
+    = | Contentful | ~w
   모바일 앱 개발 | Mobile app development | cso:mobile_applications
     = | Flutter | w:Flutter (software) | 플러터
     = | React Native | w
@@ -340,20 +575,28 @@
   클라우드 컴퓨팅 | Cloud computing
     클라우드 서비스 모형 | Cloud service models | -
       서비스형 인프라 | Infrastructure as a service | cso:infrastructure_as_a_service_%28iaas%29 | IaaS
+        = | Amazon EC2 | w:Amazon Elastic Compute Cloud | | | Amazon Web Services
       서비스형 플랫폼 | Platform as a service | cso:platform_as_a_service_%28paas%29 | PaaS
       서비스형 소프트웨어 | Software as a service | cso:software_as_a_service | SaaS
       서버리스 컴퓨팅 | Serverless computing | -
+        = | AWS Lambda | w | | | Amazon Web Services
     공용 클라우드 | Public clouds | - | 퍼블릭 클라우드;클라우드 플랫폼
-      = | Amazon Web Services | w | AWS;아마존 웹 서비스
-        = | Amazon EC2 | w:Amazon Elastic Compute Cloud
-        = | Amazon S3 | w
-        = | AWS Lambda | w
+      = | Amazon Web Services | w | AWS;아마존 웹 서비스 | | Amazon DynamoDB;Amazon Redshift
       = | Microsoft Azure | w | 애저
       = | Google Cloud | w:Google Cloud Platform | GCP;구글 클라우드
       네이버 클라우드 | Naver Cloud Platform | -
+      = | Oracle Cloud | w:Oracle Cloud | Oracle Cloud Infrastructure;OCI
+      = | Alibaba Cloud | ~w | 알리바바 클라우드
+      = | Tencent Cloud | ~w | 텐센트 클라우드
+      = | IBM Cloud | w
+      KT 클라우드 | KT Cloud | -
+      NHN 클라우드 | NHN Cloud | -
+      삼성 클라우드 플랫폼 | Samsung Cloud Platform | -
     사설 클라우드 | Private clouds | cso:private_clouds | 프라이빗 클라우드
       = | OpenStack | w | 오픈스택
-      = | Nextcloud | w
+      = | Apache CloudStack | w
+      = | VMware Cloud Foundation | - | VCF
+      = | Nutanix | ~w | 뉴타닉스
   가상화 | Virtualization
     서버 가상화 | Server virtualization | - | 하이퍼바이저;hypervisor
       = | VMware ESXi | ~w | ESXi
@@ -363,7 +606,13 @@
       = | VirtualBox | w
       = | QEMU | w
       = | Xen | w
+      = | VMware vSphere | w | vSphere;vCenter;VMware;브이엠웨어
+      = | Citrix Hypervisor | - | XenServer
+      = | Oracle VM Server | -
     데스크톱 가상화 | Desktop virtualization | - | VDI
+      = | Citrix Virtual Apps and Desktops | ~w:Citrix Virtual Apps | XenApp;XenDesktop
+      = | Omnissa Horizon | w:VMware Horizon | VMware Horizon
+      = | Azure Virtual Desktop | - | | | Microsoft Azure
     컨테이너 기술 | Container technology | -
       컨테이너 실행 환경 | Container runtimes | -
         도커 | Docker | w:Docker (software)
@@ -374,17 +623,28 @@
         = | Red Hat OpenShift | w:OpenShift | OpenShift;오픈시프트
         = | K3s | -
         = | Rancher | -
-        = | Helm | w:Helm (package manager)
-        = | Istio | -
+        = | Amazon Elastic Kubernetes Service | - | Amazon EKS;EKS | | Amazon Web Services;Kubernetes
+        = | Azure Kubernetes Service | - | AKS | | Microsoft Azure;Kubernetes
+        = | Google Kubernetes Engine | - | GKE | | Google Cloud;Kubernetes
+        = | VMware Tanzu | - | |  | Kubernetes
       컨테이너 이미지 저장소 | Container image registries | - | container registry
         = | Harbor | -
         = | Docker Hub | -
+        = | Quay | -
+      쿠버네티스 도구 | Kubernetes tools | - | | 쿠버네티스 위에서 쓰는 배포·통신·확장 도구 | Kubernetes
+        = | Helm | w:Helm (package manager)
+        = | Istio | -
+        = | Envoy | -
+        = | KubeVirt | - | | | Kubernetes
   인프라 자동화 | Infrastructure automation | - | 코드형 인프라;IaC;infrastructure as code
     = | Ansible | w:Ansible (software) | 앤서블
     = | Terraform | w:Terraform (software) | 테라폼
     = | OpenTofu | w
     = | Puppet | w:Puppet (software)
     = | Chef | w:Progress Chef
+    = | Salt | w:Salt (software) | SaltStack
+    = | Pulumi | -
+    = | Red Hat Satellite | w:Satellite (software)
   시스템 감시 도구 | Monitoring and observability tools | - | 관측 가능성;observability
     = | Prometheus | w:Prometheus (software) | 프로메테우스
     = | Grafana | w | 그라파나
@@ -394,15 +654,34 @@
     = | OpenTelemetry | -
     = | Splunk | ~w | 스플렁크
     = | Datadog | ~w
+    애플리케이션 성능 관리 도구 | Application performance management tools | - | application performance monitoring
+      = | Dynatrace | ~w | 다이나트레이스
+      = | New Relic | ~w | 뉴렐릭
+      = | AppDynamics | ~w
+      제니퍼 APM | JENNIFER APM | -
+      시스마스터 | SysMaster | -
+      와탭 | WhaTap | -
+      핀포인트 APM | Pinpoint APM | -
+    = | SolarWinds | ~w | 솔라윈즈
+    = | PRTG Network Monitor | w:Paessler PRTG
+    = | Elastic Stack | - | ELK 스택;ELK Stack;ELK | 엘라스틱서치와 수집·화면 도구를 함께 쓰는 구성을 다루는 자료 | Elasticsearch;Logstash;Kibana
   스토리지 기술 | Storage technology | cso:storage_systems
     분산 스토리지 | Distributed storage | cso:distributed_storage
       = | Ceph | w:Ceph (software)
       = | GlusterFS | ~w:Gluster
-      = | MinIO | w
-      = | Hadoop Distributed File System | - | HDFS
+      = | Lustre | w:Lustre (file system)
+      = | IBM Storage Scale | w:GPFS | GPFS;Spectrum Scale
     디스크 배열 | Disk arrays | cso:disk_arrays
       = | RAID | w | 레이드 구성
+    오브젝트 스토리지 | Object storage systems | - | 객체 저장소
+      = | MinIO | w
+      = | Amazon S3 | w | | | Amazon Web Services
     네트워크 스토리지 | Network storage | - | NAS;SAN
+      = | NetApp ONTAP | w:ONTAP | ONTAP;Data ONTAP
+      = | Pure Storage FlashArray | - | Pure Storage;퓨어스토리지;Everpure
+      = | Dell PowerScale | w:Dell EMC Isilon | Isilon;아이실론
+      = | TrueNAS | w
+      = | Synology DiskStation Manager | ~w:Synology | Synology;시놀로지
     파일 시스템 | File systems | cso:file_systems
       = | ext4 | w:Ext4
       = | XFS | w
@@ -412,11 +691,16 @@
     백업·복구 도구 | Backup and recovery tools | -
       = | Veeam | ~w
       = | Bacula | w
+      = | Veritas NetBackup | - | NetBackup;넷백업
+      = | Commvault | ~w | 컴볼트
+      = | Acronis Cyber Protect | ~w:Acronis | Acronis;아크로니스
+      = | Rubrik | ~w
   고성능 컴퓨팅 | High performance computing | ~cso:high_performance_computing_systems | HPC;슈퍼컴퓨팅
     병렬 컴퓨팅 | Parallel processing | cso:parallel_processing | parallel computing
       = | CUDA | w | 쿠다
       = | OpenMP | w
       = | Message Passing Interface | w
+      = | ROCm | w
     그리드 컴퓨팅 | Grid computing
     작업 관리 시스템 | Cluster workload managers | -
       = | Slurm | w:Slurm Workload Manager
@@ -426,7 +710,21 @@
       = | RabbitMQ | w | 래빗엠큐
       = | Apache ActiveMQ | w
       = | NATS | w:NATS Messaging
+      = | IBM MQ | w | WebSphere MQ;MQSeries
+      = | Amazon Simple Queue Service | w | Amazon SQS | | Amazon Web Services
     합의 알고리즘 | Consensus algorithms | ~cso:consensus_protocols
+    기업 응용 연계 도구 | Enterprise application integration tools | - | EAI;ESB;enterprise service bus
+      = | Apache Camel | w
+      = | TIBCO BusinessWorks | ~w:TIBCO
+      = | webMethods | ~w:WebMethods
+      = | SAP Process Orchestration | - | SAP PI;SAP PO;SAP XI
+      = | Microsoft BizTalk Server | w | BizTalk
+    트랜잭션 처리 모니터 | Transaction processing monitors | - | TP monitor;TP 모니터
+      = | Oracle Tuxedo | w:Tuxedo (software) | Tuxedo;턱시도 미들웨어
+      = | IBM CICS | w:CICS | CICS
+      티맥스 TP | Tmax TP monitor | -
+    분산 조정 서비스 | Distributed coordination services | - | | 분산 시스템의 설정·잠금·선출을 맡는 서비스
+      = | Apache ZooKeeper | w | 주키퍼 | | Hadoop ecosystem
   데이터 센터 | Data centers | - | 전산 센터;IDC
 운영체제 | Operating systems | cso:operating_systems
   리눅스 | Linux | w
@@ -442,11 +740,15 @@
       = | Ubuntu | w | 우분투
       = | Linux Mint | w
       = | Kali Linux | w
+      하모니카 OS | HamoniKR | - | 개방형 운영체제
+      구름 OS | Gooroom | -
     독립 계열 리눅스 | Independent Linux distributions | -
       = | SUSE Linux Enterprise | w
       = | Arch Linux | w
       = | Alpine Linux | w
       = | Gentoo Linux | w
+      = | openSUSE | w
+      = | NixOS | w
   유닉스 | Unix | w
     = | AIX | w:IBM AIX
     = | Oracle Solaris | w | 솔라리스
@@ -457,6 +759,7 @@
     = | Windows 10 | w | 윈도우 10
     = | Windows 11 | w | 윈도우 11
     = | Windows Server | w | 윈도우 서버
+    = | Windows 7 | w | 윈도우 7
   = | macOS | w | 맥OS
   모바일 운영체제 | Mobile operating systems | -
     안드로이드 | Android | w:Android (operating system)
@@ -466,6 +769,7 @@
     = | FreeRTOS | w
     = | VxWorks | w
     = | QNX | w
+    = | Zephyr | w:Zephyr (operating system)
 네트워크 기술 | Network technology | cso:computer_networks | 컴퓨터 네트워크
   네트워크 프로토콜 | Network protocols | cso:network_protocols | 통신 규약
     인터넷 프로토콜 | Internet protocols | cso:internet_protocols
@@ -488,11 +792,17 @@
     경로 제어 | Routing protocols | cso:routing_protocols | 라우팅 프로토콜
       = | Border Gateway Protocol | w | BGP
       = | Open Shortest Path First | w | OSPF
+    구역 분할·가상망 | Network segmentation and overlay | -
+      = | VLAN | w | 가상 랜
+      = | VXLAN | w:Virtual Extensible LAN
+      = | MPLS | w:Multiprotocol Label Switching
   무선 통신 | Wireless communications | cso:wireless_telecommunication_systems
     이동 통신 | Mobile telecommunication | cso:mobile_telecommunication_systems
       = | LTE | w:LTE (telecommunication)
       = | 5G | w | 5세대 이동통신
       = | 6G | w | 6세대 이동통신
+      = | Open RAN | w | 오픈랜
+      사설 5G망 | Private 5G networks | - | 이음5G
     근거리 무선 통신망 | Wireless LAN | cso:wireless_local_area_networks | 무선랜;WLAN
       와이파이 | Wi-Fi | w
     블루투스 | Bluetooth | w
@@ -504,6 +814,15 @@
     라우터 | Routers | cso:routers
     네트워크 스위치 | Network switches | -
     부하 분산기 | Load balancers | - | 로드 밸런서
+      = | F5 BIG-IP | ~w:F5, Inc. | BIG-IP
+      = | Citrix NetScaler | w:NetScaler | NetScaler
+      = | HAProxy | w
+      = | Traefik | -
+    네트워크 장비 운영체제 | Network operating systems | -
+      = | Cisco IOS | w
+      = | Junos OS | w
+      = | Arista EOS | ~w:Arista Networks
+      = | SONiC | w:SONiC (operating system)
   소프트웨어 정의 네트워크 | Software-defined networking | - | SDN
     = | Open vSwitch | w
     = | Cilium | -
@@ -511,6 +830,10 @@
     = | Cloudflare | ~w | 클라우드플레어
     = | Akamai | ~w:Akamai Technologies
   무선 센서 네트워크 | Wireless sensor networks | cso:wireless_sensor_networks
+  이름·주소 관리 서버 | DNS and DHCP servers | -
+    = | BIND | w
+    = | CoreDNS | -
+    = | Unbound | w:Unbound (DNS server)
 사이버보안 | Cybersecurity | cso:computer_security | 사이버 보안;컴퓨터 보안 | 보안 기술과 제품. 조직의 정보보안 업무는 '정보보안'을 쓴다
   암호 기술 | Cryptography
     대칭키 암호 | Symmetric-key cryptography | ~cso:symmetric_encryption
@@ -545,9 +868,21 @@
       = | Active Directory | w | 액티브 디렉터리
       = | Keycloak | w
       = | Okta | ~w:Okta, Inc.
+      = | Microsoft Entra ID | w | Azure Active Directory;Azure AD
+      = | SailPoint | -
+      = | Ping Identity | ~w
+      = | CyberArk | ~w | 사이버아크 | 특권 계정 관리
+      = | HashiCorp Vault | -
   네트워크 보안 기술 | Network security technology | cso:network_security
     방화벽 기술 | Firewalls | cso:firewalls
+      = | Palo Alto Networks PAN-OS | ~w:Palo Alto Networks
+      = | FortiGate | ~w:Fortinet | 포티게이트
+      체크포인트 방화벽 | Check Point Firewall | ~w:Check Point
+      = | pfSense | w
+      시큐아이 블루맥스 | SECUI BLUEMAX | -
     웹 방화벽 | Web application firewalls | - | WAF
+      = | ModSecurity | w
+      와플 웹방화벽 | WAPPLES | -
     침입 탐지 | Intrusion detection | | IDS;침입 탐지 시스템
       = | Snort | w:Snort (software)
       = | Suricata | w:Suricata (software)
@@ -564,7 +899,22 @@
     서비스 거부 공격 | Denial-of-service attacks | cso:denial_of_service_attacks | DDoS;분산 서비스 거부 공격
     보안 정보 이벤트 관리 | Security information and event management | - | SIEM
       = | Wazuh | -
+      = | IBM QRadar | - | QRadar
+      = | ArcSight | -
+      = | Microsoft Sentinel | - | | | Microsoft Azure
+      이글루 SPiDER | IGLOO SPiDER | -
     디지털 포렌식 | Digital forensics | cso:digital_forensics
+    단말 보안 제품 | Endpoint security products | - | 안티바이러스;antivirus software;endpoint detection and response
+      = | CrowdStrike Falcon | ~w:CrowdStrike | CrowdStrike;크라우드스트라이크
+      = | SentinelOne | ~w
+      = | Microsoft Defender | w:Microsoft Defender Antivirus | Windows Defender
+      = | Symantec Endpoint Protection | w
+      = | Kaspersky Endpoint Security | ~w:Kaspersky Lab | Kaspersky;카스퍼스키
+      안랩 V3 | AhnLab V3 | -
+      알약 백신 | ALYac | -
+    보안 자동화·대응 | Security orchestration and response | - | SOAR
+    위협 정보 공유 | Threat intelligence sharing | - | 위협 인텔리전스;CTI
+      = | MISP | ~w:MISP Threat Sharing
   취약점 관리 | Vulnerability management | -
     침투 시험 | Penetration testing | - | 모의 해킹
     취약점 식별 체계 | Vulnerability identification standards | -
@@ -578,10 +928,29 @@
       = | Burp Suite | w
       = | OpenVAS | w
       = | Trivy | -
+      = | Nessus | w:Nessus (software)
+      = | Qualys | ~w
+      = | OpenText Fortify | ~w:Fortify Software | Fortify;포티파이
+      = | Checkmarx | ~w
+      = | Snyk | ~w
+      스패로우 | Sparrow SAST | - | | 소스 코드 보안 약점 진단
   개인정보 보호 기술 | Privacy-enhancing technologies | cso:privacy_preserving | 프라이버시 강화 기술
     데이터 비식별화 | Data de-identification | cso:anonymization | 익명화;anonymization
     차등 정보보호 | Differential privacy
     동형 암호 | Homomorphic encryption
+  보안 표준·인증 | Security standards and certification | -
+    = | ISO/IEC 27001 | w | ISMS 국제 표준
+    정보보호 및 개인정보보호 관리체계 | ISMS-P | - | ISMS-P 인증
+    공통평가기준 | Common Criteria | w | CC 인증
+    클라우드 보안인증 | Cloud Security Assurance Program | - | CSAP
+    = | NIST Cybersecurity Framework | w | NIST CSF
+    = | PCI DSS | w:Payment Card Industry Data Security Standard
+    = | FIPS 140 | w:FIPS 140 | FIPS 140-3
+    = | MITRE ATT&CK | w:ATT&CK
+    = | OWASP Top Ten | ~w:OWASP | OWASP;OWASP Top 10
+  문서 보안 제품 | Document rights management products | - | 문서 암호화
+    파수 문서 보안 | Fasoo Enterprise DRM | -
+    마크애니 문서 보안 | MarkAny Document SAFER | - | 마크애니
 컴퓨터 하드웨어 | Computer hardware
   프로세서 | Processors | cso:microprocessor_chips
     중앙 처리 장치 | Central processing units | - | CPU
@@ -589,8 +958,15 @@
       ARM 구조 | ARM architecture | w:ARM architecture family
       = | RISC-V | w
     그래픽 처리 장치 | Graphics processing units | cso:graphics_processing_unit | GPU
-    신경망 처리 장치 | Neural processing units | - | NPU;AI 반도체
+      = | NVIDIA H100 | -
+      = | AMD Instinct | w
     = | FPGA | cso:field_programmable_gate_arrays | field-programmable gate array
+    AI 가속기 | AI accelerators | - | 인공지능 가속기 | | Graphics processing units
+      = | Intel Gaudi | -
+      신경망 처리 장치 | Neural processing units | - | NPU;AI 반도체
+        = | Tensor Processing Unit | w | TPU
+        퓨리오사 NPU | Furiosa NPU | - | 퓨리오사AI;FuriosaAI
+        리벨리온 NPU | Rebellions NPU | - | 리벨리온
   메모리 장치 | Memory devices | -
     디램 | Dynamic random-access memory | w
     플래시 메모리 | Flash memory | w
@@ -599,9 +975,17 @@
     반도체 저장 장치 | Solid-state drives | w:Solid-state drive | SSD
     하드 디스크 | Hard disk drives | w:Hard disk drive | HDD
   서버 장비 | Server hardware | -
+    메인프레임 | Mainframe computers | ~w:Mainframe computer
+      = | IBM Z | w | System z;zSeries
+    = | IBM Power Systems | w | pSeries
+    = | HPE ProLiant | w:ProLiant | ProLiant;프로라이언트
+    = | Dell PowerEdge | w:Dell PowerEdge | PowerEdge;파워엣지
+    = | Cisco Unified Computing System | w | Cisco UCS
+    = | NVIDIA DGX | w:Nvidia DGX
   내장형 시스템 | Embedded systems | cso:embedded_systems | 임베디드 시스템
     = | Arduino | w | 아두이노
     = | Raspberry Pi | w | 라즈베리 파이
+    = | AUTOSAR | w
 사용자 경험·그래픽 | User experience and graphics | -
   인간-컴퓨터 상호작용 | Human-computer interaction | cso:human_computer_interaction | HCI
     사용자 인터페이스 | User interfaces | cso:user_interfaces
@@ -615,6 +999,8 @@
     가상 현실 | Virtual reality
     증강 현실 | Augmented reality
     메타버스 | Metaverse | -
+    = | Meta Quest | w | 메타 퀘스트
+    = | Apple Vision Pro | w
   게임 엔진 | Game engines | -
     유니티 엔진 | Unity | w:Unity (game engine)
     언리얼 엔진 | Unreal Engine | w
@@ -622,19 +1008,54 @@
   디자인 도구 | Design tools | -
     = | Figma | w:Figma | 피그마
     = | Adobe Photoshop | w | 포토샵
-    = | AutoCAD | w | 오토캐드
+    = | Adobe Illustrator | w | 일러스트레이터
+    = | Adobe InDesign | w | 인디자인
+    = | Adobe Premiere Pro | w | 프리미어 프로
+    = | Adobe After Effects | w | 애프터 이펙트
+    = | Canva | ~w | 캔바
 업무용 정보시스템 | Enterprise information systems | cso:enterprise_information_system
   전사적 자원 관리 제품 | Enterprise resource planning products | cso:enterprise_resource_planning | ERP
-    = | SAP S/4HANA | w
     = | Odoo | w
+    = | Oracle E-Business Suite | - | Oracle EBS;오라클 EBS
+    = | Oracle Fusion Cloud ERP | w:Oracle Cloud Enterprise Resource Planning | Oracle Cloud ERP
+    = | Oracle NetSuite | ~w:NetSuite | NetSuite;넷스위트
+    = | PeopleSoft | ~w | 피플소프트
+    = | JD Edwards EnterpriseOne | ~w:JD Edwards | JD Edwards
+    = | Microsoft Dynamics 365 | w | Dynamics 365;Microsoft Dynamics AX
+    = | Infor CloudSuite | ~w:Infor | Infor;인포 ERP
+    = | IFS Cloud | ~w:IFS AB
+    = | Epicor Kinetic | ~w:Epicor | Epicor
+    = | ERPNext | w
+    더존 아마란스 10 | Douzone Amaranth 10 | - | 아마란스 10
+    더존 iCUBE | Douzone iCUBE | - | 아이큐브 ERP
+    영림원 K-System | Younglimwon K-System | - | K-System Ace
+    이카운트 ERP | ECOUNT ERP | - | 이카운트
+    = | SAP | - | 에스에이피 | SAP ERP 제품을 통틀어 다루는 자료. 회사 자체는 'SAP(회사)'를 쓴다
+      = | SAP S/4HANA | w
+      = | SAP ERP | w | SAP ECC;SAP R/3 | S/4HANA 이전 세대 SAP ERP(ECC·R/3) 자료 | SAP S/4HANA;ABAP
+      = | SAP Business One | - | | 중소기업용 SAP ERP
   고객 관계 관리 시스템 | CRM systems | -
     = | Salesforce | ~w | 세일즈포스
+    = | HubSpot | ~w | 허브스팟
+    = | Oracle Siebel CRM | ~w:Siebel Systems | Siebel;시벨
+    = | Zoho CRM | ~w:Zoho Corporation | Zoho
+    = | SugarCRM | ~w
+    = | Zendesk | ~w | 젠데스크
   그룹웨어·협업 도구 | Groupware and collaboration tools | cso:groupware | 그룹웨어;협업 도구
     = | Slack | w:Slack (software) | 슬랙
     = | Microsoft Teams | w
     = | Mattermost | w
     = | Zoom | w:Zoom (software)
     = | Notion | w:Notion (productivity software) | 노션
+    네이버웍스 | NAVER WORKS | - | LINE WORKS;라인웍스
+    카카오워크 | Kakao Work | -
+    잔디 메신저 | JANDI | -
+    하이웍스 | hiworks | - | 가비아 하이웍스
+    다우오피스 | DaouOffice | -
+    = | HCL Notes | w | Lotus Notes;로터스 노츠
+    = | Microsoft Exchange Server | w | Exchange Server
+    = | Cisco Webex | ~w:Webex | Webex;웹엑스
+    = | Google Meet | w | 구글 미트
   지식 관리 시스템 | Knowledge management systems | cso:knowledge_management_system | KMS
     = | Confluence | w:Confluence (software) | 컨플루언스
     = | Wiki.js | -
@@ -648,32 +1069,263 @@
     = | LibreOffice | w | 리브레오피스
     한컴오피스 | Hancom Office | - | 한글과컴퓨터 오피스
     = | Google Workspace | w
+    = | Adobe Acrobat | w | 아크로뱃
+    폴라리스 오피스 | Polaris Office | w
   업무 처리 관리 | Business process management | cso:business_process_management | BPM
     로봇 프로세스 자동화 | Robotic process automation | - | RPA
+      = | UiPath | ~w | 유아이패스
+      = | Automation Anywhere | ~w
+      = | Blue Prism | ~w | 블루프리즘
+      = | Microsoft Power Automate | w | Power Automate
+    업무 처리 관리 제품 | Business process management products | -
+      = | Camunda | w | 카문다
+      = | Appian | ~w:Appian Corporation
+      = | Pega Platform | ~w:Pegasystems
+      = | jBPM | -
   제품 수명 주기 관리 | Product lifecycle management technology | - | PLM
-  제조 실행 시스템 | Manufacturing execution systems | - | MES
-  지리정보시스템 | Geographic information systems | cso:geographic_information_system | GIS
-    = | QGIS | w
-    = | ArcGIS | w
-    = | PostGIS | w
+    = | Siemens Teamcenter | - | Teamcenter;팀센터
+    = | PTC Windchill | w:Windchill (software) | Windchill;윈칠
+    = | Dassault ENOVIA | - | ENOVIA;에노비아
+    = | Aras Innovator | ~w:Aras Corp
+  인사 관리 제품 | Human resource management products | - | HCM;human capital management
+    = | Workday | ~w:Workday, Inc. | 워크데이
+    = | SAP SuccessFactors | ~w:SuccessFactors | SuccessFactors;석세스팩터스
+  마케팅·광고 도구 | Marketing technology products | - | 마테크;martech
+    = | Adobe Marketo Engage | ~w:Marketo | Marketo;마케토
+    = | Google Analytics | w | 구글 애널리틱스
+    = | Adobe Analytics | -
+    = | Braze | ~w:Braze, Inc.
+    = | Mailchimp | ~w | 메일침프
+  상담 센터 제품 | Contact center products | -
+    = | Genesys Cloud | ~w:Genesys (company) | 제네시스 컨택센터
+    = | Avaya Aura | ~w:Avaya | Avaya;어바이어
+    = | Amazon Connect | - | | | Amazon Web Services
+  공급망·구매 관리 제품 | Supply chain and procurement products | - | SRM;전자 구매
+    = | SAP Ariba | ~w | Ariba;아리바 구매
+    = | SAP Integrated Business Planning | - | SAP IBP;SAP APO
+    = | Blue Yonder | ~w | JDA Software;블루욘더
+    = | Kinaxis Maestro | ~w:Kinaxis | Kinaxis;RapidResponse
+    = | o9 Solutions | - | o9
+    = | Manhattan Active | -
+    = | Coupa | ~w
+    엠로 스마트스위트 | EMRO SMART Suite | -
+  IT 서비스 관리 제품 | IT service management products | - | 서비스 데스크;service desk
+    = | ServiceNow | ~w | 서비스나우
+    = | BMC Helix ITSM | ~w:BMC Software | BMC Remedy;Remedy
+    = | Jira Service Management | - | |  | Jira
+    = | GLPI | w
+  기업 콘텐츠 관리 제품 | Enterprise content management products | - | 문서 관리 제품
+    = | Microsoft SharePoint | w:SharePoint | SharePoint;셰어포인트
+    = | OpenText Documentum | - | Documentum;다큐멘텀
+    = | IBM FileNet | ~w:FileNet | FileNet;파일넷
+    = | Alfresco | ~w:Alfresco Software
+    = | Box | ~w:Box (company)
+    = | Dropbox | w | 드롭박스
+    = | Google Drive | w | 구글 드라이브
+    = | Microsoft OneDrive | w:OneDrive | OneDrive;원드라이브
+    = | Nextcloud | w
+  전자 계약 서비스 | Electronic contract services | - | 전자 서명 서비스
+    = | DocuSign | ~w:Docusign | 도큐사인
+    모두싸인 | Modusign | -
+  전자상거래 솔루션 | E-commerce platforms | - | 쇼핑몰 솔루션
+    = | Shopify | ~w | 쇼피파이
+    = | Adobe Commerce | w:Magento | Magento;마젠토
+    = | WooCommerce | w | 우커머스 | | WordPress
+    = | SAP Commerce Cloud | ~w:Hybris (company) | SAP Hybris;Hybris
+    카페24 | Cafe24 | -
 융합·신기술 | Emerging technology | -
   사물 인터넷 | Internet of things | cso:internet_of_things | IoT
     디지털 트윈 | Digital twins | -
+      = | NVIDIA Omniverse | w:Nvidia Omniverse
     스마트 홈 | Smart homes | cso:smart_homes
     스마트 시티 | Smart cities | cso:smart_cities
     스마트 공장 | Smart factories | ~cso:smart_manufacturing
+    사물 인터넷 플랫폼 | Internet of things platforms | - | IoT 플랫폼
+      = | AWS IoT Core | - | | | Amazon Web Services
+      = | Azure IoT Hub | - | | | Microsoft Azure
+      = | PTC ThingWorx | - | ThingWorx
+      = | Home Assistant | w
+      = | SmartThings | ~w | 스마트싱스
+      = | ThingsBoard | -
+      = | Matter | w:Matter (standard)
   로봇 공학 | Robotics | | 로보틱스
     = | Robot Operating System | w
     자율 주행 | Autonomous driving | cso:autonomous_driving
     무인 항공기 | Unmanned aerial vehicles | - | 드론;drone
+    산업용 로봇 | Industrial robots | w:Industrial robot
+    협동 로봇 | Collaborative robots | w:Cobot | 코봇
+    휴머노이드 로봇 | Humanoid robots | w:Humanoid robot
   블록체인 | Blockchain
     스마트 계약 | Smart contracts | cso:smart_contracts
     암호화폐 | Cryptocurrencies | cso:cryptocurrencies | 가상자산
       비트코인 | Bitcoin | w
       이더리움 | Ethereum | w
+      스테이블코인 | Stablecoins | w:Stablecoin
     = | Hyperledger Fabric | -
+    = | Solana | w:Solana (blockchain platform) | 솔라나
+    중앙은행 디지털 화폐 | Central bank digital currency | w:Central bank digital currency | CBDC
+    대체 불가 토큰 | Non-fungible tokens | w:Non-fungible token | NFT
+    분산 신원증명 | Decentralized identity | ~w:Decentralized identifier | DID
   양자 컴퓨팅 | Quantum computing | -
     양자 알고리즘 | Quantum algorithms | -
     = | Qiskit | w
+    = | Cirq | w
+    = | IBM Quantum Platform | w
   3차원 프린팅 | 3D printing | - | 적층 제조;additive manufacturing
   뇌-컴퓨터 인터페이스 | Brain-computer interfaces | cso:brain-computer_interfaces | BCI
+산업·전문 분야 시스템 | Industry and specialist systems | - | | 특정 산업이나 전문 분야에서만 쓰는 시스템. 회사 공통 업무는 '업무용 정보시스템'을 쓴다
+  금융 업무 시스템 | Financial industry systems | -
+    코어뱅킹 제품 | Core banking products | - | 계정계;core banking
+      = | Temenos Transact | - | Temenos;테메노스;Temenos T24
+      = | Infosys Finacle | w:Finacle | Finacle
+      = | Oracle FLEXCUBE | - | FLEXCUBE
+      = | Avaloq | ~w
+    자본시장 시스템 | Capital markets systems | -
+      = | Murex MX.3 | ~w:Murex (financial software) | Murex;뮤렉스
+      = | Bloomberg Terminal | w | 블룸버그 단말기
+    금융 전문·결제망 | Financial messaging and payment networks | -
+      스위프트 금융 전문망 | SWIFT messaging network | ~w:SWIFT
+      = | ISO 20022 | w
+      = | Financial Information eXchange | w | FIX 프로토콜
+    결제 대행 서비스 | Payment service platforms | - | 전자 지급 결제 대행
+      = | Stripe | ~w:Stripe, Inc.
+      = | PayPal | ~w | 페이팔
+      토스페이먼츠 | Toss Payments | -
+  의료 정보 시스템 | Health information systems | - | 병원 정보 시스템;HIS;hospital information system
+    전자 의무 기록 제품 | Electronic medical record products | - | EMR;EHR;전자 의무 기록
+      = | Epic EHR | ~w:Epic Systems
+      = | Oracle Health | ~w | Cerner;서너
+      = | OpenMRS | w
+    의료 영상 저장 전송 시스템 | Picture archiving and communication systems | - | PACS
+    의료 정보 표준 | Health data standards | -
+      = | DICOM | w
+      = | HL7 FHIR | w:Fast Healthcare Interoperability Resources | FHIR
+      = | Health Level Seven | ~w:Health Level 7 | HL7
+      = | SNOMED CT | w
+  산업 제어·자동화 시스템 | Industrial control and automation systems | - | 산업 제어 시스템;ICS;공장 자동화;OT
+    감시 제어 시스템 | Supervisory control and data acquisition | - | SCADA
+      = | SIMATIC WinCC | w:WinCC | WinCC
+      = | AVEVA InTouch HMI | - | Wonderware;원더웨어
+      = | Ignition SCADA | -
+    프로그램형 논리 제어기 | Programmable logic controllers | - | PLC
+      = | SIMATIC S7 | ~w:Simatic
+      = | Rockwell ControlLogix | ~w:Rockwell Automation
+      = | Mitsubishi MELSEC | - | 멜섹
+      LS일렉트릭 PLC | LS ELECTRIC PLC | -
+    공정 데이터 이력 관리 | Process historians | - | process historian
+      = | AVEVA PI System | ~w:OSIsoft | OSIsoft PI;PI System
+    산업 통신 규격 | Industrial communication standards | -
+      = | OPC Unified Architecture | w | OPC UA
+      = | Modbus | w | 모드버스
+      = | PROFINET | w:Profinet
+      = | EtherCAT | w
+    = | LabVIEW | w | 랩뷰
+  제조 실행 시스템 | Manufacturing execution systems | - | MES
+    = | Siemens Opcenter | - | SIMATIC IT;Camstar
+    = | SAP Digital Manufacturing | - | SAP ME
+    = | DELMIA Apriso | - | Apriso
+    미라콤 넥스플랜트 MES | Nexplant MESplus | -
+  공학 설계·해석 소프트웨어 | Engineering design and analysis software | - | 설계 소프트웨어
+    컴퓨터 지원 설계 도구 | Computer-aided design tools | - | CAD;컴퓨터 지원 설계
+      = | CATIA | w | 카티아
+      = | SolidWorks | w | 솔리드웍스
+      = | Siemens NX | w
+      = | PTC Creo | w | Pro/ENGINEER;크레오
+      = | Autodesk Inventor | w
+      = | FreeCAD | w
+      = | AutoCAD | w | 오토캐드
+      = | SketchUp | w | 스케치업
+    건물 정보 모델링 도구 | Building information modeling tools | - | BIM;건물 정보 모델링
+      = | Autodesk Revit | w | Revit;레빗
+      = | Archicad | w | 아키캐드
+      = | Navisworks | w
+    공학 해석 도구 | Computer-aided engineering tools | - | CAE;유한 요소 해석
+      = | Ansys | ~w | 앤시스
+      = | Abaqus | w | 아바쿠스 해석
+      = | COMSOL Multiphysics | w | 콤솔
+      = | Simulink | w | 시뮬링크 | | MATLAB
+      = | OpenFOAM | w
+      마이다스 구조 해석 | MIDAS structural analysis | -
+    전자 설계 자동화 도구 | Electronic design automation tools | - | EDA;반도체 설계 도구
+      = | Cadence Virtuoso | ~w:Cadence Design Systems
+      = | Synopsys Design Compiler | ~w:Synopsys | 시놉시스 설계 도구
+      = | Altium Designer | w
+      = | KiCad | w
+      = | AMD Vivado | w:Vivado | Vivado;Xilinx Vivado
+  지리정보시스템 | Geographic information systems | cso:geographic_information_system | GIS
+    = | QGIS | w
+    = | ArcGIS | w
+    = | PostGIS | w
+    = | GeoServer | w
+    = | Google Earth | w | 구글 어스
+  학습 관리 시스템 | Learning management systems | - | LMS
+    = | Moodle | w | 무들
+    = | Canvas LMS | ~w:Instructure
+    = | Blackboard Learn | w
+관련 회사 | Related companies | - | | 제품에 이어 두는 회사 이름. 회사 자체를 다룰 때만 쓰고, 제품 자료는 기술이나 제품 이름을 쓴다
+  SAP(회사) | SAP SE | w:SAP | | 회사 SAP 자체를 다루는 자료. ERP 제품은 'SAP'을 쓴다 | SAP;SAP HANA;SAP Adaptive Server Enterprise;SAP BW;SAP BusinessObjects;SAP Process Orchestration;SAP SuccessFactors;SAP Ariba;SAP Integrated Business Planning;SAP Commerce Cloud;SAP Digital Manufacturing;ABAP
+  오라클(회사) | Oracle Corporation | w | | 회사 오라클 자체를 다루는 자료. 데이터베이스는 'Oracle Database'를 쓴다 | Oracle Database;MySQL;Oracle WebLogic Server;Oracle Solaris;Oracle Linux;VirtualBox;Oracle GoldenGate;Oracle Exadata;Oracle Analytics;Oracle Cloud;Oracle VM Server;Oracle Tuxedo;Oracle E-Business Suite;Oracle Fusion Cloud ERP;Oracle NetSuite;PeopleSoft;JD Edwards EnterpriseOne;Oracle Siebel CRM;Oracle FLEXCUBE;Oracle Health
+  클라우데라(회사) | Cloudera Inc. | w:Cloudera | | 회사 클라우데라 자체를 다루는 자료. 제품은 'Cloudera'를 쓴다 | Cloudera;Hortonworks Data Platform;Apache Impala;Cloudera Hue
+  VMware(회사) | VMware company | w:VMware | | 회사 VMware 자체를 다루는 자료. 가상화 제품은 'VMware vSphere'를 쓴다 | VMware vSphere;VMware ESXi;VMware Cloud Foundation;VMware Tanzu
+  Salesforce(회사) | Salesforce Inc. | w:Salesforce | | 회사 세일즈포스 자체를 다루는 자료. CRM 제품은 'Salesforce'를 쓴다 | Salesforce;Tableau;Slack;MuleSoft Anypoint Platform
+  = | Microsoft | w | 마이크로소프트 | | .NET;Active Directory;AutoGen;Azure DevOps;GitHub;Hyper-V;Microsoft Access;Microsoft Azure;Microsoft BizTalk Server;Microsoft Copilot;Microsoft Defender;Microsoft Dynamics 365;Microsoft Edge;Microsoft Entra ID;Microsoft Exchange Server;Microsoft Office;Microsoft OneDrive;Microsoft Power Apps;Microsoft Power Automate;Microsoft Power BI;Microsoft Project;Microsoft Purview;Microsoft SQL Server;Microsoft SharePoint;Microsoft Teams;Microsoft Windows;Phi;Semantic Kernel;Visual Studio
+  = | IBM | w | 아이비엠 | | AIX;IBM CICS;IBM Cloud;IBM Cognos Analytics;IBM Db2;IBM FileNet;IBM Granite;IBM InfoSphere DataStage;IBM Informix;IBM MQ;IBM Netezza;IBM Power Systems;IBM QRadar;IBM Quantum Platform;IBM Storage Scale;IBM WebSphere Application Server;IBM Z;IBM watsonx;SPSS;webMethods
+  = | Google | w | 구글 | | Android;Gemini;Gemma;Google Analytics;Google Chrome;Google Cloud;Google Drive;Google Earth;Google Meet;Google Translate;Google Workspace;MediaPipe;NotebookLM;Tensor Processing Unit;TensorFlow;Veo
+  = | Red Hat | w | 레드햇 | | Ansible;JBoss Enterprise Application Platform;Quay;Red Hat Enterprise Linux;Red Hat OpenShift;Red Hat Satellite
+  = | Broadcom | w | 브로드컴 | | Symantec Endpoint Protection
+  = | Cisco | w | 시스코 | | AppDynamics;Cisco IOS;Cisco Unified Computing System;Cisco Webex;Splunk
+  = | Juniper Networks | w | 주니퍼 네트웍스 | | Junos OS
+  = | Hewlett Packard Enterprise | w | HPE | | HP-UX;HPE ProLiant;MapR
+  = | Dell Technologies | w | 델 테크놀로지스;Dell EMC | | Dell PowerEdge;Dell PowerScale
+  = | NetApp | w | 넷앱 | | NetApp ONTAP
+  = | Hitachi Vantara | - | 히타치 밴타라 | | Pentaho
+  = | Citrix | w:Citrix Systems | 시트릭스 | | Citrix Hypervisor;Citrix NetScaler;Citrix Virtual Apps and Desktops
+  = | NVIDIA | w:Nvidia | 엔비디아 | | CUDA;NVIDIA DGX;NVIDIA H100;NVIDIA NIM;NVIDIA Omniverse;NVIDIA Triton Inference Server;RAPIDS;TensorRT
+  = | Atlassian | w | 아틀라시안 | | Atlassian Bamboo;Bitbucket;Confluence;Jira;Jira Service Management;Trello
+  = | HashiCorp | w | 하시코프 | | HashiCorp Vault;Terraform
+  = | OpenText | w | 오픈텍스트 | | ArcSight;LoadRunner;OpenText Documentum;OpenText Fortify
+  = | Informatica | w | 인포매티카 | | Informatica PowerCenter
+  = | Adobe | w:Adobe Inc. | 어도비 | | Adobe Acrobat;Adobe After Effects;Adobe Analytics;Adobe Commerce;Adobe Experience Manager;Adobe Illustrator;Adobe InDesign;Adobe Marketo Engage;Adobe Photoshop;Adobe Premiere Pro
+  = | Autodesk | w | 오토데스크 | | AutoCAD;Autodesk Inventor;Autodesk Revit;Navisworks
+  지멘스 그룹 | Siemens AG | w:Siemens | 지멘스 | | Mendix;SIMATIC S7;SIMATIC WinCC;Siemens NX;Siemens Opcenter;Siemens Teamcenter
+  = | Dassault Systèmes | w | 다쏘시스템 | | Abaqus;CATIA;DELMIA Apriso;Dassault ENOVIA;SolidWorks
+  = | PTC | w:PTC (software company) | |  | PTC Creo;PTC ThingWorx;PTC Windchill
+  = | OpenAI | w | 오픈AI | | ChatGPT;GPT;OpenAI Codex;Sora
+  = | Anthropic | w | 앤트로픽 | | Claude;Claude Code
+  = | Meta | w:Meta Platforms | 메타 플랫폼스 | | Llama;Meta Quest;PyTorch;React
+  = | Intel | w | 인텔 | | Intel Gaudi;OpenVINO
+  = | AMD | w | |  | AMD Instinct;AMD Vivado;ROCm
+  티맥스소프트 | TmaxSoft | w | 티맥스 | | JEUS;Tibero;Tmax TP monitor;WebtoB
+  더존비즈온 | Douzone Bizon | - | 더존 | | Douzone Amaranth 10;Douzone iCUBE
+  한글과컴퓨터 | Hancom | w | 한컴 | | Hancom Office
+  안랩 | AhnLab | - | |  | AhnLab V3
+  삼성SDS | Samsung SDS | w | 삼성에스디에스 | | EMRO SMART Suite;Samsung Cloud Platform
+  네이버 | Naver | w:Naver Corporation | |  | CLOVA OCR;HyperCLOVA X;NAVER WORKS;Naver Cloud Platform;Papago;Pinpoint APM
+  카카오 | Kakao | w | |  | Kakao Work;Kanana
+  = | Fortinet | w | 포티넷 | | FortiGate
+  = | Palo Alto Networks | w | 팔로알토 네트웍스 | | Palo Alto Networks PAN-OS
+  = | Check Point Software | w:Check Point | Check Point;체크포인트 | | Check Point Firewall
+  = | Synopsys | w | 시놉시스 | | Synopsys Design Compiler
+  = | Cadence Design Systems | w | Cadence;케이던스 | | Cadence Virtuoso
+  = | Rockwell Automation | w | 로크웰 오토메이션 | | Rockwell ControlLogix
+  = | Arista Networks | w | 아리스타 | | Arista EOS
+  = | TIBCO Software | w:TIBCO | TIBCO;팁코 | | TIBCO BusinessWorks;TIBCO Spotfire
+  = | Genesys | w:Genesys (company) | 제네시스 | | Genesys Cloud
+  = | Epic Systems | w | | | Epic EHR
+  = | Pegasystems | w | 페가시스템즈 | | Pega Platform
+  시큐아이 | SECUI | - | | | SECUI BLUEMAX
+  펜타시큐리티 | Penta Security | - | | | WAPPLES
+  이글루코퍼레이션 | IGLOO Corporation | - | 이글루시큐리티 | | IGLOO SPiDER
+  파수 | Fasoo | - | 파수AI | | Fasoo Enterprise DRM
+  투비소프트 | TOBESOFT | - | | | Nexacro
+  인스웨이브 | Inswave | - | | | WebSquare
+  제니퍼소프트 | JenniferSoft | - | | | JENNIFER APM
+  와탭랩스 | WhaTap Labs | - | | | WhaTap
+  엠로 | EMRO | - | | | EMRO SMART Suite
+  미라콤아이앤씨 | Miracom | - | 미라콤 | | Nexplant MESplus
+  영림원소프트랩 | Younglimwon Soft Lab | - | 영림원 | | Younglimwon K-System
+  업스테이지 | Upstage | - | | | Upstage Solar
+  LG AI연구원 | LG AI Research | - | | | EXAONE
+  SK텔레콤 | SK Telecom | - | SKT | | A.X
+  NC AI | NC AI | - | | | VARCO
+  마크애니 | MarkAny | - | | | MarkAny Document SAFER

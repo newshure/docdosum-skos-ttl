@@ -7,7 +7,7 @@ W3C SKOS 표준을 따르는 Turtle 개념체계 세트. 독도섬(docdosum) 태
 | 경로 | 내용 |
 |---|---|
 | vocab/foundation/ | 기초 공통코드: country(ISO 3166-1, 249), language(ISO 639-1, 183), currency(ISO 4217, 178), mime(IANA, 2,369), units(SI 브로슈어 v4.01, 59) |
-| vocab/domains/ | 분야별 체계: document-type(문서·자료 유형, 102), it-technology(정보기술 분야~제품명, 676), software-function(소프트웨어 기능·형태·계층, 181), subject(학문·주제, 269), industry(산업, 240) |
+| vocab/domains/ | 분야별 체계: document-type(문서·자료 유형, 102), it-technology(정보기술 분야~제품명, 1,327), software-function(소프트웨어 기능·형태·계층, 181), subject(학문·주제, 269), industry(산업, 240) |
 | vocab/mappings/ | 체계 간 매핑 (예정) |
 | tools/ | 생성·검증 스크립트 |
 
