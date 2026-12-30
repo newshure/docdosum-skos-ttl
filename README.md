@@ -14,7 +14,10 @@ W3C SKOS 표준을 따르는 Turtle 개념체계 세트. 독도섬(docdosum) 태
 ## 규칙 요약
 
 - 파일 1개 = skos:ConceptScheme 1개, 레이블 @ko + @en
-- 파일 맨 앞줄은 키 주석 `# docdosum-key: <키>` (키 = 실제 개념 체계의 이름 = ConceptScheme IRI `https://vocab.theknowledges.net/skos/<체계>/` 의 `<체계>`, 예: `# docdosum-key: it-technology`). 파일 이름도 `<체계>.ttl`, 머리는 `tools/headers/<체계>.ttl`
+- 파일 맨 첫 줄은 키 `# docdosum-key: <이름>_<키>` (예: `# docdosum-key: 정보기술 분류_cfd18c97bb75`). 기준: docdosum `docs/development/ttl-key-rules.md`
+  - 키: 소문자 16진수 12자리, 무작위로 한 번 만들어 `tools/headers/<체계>.ttl` 첫 줄에 고정 (`openssl rand -hex 6`). 이름·파일·IRI 를 바꿔도 키는 그대로, 체계를 갈라 새로 만들 때만 새 키
+  - 이름 부분: 체계의 prefLabel@ko (사람이 알아보는 용도, 비교에 쓰지 않음, 100자 이하)
+  - `tools/validate.sh` 가 모양·중복·이전 판(기본: 가장 최근 태그, `KEY_BASE=<ref>`)과 같은지 검사
 - 네임스페이스: `https://vocab.theknowledges.net/skos/<체계>/` — 파일 머리의 `@prefix` 한 줄로 교체
 - 외부 표준은 참고만 하고 자체 개념으로 만든 뒤 `skos:exactMatch` 로 원본에 잇는다
 - prefLabel@ko 는 세트 전체에서 유일 (독도섬: 같은 이름 = 같은 태그)

@@ -1,4 +1,4 @@
-# docdosum-key: mime
+# docdosum-key: 미디어 타입_e3a3af5cc560
 # 미디어 타입 (Media types, MIME) — SKOS ConceptScheme
 # 생성: tools/build.sh (직접 고치지 말 것 — tools/headers, tools/lists 를 고친다)
 # 네임스페이스를 바꾸려면 아래 mime: 한 줄만 바꾼다.

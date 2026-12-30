@@ -1,4 +1,4 @@
-# docdosum-key: software-function
+# docdosum-key: 소프트웨어 기능·형태_a5d547d57a3c
 # 소프트웨어 기능·형태 (Software functions and roles) — SKOS ConceptScheme
 # 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/software-function.txt 를 고친다)
 # 네임스페이스를 바꾸려면 아래 swfn: 한 줄만 바꾼다.

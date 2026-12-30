@@ -1,4 +1,4 @@
-# docdosum-key: language
+# docdosum-key: 언어_58edd303268d
 # 언어 (Languages) — SKOS ConceptScheme
 # 생성: tools/build.sh (직접 고치지 말 것 — tools/headers, tools/lists, overrides 를 고친다)
 # 네임스페이스를 바꾸려면 아래 lang: 한 줄만 바꾼다.

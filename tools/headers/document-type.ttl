@@ -1,4 +1,4 @@
-# docdosum-key: document-type
+# docdosum-key: 문서·자료 유형_2eaa2d53a917
 # 문서·자료 유형 (Document and resource types) — SKOS ConceptScheme
 # 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/document-type.txt 를 고친다)
 # 네임스페이스를 바꾸려면 아래 doctype: 한 줄만 바꾼다.

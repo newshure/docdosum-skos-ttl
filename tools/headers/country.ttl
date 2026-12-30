@@ -1,4 +1,4 @@
-# docdosum-key: country
+# docdosum-key: 국가·지역_17bf6a6b5b0d
 # 국가·지역 (Countries and territories) — SKOS ConceptScheme
 # 생성: tools/build.sh (직접 고치지 말 것 — tools/headers, tools/lists, overrides 를 고친다)
 # 네임스페이스를 바꾸려면 아래 cty: 한 줄만 바꾼다.

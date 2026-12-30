@@ -1,4 +1,4 @@
-# docdosum-key: it-technology
+# docdosum-key: 정보기술 분류_cfd18c97bb75
 # 정보기술 분류 (Information technology classification) — SKOS ConceptScheme
 # 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/it-technology.txt 를 고친다)
 # 네임스페이스를 바꾸려면 아래 ittech: 한 줄만 바꾼다.
