@@ -1,3 +1,4 @@
+# docdosum-key: subject
 # 학문·주제 분류 (Subjects) — SKOS ConceptScheme
 # 생성: tools/build-domains.sh (직접 고치지 말 것 — tools/lists/domains/subject.txt 를 고친다)
 # 네임스페이스를 바꾸려면 아래 subject: 한 줄만 바꾼다.

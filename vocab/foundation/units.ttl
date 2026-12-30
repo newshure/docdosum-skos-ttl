@@ -1,3 +1,4 @@
+# docdosum-key: units
 # 단위 (Units of measurement) — SKOS ConceptScheme
 # 생성: tools/build.sh (직접 고치지 말 것 — tools/lists/units.tsv 를 고친다)
 # 네임스페이스를 바꾸려면 아래 unit: 한 줄만 바꾼다.

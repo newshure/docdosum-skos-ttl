@@ -1,3 +1,4 @@
+# docdosum-key: currency
 # 통화 (Currencies) — SKOS ConceptScheme
 # 생성: tools/build.sh (직접 고치지 말 것 — tools/headers, tools/lists, overrides 를 고친다)
 # 네임스페이스를 바꾸려면 아래 ccy: 한 줄만 바꾼다.
